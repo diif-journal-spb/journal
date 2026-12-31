@@ -1,0 +1,4315 @@
+﻿dx
+dt
+6
+ 
+-
+?
+DIFFERENTIAL EQUATIONS
+AND
+CONTROL PROCESSES
+N. 4, 2026
+Electronic Journal,
+reg. N ΦC77-39410 at 15.04.2010
+ISSN 1817-2172
+http://diffjournal.spbu.ru/
+e-mail: jodiff@mail.ru
+Nonlinear partial differential equations
+Ordinary differential equations
+Global well-posedness of the Cauchy problem for the Kuramoto–
+Sivashinsky equation with nonlinear convection
+Dukhnovsky S. A., Kudryashov N. A.
+Moscow State University of Civil Engineering, Moscow, Russian Federation
+National Research Nuclear University MEPHI, Moscow, Russian Federation
+e-mail: sergeidukhnvskijj@rambler.ru, nakudr@gmail.com
+Abstract. This paper investigates the well-posedness of a fourth-order non-
+linear evolutionary equation with dispersive and high-order nonlinear terms.
+To establish the existence and uniqueness of solutions, a viscous regularization
+method involving a small sixth-derivative parameter is employed. By utiliz-
+ing the dynamic barrier method under the assumption of small initial data,
+uniform a priori estimates are derived in Sobolev spaces. Compactness of the
+approximate solution sequence is justified via the Aubin–Lions lemma, which
+enables a successful passage to the limit in the sense of distributions. Finally,
+theuniquenessoftheweaksolutionisprovedusingthestandardenergymethod
+and Gronwall’s inequality.
+Keywords: Fourth-order evolutionary equation, Cauchy problem, global
+well-posedness, strong solution, Kuramoto–Sivashinsky equation.
+1 Introduction
+Let’s consider the equation [1]
+u
+t
++u
+xx
++σu
+xxx
++u
+xxxx
++βuu
+x
++χ(u
+2
+)
+xx
+= 0, (1)Differential Equations and Control Processes, N. 4, 2026
+with viscous regularization
+u
+t
++u
+xx
++σu
+xxx
++u
+xxxx
++βuu
+x
++χ(u
+2
+)
+xx
+=εu
+xxxxxx
+, (2)
+where 0 < ε < 1, and the initial data u
+ε,0
+are smooth approximations of u
+0
+∈
+H
+2
+(R) such that
+∥u
+ε,0
+∥
+H
+2≤∥u
+0
+∥
+H
+2.
+TheKuramoto–Sivashinskyequation(KSE)anditsmulti-componentgener-
+alizations constitute foundational mathematical frameworks for analyzing spa-
+tiotemporal chaos, localized structures, and phase turbulence in distributed
+active media [2, 3]. While the classic KSE captures the fine interplay between
+long-wave destabilization via negative diffusion u
+xx
+and short-wave stabiliza-
+tion via fourth-order dissipation u
+xxxx
+, a wide range of highly non-equilibrium
+physical processes demand more comprehensive models. Incorporating third-
+orderdispersionσu
+xxx
+, standardconvectivenonlinearityβuu
+x
+, andanauxiliary
+second-derivative nonlinear term of the form χ(u
+2
+)
+xx
+allows for an accurate hy-
+drodynamicandphysicalrepresentationofcomplextransportphenomena. Such
+terms naturally appear when describing nonlinear wave regimes in thin viscous
+film flows [4], plasma fluctuations [5], and surface nanostructuring under di-
+rected ion beams.
+From the analytical standpoint of nonlinear partial differential equations,
+thegeneralizedKSEposessignificantmathematicalchallenges. Theinteraction
+between the convective term and the nonlinear diffusion term χ(u
+2
+)
+xx
+can give
+risetostronggradients, rapidenergytransferacrossscales, andpotentialfinite-
+timeblow-uporsingularityformationifnotcounterbalanced. Furthermore,due
+to the fundamentally dissipative and non-conservative nature of the governing
+operators, the system lacks standard conservation laws, preventing the direct
+application of classical variationalorHamiltonianmethodstodeduceglobal-in-
+time existence. The presence of dispersion σu
+xxx
+significantly affects the phase
+velocityofwavesandiscapableofsuppressingchaoticregimes,steeringthesys-
+tem into a regular behavior, which has been studied in detail using qualitative
+and numerical methods [6]. While the issues of constructing exact solutions
+and solitary waves for such equations are actively developing with the use of
+analyticalapproachesandPainlev´ eanalysismethods[11], arigorousanalysisof
+the qualitative properties of multidimensional problems and Cauchy problems
+in classes of generalized solutions remains an urgent problem of mathematical
+physics. Exact solutions of various nonlinear partial derivative equations have
+been found in [10, 12, 15, 16, 17]. By establishing a robust system of a pri-
+ori estimates within the framework of Sobolev spaces, we justify the limiting
+Electronic Journal: http://diffjournal.spbu.ru/ 74Differential Equations and Control Processes, N. 4, 2026
+transition as ε → 0+ through compact embedding theorems and the classic
+Aubin–Lions lemma [13]. Finally, the global uniqueness of the weak solution is
+verified using the energy method coupled with the Gronwall integral inequality.
+Inthepresentpaper, weinvestigatetheglobal-in-timewell-posednessofthe
+Cauchy problem for the fourth-order evolutionary equation (1). To overcome
+singularities, we employ the viscous regularization method by introducing an
+auxiliary sixth-order dissipation term scaled by a small regularizing parameter
+0<ε< 1. The technique of this article is based on the works [7, 8, 9].
+Let us formulate the main result of the article.
+Theorem 1 Let u
+0
+∈ H
+2
+(R) and ∥u
+0
+∥
+H
+2 be sufficiently small. Then for any
+T > 0 there exists a solution u of problem (1) such that
+u∈L
+∞
+(0,T;H
+2
+(R))∩L
+2
+(0,T;H
+4
+(R)), (3)
+∂
+t
+u∈L
+2
+(0,T;H
+−2
+(R)), (4)
+and equation (1) holds almost everywhere on (0,T)×R. Moreover, u(0,·) =u
+0
+in the sense of H
+2
+(R).
+For the proof, we need the following estimates.
+2 Proof of estimates
+Letu
+ϵ =u
+ε
+(t,x)beasmooth, rapidlydecreasingsolutiontoproblem(2). Then
+for any t≥ 0 the following holds:
+∥u
+ε
+(t)∥
+2
+L
+2 +
+Z
+t
+0
+∥u
+xx
+(s)∥
+2
+L
+2ds+2ε
+Z
+t
+0
+∥u
+xxx
+(s)∥
+2
+L
+2ds≤C(T). (5)
+for all 0 ≤ t ≤ T, where C(T) > 0 depends on T and the parameters of the
+equation, but not on ε.
+We multiply (2) by 2u and integrate over x∈R:
+Z
+R
+2uu
+t
+dx+
+Z
+2uu
+xx
+dx+σ Z
+2uu
+xxx
+dx+
+Z
+R
+2uu
+xxxx
+dx+β Z
+R
+2u
+2
+u
+x
+dx+
++2χ Z
+R
+2u(u
+2
+)
+xx
+dx =ε
+Z
+R
+2uu
+xxxxxx
+dx. (6)
+Note that
+Z
+R
+2uu
+t
+dx =
+d
+dt
+∥u∥
+2
+L
+2,
+Z
+R
+2uu
+xx
+dx =−2∥u
+x
+∥
+2
+L
+2.
+Electronic Journal: http://diffjournal.spbu.ru/ 75Differential Equations and Control Processes, N. 4, 2026
+Then
+σ Z
+R
+2uu
+xxx
+dx = 0,
+Z
+R
+2uu
+xxxx
+dx = 2∥u
+xx
+∥
+2
+L
+2,
+Z
+R
+uu
+xxxx
+dx =− Z
+R
+u
+x
+u
+xxx
+dx =
+Z
+R
+u
+2
+xx
+dx,
+ε
+Z
+R
+2uu
+xxxxxx
+dx =−2ε∥u
+xxx
+∥
+2
+L
+2,β Z
+R
+2u
+2
+u
+x
+dx = 2β Z
+R
+u
+2
+u
+x
+dx.
+Note that ∂
+x
+(u
+3
+) = 3u
+2
+u
+x
+, so
+Z
+R
+u
+2
+u
+x
+dx =
+1
+3
+Z
+R
+∂
+x
+(u
+3
+)dx = 0.
+Thus, the term with β disappears. We move on to the next term
+2χ Z
+R
+u(u
+2
+)
+xx
+dx.
+We reveal
+(u
+2
+)
+xx
+= 2(u
+x
+)
+2
++2uu
+xx
+.
+We substitute
+2χ Z
+R
+u
+ 
+2(u
+x
+)
+2
++2uu
+xx
+ 
+dx = 4χ Z
+R
+u(u
+x
+)
+2
+dx+4χ Z
+R
+u
+2
+u
+xx
+dx.
+We integrate the second term by parts
+Z
+u
+2
+u
+xx
+dx =−2
+Z
+uu
+2
+x
+dx.
+Then
+4χ Z
+R
+u
+2
+u
+xx
+dx =−8χ Z
+R
+uu
+2
+x
+dx.
+Hence,
+2χ Z
+R
+u(u
+2
+)
+xx
+dx = 4χ Z
+R
+uu
+2
+x
+dx−8χ Z
+R
+uu
+2
+x
+dx =−4χ Z
+uu
+2
+x
+dx.
+Z
+R
+2u
+ 
+βuu
+x
++χ(u
+2
+)
+xx
+ 
+dx =−4χ Z
+R
+u(u
+x
+)
+2
+dx.
+We substitute everything into the original equality
+d
+dt
+∥u∥
+2
+L
+2−2∥u
+x
+∥
+2
+L
+2 +2∥u
+xx
+∥
+2
+L
+2 +2ϵ∥u
+xxx
+∥
+2
+L
+2 =−4χ Z
+R
+u(u
+x
+)
+2
+dx.
+Electronic Journal: http://diffjournal.spbu.ru/ 76Differential Equations and Control Processes, N. 4, 2026
+Moving the negative term to the right-hand side, we obtain
+d
+dt
+∥u∥
+2
+L
+2 +2∥u
+xx
+∥
+2
+L
+2 +2ϵ∥u
+xxx
+∥
+2
+L
+2 = 2∥u
+x
+∥
+2
+L
+2−4χ Z
+R
+u(u
+x
+)
+2
+dx.
+Let’s consider
+I =−4χ Z
+R
+uu
+2
+x
+dx.
+Taking the absolute value, we get
+|I|≤ 4|χ|∥u∥
+L
+∞∥u
+x
+∥
+2
+L
+2.
+Using the Gagliardo-Nirenberg inequality, we obtain
+∥u∥
+L
+∞≤C∥u∥
+3/4
+L
+2
+∥u
+xx
+∥
+1/4
+L
+2
+,
+we come to
+|I|≤C∥u∥
+3/4
+L
+2
+∥u
+xx
+∥
+1/4
+L
+2
+∥u
+x
+∥
+2
+L
+2.
+Next, using the interpolation inequalities
+∥u
+x
+∥
+2
+L
+2 ≤∥u∥
+L
+2∥u
+xx
+∥
+L
+2,
+we get
+|I|≤C∥u∥
+7/4
+L
+2
+∥u
+xx
+∥
+5/4
+L
+2
+.
+Applying Young’s inequalities with powers
+p =
+8
+5
+, q =
+8
+3
+,
+1
+p
++
+1
+q
+= 1,
+we have
+ab≤δa
+p
++C
+δ b
+q
+,
+where
+a =∥u
+xx
+∥
+5/4
+L
+2
+, b =∥u∥
+7/4
+L
+2
+.
+Hence,
+|I|≤δ∥u
+xx
+∥
+2
+L
+2 +C
+δ ∥u∥
+14/3
+L
+2
+.
+Substituting this estimate into the energy identity leads to
+d
+dt
+∥u∥
+2
+L
+2 +2ε∥u
+xxx
+∥
+2
+L
+2 +2∥u
+xx
+∥
+2
+L
+2 ≤ 2∥u
+x
+∥
+2
+L
+2 +δ∥u
+xx
+∥
+2
+L
+2 +C
+δ ∥u∥
+14/3
+L
+2
+.
+Finally, using the interpolation estimate
+2∥u
+x
+∥
+2
+L
+2 ≤η∥u
+xx
+∥
+2
+L
+2 +C
+η ∥u∥
+2
+L
+2,
+Electronic Journal: http://diffjournal.spbu.ru/ 77Differential Equations and Control Processes, N. 4, 2026
+and choosing sufficiently small constants δ,η > 0, we have
+d
+dt
+∥u∥
+2
+L
+2 +∥u
+xx
+∥
+2
+L
+2 +2ε∥u
+xxx
+∥
+2
+L
+2 ≤C∥u∥
+2
+L
+2 +C∥u∥
+14/3
+L
+2
+.
+Let us denote y(t) =∥u(t)∥
+2
+L
+2
+. Then
+y
+′
+(t)≤Cy(t)+Cy(t)
+7/3
+.
+Now assume the initial data are small. Fix an arbitrary time T > 0. From
+Gronwall’s linear inequality, exponential growth is expected with the constant
+C
+1
+=C +1. We introduce a dynamic barrier dependent on T:
+y(t)≤δ 0
+e
+C
+1
+T+1
+. (7)
+Let[0,t
+∗ ]⊆ [0,T]bethemaximumtimeintervaloverwhichthecondition(7)is
+satisfied. On this interval, the following estimate of the nonlinear term is valid:
+y(t)
+7/3
+=y(t)y(t)
+4/3
+≤  
+δ 0
+e
+C
+1
+T+1
+ 
+4/3
+y(t).
+Therefore,
+Cy(t)
+7/3
+≤C
+ 
+δ 0
+e
+C
+1
+T+1
+ 
+4/3
+y(t).
+We choose the radius of smallness of the initial data δ 0
+= δ 0
+(T) > 0 so small
+that the condition is satisfied:
+C
+ 
+δ 0
+e
+C
+1
+T+1
+ 
+4/3
+≤ 1 ⇐⇒ δ 0
+≤ 1
+C
+3/4
+e
+C
+1
+T+1
+. (8)
+Then, for all t∈ [0,t
+∗ ], the nonlinear differential inequality is majorized by the
+linear one:
+y
+′
+(t)≤Cy(t)+y(t) =C
+1
+y(t).
+Applying Gronwall’s inequality on the interval [0,t
+∗ ], we obtain:
+y(t)≤y(0)e
+C
+1
+t
+≤δ 0
+e
+C
+1
+t
+.
+Since t
+∗ ≤T, at the endpoint of the interval we have:
+y(t
+∗ )≤δ 0
+e
+C
+1
+t
+∗ ≤δ 0
+e
+C
+1
+T
+<δ 0
+e
+C
+1
+T+1
+.
+Thus, at the point t
+∗ , the value y(t
+∗ ) is strictly less than the established
+barrier (7). Since y(t) is continuous, this interval can be strictly extended to
+the right, which contradicts the maximality of [0,t
+∗ ] unless t
+∗ ̸= T. Therefore,
+t
+∗ =T, and the estimate
+∥u(t)∥
+2
+L
+2 ≤∥u
+0
+∥
+2
+L
+2e
+C
+1
+T
+≤C(T)
+Electronic Journal: http://diffjournal.spbu.ru/ 78Differential Equations and Control Processes, N. 4, 2026
+is satisfied on the entire interval [0,T].
+Integrating the original differential inequality over time from 0 to t ≤ T,
+we finally obtain:
+∥u(t)∥
+2
+L
+2 +
+Z
+t
+0
+∥u
+xx
+(s)∥
+2
+L
+2ds+2ε
+Z
+t
+0
+∥u
+xxx
+(s)∥
+2
+L
+2ds≤C(T).
+□ Let u
+ϵ be a smooth, rapidly decreasing at infinity solution of the viscous
+regularization (2). Then for any T > 0 there exists a constant C(T) > 0,
+independent of ϵ, such that for all 0≤t≤T:
+ε
+Z
+t
+0
+∥u
+xx
+(s)∥
+2
+L
+2ds≤C(T), (9)
+ε
+Z
+t
+0
+∥u
+x
+(s)∥
+2
+L
+2ds≤C(T). (10)
+We use the identity
+∥u
+xx
+∥
+2
+L
+2 =− Z
+u
+x
+u
+xxx
+dx.
+Therefore,
+ε∥u
+xx
+∥
+2
+L
+2 =−ε
+Z
+u
+x
+u
+xxx
+dx.
+We apply Young’s inequality
+ε∥u
+xx
+∥
+2
+L
+2 ≤ ε
+2δ ∥u
+x
+∥
+2
+L
+2 +
+εδ
+2
+∥u
+xxx
+∥
+2
+L
+2.
+We choose δ = 1
+ε∥u
+xx
+∥
+2
+L
+2 ≤ ε
+2
+∥u
+x
+∥
+2
+L
+2 +
+ε
+2
+∥u
+xxx
+∥
+2
+L
+2.
+We integrate from 0 to t
+ε
+Z
+t
+0
+∥u
+xx
+∥
+2
+ds≤ ε
+2
+Z
+t
+0
+∥u
+x
+∥
+2
+ds+
+ε
+2
+Z
+t
+0
+∥u
+xxx
+∥
+2
+ds.
+From Lemma 1:
+ε
+Z
+t
+0
+∥u
+xxx
+∥
+2
+ds≤C(T).
+Therefore,
+ε
+Z
+t
+0
+∥u
+xx
+∥
+2
+ds≤ ε
+2
+Z
+t
+0
+∥u
+x
+∥
+2
+ds+C(T). (11)
+Electronic Journal: http://diffjournal.spbu.ru/ 79Differential Equations and Control Processes, N. 4, 2026
+Next we use the identity
+∥u
+x
+∥
+2
+L
+2 =− Z
+uu
+xx
+dx.
+Therefore,
+ε∥u
+x
+∥
+2
+L
+2 =−ε
+Z
+uu
+xx
+dx.
+We apply Young’s inequality:
+ε∥u
+x
+∥
+2
+L
+2 ≤ ε
+2δ ∥u∥
+2
+L
+2 +
+εδ
+2
+∥u
+xx
+∥
+2
+L
+2.
+Choose δ = 1
+ε∥u
+x
+∥
+2
+L
+2 ≤ ε
+2
+∥u∥
+2
+L
+2 +
+ε
+2
+∥u
+xx
+∥
+2
+L
+2.
+We integrate from 0 to t
+ε
+Z
+t
+0
+∥u
+x
+∥
+2
+ds≤ ε
+2
+Z
+t
+0
+∥u∥
+2
+ds+
+ε
+2
+Z
+t
+0
+∥u
+xx
+∥
+2
+ds.
+From Lemma 1
+∥u(t)∥
+2
+L
+2 ≤C(T) ⇒
+Z
+t
+0
+∥u∥
+2
+ds≤C(T)t≤C(T).
+Hence,
+ε
+Z
+t
+0
+∥u
+x
+∥
+2
+ds≤C(T)+
+ε
+2
+Z
+t
+0
+∥u
+xx
+∥
+2
+ds. (12)
+Substitute (12) into (11)
+ε
+Z
+t
+0
+∥u
+xx
+∥
+2
+ds≤ 1
+2
+ 
+C(T)+
+ε
+2
+Z
+t
+0
+∥u
+xx
+∥
+2
+ds
+ 
++C(T),
+ε
+Z
+t
+0
+∥u
+xx
+∥
+2
+ds≤ 3
+2
+C(T)+
+ε
+4
+Z
+t
+0
+∥u
+xx
+∥
+2
+ds.
+Rearranging terms, we get
+3
+4
+ε
+Z
+t
+0
+∥u
+xx
+∥
+2
+ds≤ 3
+2
+C(T).
+Therefore,
+ε
+Z
+t
+0
+∥u
+xx
+∥
+2
+ds≤C(T).
+Electronic Journal: http://diffjournal.spbu.ru/ 80Differential Equations and Control Processes, N. 4, 2026
+Now from (12)
+ε
+Z
+t
+0
+∥u
+x
+∥
+2
+ds≤C(T)+
+1
+2
+ε
+Z
+t
+0
+∥u
+xx
+∥
+2
+ds≤C(T).
+Therefore,
+ε
+Z
+t
+0
+∥u
+x
+∥
+2
+ds≤C(T).
+□ Let u
+ϵ = u
+ϵ (t,x) be a smooth, rapidly decreasing at infinity solution of
+problem (2) with sufficiently small initial data∥u
+0
+∥
+H
+2 ≤ δ 1
+(T). Then, for any
+fixed time T > 0, there exists a constant C(T)> 0, independent of ϵ, such that
+for all 0≤t≤T, the following holds:
+∥u
+xx
+(t)∥
+2
+L
+2 +
+Z
+t
+0
+∥u
+xxxx
+(s)∥
+2
+L
+2ds+2ε
+Z
+t
+0
+∥u
+xxxxx
+(s)∥
+2
+L
+2ds≤C(T). (13)
+Multiply (2) by 2u
+xxxx
+and integrate overR:
+Z
+R
+2u
+xxxx
+u
+t
+dx+
+Z
+R
+2u
+xxxx
+u
+xx
+dx+σ Z
+R
+2u
+xxxx
+u
+xxx
+dx+
++
+Z
+R
+2u
+xxxx
+u
+xxxx
+dx+β Z
+R
+2u
+xxxx
+uu
+x
+dx+
++2χ Z
+R
+2u
+xxxx
+(u
+2
+)
+xx
+dx =ε
+Z
+R
+2u
+xxxx
+u
+xxxxxx
+dx. (14)
+Let’s start with the transformation of the linear terms. Note that
+Z
+2u
+xxxx
+u
+t
+dx = 2
+Z
+u
+xx
+u
+txx
+dx =
+d
+dt
+∥u
+xx
+∥
+2
+L
+2, (15)
+Z
+2u
+xxxx
+u
+xx
+dx =−2∥u
+xxx
+∥
+2
+L
+2, (16)
+σ Z
+2u
+xxxx
+u
+xxx
+dx = 0, (17)
+since u
+xxxx
+u
+xxx
+=
+1
+2
+∂
+x
+ 
+(u
+xxx
+)
+2
+ 
+,
+Z
+2u
+xxxx
+u
+xxxx
+dx = 2∥u
+xxxx
+∥
+2
+L
+2, (18)
+Electronic Journal: http://diffjournal.spbu.ru/ 81Differential Equations and Control Processes, N. 4, 2026
+ε
+Z
+2u
+xxxx
+u
+xxxxxx
+dx =−2ε∥u
+xxxxx
+∥
+2
+L
+2, (19)
+Now let us turn to the nonlinear terms. We have
+β Z
+2u
+xxxx
+uu
+x
+dx = 2β Z
+uu
+x
+u
+xxxx
+dx, (20)
+2χ Z
+2u
+xxxx
+(u
+2
+)
+xx
+dx = 4χ Z
+u
+xxxx
+(u
+2
+)
+xx
+dx. (21)
+Substitute (15)–(21) into (14)
+d
+dt
+∥u
+xx
+∥
+2
+L
+2−2∥u
+xxx
+∥
+2
+L
+2 +2∥u
+xxxx
+∥
+2
+L
+2 +2β Z
+uu
+x
+u
+xxxx
+dx
++4χ Z
+u
+xxxx
+(u
+2
+)
+xx
+dx =−2ε∥u
+xxxxx
+∥
+2
+L
+2.
+We have obtained the main energy equality for H
+2
+-estimates
+d
+dt
+∥u
+xx
+∥
+2
+L
+2 +2∥u
+xxxx
+∥
+2
+L
+2 +2ε∥u
+xxxxx
+∥
+2
+L
+2
+= 2∥u
+xxx
+∥
+2
+L
+2−2β Z
+uu
+x
+u
+xxxx
+dx−4χ Z
+u
+xxxx
+(u
+2
+)
+xx
+dx. (22)
+Using the interpolation inequality ∥u
+xxx
+∥
+2
+L
+2
+≤ ∥u
+xx
+∥
+L
+2∥u
+xxxx
+∥
+L
+2 and Young’s
+inequality with small δ > 0, we obtain:
+2∥u
+xxx
+∥
+2
+L
+2 ≤ 2∥u
+xx
+∥
+L
+2∥u
+xxxx
+∥
+L
+2≤δ∥u
+xxxx
+∥
+2
+L
+2 +C
+δ ∥u
+xx
+∥
+2
+L
+2. (23)
+2.1 Estimate of the nonlinear term with β Successively applying H¨ older’s inequality and the multiplicative Gagliardo-
+Nirenberg inequalities, we have:
+ 
+ 
+ 
+ 
+2β Z
+R
+uu
+x
+u
+xxxx
+dx
+ 
+ 
+ 
+ 
+≤ 2|β|∥u∥
+L
+∞∥u
+x
+∥
+L
+∞∥u
+xxxx
+∥
+L
+2.
+Taking into account the estimates ∥u∥
+L
+∞ ≤ C∥u∥
+3/4
+L
+2
+∥u
+xx
+∥
+1/4
+L
+2
+≤ C∥u
+xx
+∥
+1/4
+L
+2
+and
+∥u
+x
+∥
+L
+∞≤C∥u∥
+5/8
+L
+2
+∥u
+xxxx
+∥
+3/8
+L
+2
+≤C∥u
+xxxx
+∥
+3/8
+L
+2
+, we find
+ 
+ 
+ 
+ 
+2β Z
+R
+uu
+x
+u
+xxxx
+dx
+ 
+ 
+ 
+ 
+≤C∥u
+xx
+∥
+1/4
+L
+2
+∥u
+xxxx
+∥
+11/8
+L
+2
+.
+Electronic Journal: http://diffjournal.spbu.ru/ 82Differential Equations and Control Processes, N. 4, 2026
+Applying Young’s inequality with powers of p =
+16
+11
+and q =
+16
+5
+yields
+ 
+ 
+ 
+ 
+2β Z
+R
+uu
+x
+u
+xxxx
+dx
+ 
+ 
+ 
+ 
+≤δ∥u
+xxxx
+∥
+2
+L
+2 +C
+δ ∥u
+xx
+∥
+4/5
+L
+2
+≤ ≤δ∥u
+xxxx
+∥
+2
+L
+2 +C
+δ  
+1+∥u
+xx
+∥
+2
+L
+2
+ 
+. (24)
+2.2 Estimate of the nonlinear term with χ Expanding the derivative under the integral, we write: −4χ R
+R
+u
+xxxx
+(u
+2
+)
+xx
+dx =
+−8χ R
+R
+u
+xxxx
+(u
+x
+)
+2
+dx−8χ R
+R
+u
+xxxx
+uu
+xx
+dx. Let’s estimate both terms indepen-
+dently
+1. For the first integral, we apply H¨ older’s inequality and the Gagliardo–
+Nirenberg estimate∥u
+x
+∥
+L
+4≤C∥u∥
+11/16
+L
+2
+∥u
+xxxx
+∥
+5/16
+L
+2
+≤C∥u
+xxxx
+∥
+5/16
+L
+2
+ 
+ 
+ 
+ 
+8χ Z
+R
+u
+xxxx
+(u
+x
+)
+2
+dx
+ 
+ 
+ 
+ 
+≤ 8|χ|∥u
+xxxx
+∥
+L
+2∥u
+x
+∥
+2
+L
+4 ≤C∥u
+xxxx
+∥
+13/8
+L
+2
+≤ ≤δ∥u
+xxxx
+∥
+2
+L
+2 +C
+δ .
+2. For the second integral we use∥u∥
+L
+∞≤C∥u
+xx
+∥
+1/4
+L
+2
+ 
+ 
+ 
+ 
+8χ Z
+R
+u
+xxxx
+uu
+xx
+dx
+ 
+ 
+ 
+ 
+≤ 8|χ|∥u
+xxxx
+∥
+L
+2∥u∥
+L
+∞∥u
+xx
+∥
+L
+2≤C∥u
+xxxx
+∥
+L
+2∥u
+xx
+∥
+5/4
+L
+2
+.
+By Young’s inequality with powers p = 2,q = 2
+C∥u
+xxxx
+∥
+L
+2∥u
+xx
+∥
+5/4
+L
+2
+≤δ∥u
+xxxx
+∥
+2
+L
+2 +C
+δ ∥u
+xx
+∥
+5/2
+L
+2
+. (25)
+Combining both estimates, we obtain:
+ 
+ 
+ 
+ 
+−4χ Z
+R
+u
+xxxx
+(u
+2
+)
+xx
+dx
+ 
+ 
+ 
+ 
+≤ 2δ∥u
+xxxx
+∥
+2
+L
+2 +C
+δ +C
+δ ∥u
+xx
+∥
+5/2
+L
+2
+. (26)
+By choosing the parameter δ > 0 sufficiently small and substituting (23),
+(24), and (25) into (22), we arrive at a differential inequality for the function
+y(t) =∥u
+xx
+(t)∥
+2
+L
+2
+:
+y
+′
+(t)+∥u
+xxxx
+∥
+2
+L
+2 +2ϵ∥u
+xxxxx
+∥
+2
+L
+2 ≤C
+0
++C
+1
+y(t)+C
+2
+y(t)
+5/4
+.
+Since the degree of nonlinearity α = 5/4 > 1, the solution can increase indefi-
+nitely. However, using the dynamic barrier method from Lemma 1, for a small
+initial data radius ∥u
+0
+∥
+H
+2 ≤ δ 1
+(T), the barrier is not reached on the entire
+interval [0,T].
+Integrating the differential inequality over time from 0 to t≤T, we finally
+obtain the required estimate (13). □ Electronic Journal: http://diffjournal.spbu.ru/ 83Differential Equations and Control Processes, N. 4, 2026
+3 Estimate of the time derivative
+Thegoalofthissectionistoprovetheuniformboundednessof∂
+t
+u
+ε
+inthespace
+L
+2
+(0,T;H
+−2
+(R)) in ε. Specifically, we will show that there exists a constant
+C(T)> 0, independent of ε, such that
+∥∂
+t
+u
+ε
+∥
+L
+2
+(0,T;H
+−2
+(R))
+≤C(T). (27)
+From equation (2) we have
+∂
+t
+u
+ε
+=−u
+xx
+−σu
+xxx
+−u
+xxxx
+−βuu
+x
+−χ(u
+2
+)
+xx
++εu
+xxxxx
+. (28)
+Let us denote the right-hand side of (28) as the sum of six terms:
+∂
+t
+u
+ε
+=I
+1
++I
+2
++I
+3
++I
+4
++I
+5
++I
+6
+, (29)
+where
+I
+1
+=−u
+xx
+, I
+2
+=−σu
+xxx
+, I
+3
+=−u
+xxxx
+, I
+4
+=−βuu
+x
+,
+I
+5
+=−χ(u
+2
+)
+xx
+, I
+6
+=εu
+xxxxx
+.
+We prove that each of these terms belongs to L
+2
+(0,T;H
+−2
+(R)) with norm
+bounded by the constant C(T).
+3.1 Estimate of the linear terms I
+1
+, I
+2
+, I
+3
+We begin with the term I
+1
+=−u
+xx
+. From Lemma 1 it follows
+Z
+T
+0
+∥u
+xx
+(s)∥
+2
+L
+2ds≤C(T).
+Therefore,
+∥u
+xx
+∥
+L
+2
+(0,T;L
+2
+)
+≤C(T).
+Since L
+2
+(R)⊂H
+−2
+(R) is continuous, we obtain
+∥I
+1
+∥
+L
+2
+(0,T;H
+−2
+)
+≤C∥u
+xx
+∥
+L
+2
+(0,T;L
+2
+)
+≤C(T). (30)
+Consider the term I
+2
+=−σu
+xxx
+. Note that u
+xxx
+=∂
+x
+(u
+xx
+). By definition of the
+norm in H
+−1
+:
+∥u
+xxx
+∥
+H
+−1 = sup
+∥φ∥
+H
+1
+≤1
+ 
+ 
+ 
+ 
+Z
+R
+u
+xxx
+φdx
+ 
+ 
+ 
+ 
+= sup
+∥φ∥
+H
+1
+≤1
+ 
+ 
+ 
+ 
+− Z
+R
+u
+xx
+φ
+x
+dx
+ 
+ 
+ 
+ 
+≤∥u
+xx
+∥
+L
+2∥φ
+x
+∥
+L
+2≤∥u
+xx
+∥
+L
+2.
+Electronic Journal: http://diffjournal.spbu.ru/ 84Differential Equations and Control Processes, N. 4, 2026
+Integrating over time, we have
+∥u
+xxx
+∥
+L
+2
+(0,T;H
+−1
+)
+≤∥u
+xx
+∥
+L
+2
+(0,T;L
+2
+)
+≤C(T).
+Since H
+−1
+(R)⊂H
+−2
+(R), then
+∥I
+2
+∥
+L
+2
+(0,T;H
+−2
+)
+≤∥I
+2
+∥
+L
+2
+(0,T;H
+−1
+)
+≤C(T). (31)
+For the term I
+3
+=−u
+xxxx
+from the H
+2
+-estimate we have
+Z
+T
+0
+∥u
+xxxx
+(s)∥
+2
+L
+2ds≤C(T).
+Hence,
+∥u
+xxxx
+∥
+L
+2
+(0,T;L
+2
+)
+≤C(T),
+and by virtue of the embedding L
+2
+(R)⊂H
+−2
+(R) we obtain
+∥I
+3
+∥
+L
+2
+(0,T;H
+−2
+)
+≤C∥u
+xxxx
+∥
+L
+2
+(0,T;L
+2
+)
+≤C(T). (32)
+3.2 Estimate of the viscous term I
+6
+From the H
+2
+-estimate it follows
+ε
+Z
+T
+0
+∥u
+xxxxx
+(s)∥
+2
+L
+2ds≤C(T).
+Then
+∥εu
+xxxxx
+∥
+2
+L
+2
+(0,T;L
+2
+)
+=ε
+2
+Z
+T
+0
+∥u
+xxxxx
+∥
+2
+ds =ε
+ 
+ε
+Z
+T
+0
+∥u
+xxxxx
+∥
+2
+ds
+ 
+≤C(T)ε.
+Means,
+∥εu
+xxxxx
+∥
+L
+2
+(0,T;L
+2
+)
+≤C(T)
+√
+ε≤C(T),
+since 0<ε< 1. Hence,
+∥I
+6
+∥
+L
+2
+(0,T;H
+−2
+)
+≤C∥εu
+xxxxx
+∥
+L
+2
+(0,T;L
+2
+)
+≤C(T). (33)
+3.3 Estimate of the nonlinear term I
+4
+We show that
+∥uu
+x
+∥
+L
+2
+(0,T;H
+−1
+)
+≤C(T).
+Electronic Journal: http://diffjournal.spbu.ru/ 85Differential Equations and Control Processes, N. 4, 2026
+Indeed, since uu
+x
+=
+1
+2
+∂
+x
+(u
+2
+), we have
+∥uu
+x
+∥
+H
+−1 = sup
+∥φ∥
+H
+1
+≤1
+ 
+ 
+ 
+ 
+Z
+R
+uu
+x
+φdx
+ 
+ 
+ 
+ 
+= sup
+∥φ∥
+H
+1
+≤1
+ 
+ 
+ 
+ 
+− 1
+2
+Z
+R
+u
+2
+φ
+x
+dx
+ 
+ 
+ 
+ 
+≤ 1
+2
+∥u
+2
+∥
+L
+2.
+Let us estimate∥u
+2
+∥
+L
+2
+(0,T;L
+2
+)
+∥u
+2
+∥
+2
+L
+2
+(0,T;L
+2
+)
+=
+Z
+T
+0
+∥u
+2
+(s)∥
+2
+L
+2ds≤ Z
+T
+0
+∥u(s)∥
+2
+L
+∞∥u(s)∥
+2
+L
+2ds.
+From the embedding H
+2
+(R)⊂L
+∞
+(R) and estimates
+∥u∥
+L
+∞
+(0,T;L
+∞
+)
+≤C∥u∥
+L
+∞
+(0,T;H
+2
+)
+≤C(T), ∥u∥
+L
+∞
+(0,T;L
+2
+)
+≤C(T),
+we get
+∥u
+2
+∥
+2
+L
+2
+(0,T;L
+2
+)
+≤C(T)
+4
+T ≤C(T).
+Hence,
+∥uu
+x
+∥
+L
+2
+(0,T;H
+−1
+)
+≤ 1
+2
+∥u
+2
+∥
+L
+2
+(0,T;L
+2
+)
+≤C(T).
+Since H
+−1
+(R)⊂H
+−2
+(R), then
+∥I
+4
+∥
+L
+2
+(0,T;H
+−2
+)
+≤C(T). (34)
+3.4 Estimate the nonlinear term I
+5
+We prove that
+∥(u
+2
+)
+xx
+∥
+L
+2
+(0,T;L
+2
+)
+≤C(T).
+Expanding the derivative, we have
+(u
+2
+)
+xx
+= 2(u
+x
+)
+2
++2uu
+xx
+.
+Let’s estimate each term.
+For the first term:
+∥(u
+x
+)
+2
+∥
+2
+L
+2 =
+Z
+R
+(u
+x
+)
+4
+dx≤∥u
+x
+∥
+2
+L
+∞∥u
+x
+∥
+2
+L
+2.
+From the embedding H
+2
+(R)⊂W
+1,∞
+(R) and estimates
+∥u
+x
+∥
+L
+∞
+(0,T;L
+∞
+)
+≤C(T), ∥u
+x
+∥
+L
+∞
+(0,T;L
+2
+)
+≤C(T),
+we get
+∥(u
+x
+)
+2
+∥
+L
+2
+(0,T;L
+2
+)
+≤C(T).
+Electronic Journal: http://diffjournal.spbu.ru/ 86Differential Equations and Control Processes, N. 4, 2026
+For the second term:
+∥uu
+xx
+∥
+L
+2≤∥u∥
+L
+∞∥u
+xx
+∥
+L
+2.
+From estimates
+∥u∥
+L
+∞
+(0,T;L
+∞
+)
+≤C(T), ∥u
+xx
+∥
+L
+2
+(0,T;L
+2
+)
+≤C(T),
+should
+∥uu
+xx
+∥
+L
+2
+(0,T;L
+2
+)
+≤C(T).
+Thus,
+∥(u
+2
+)
+xx
+∥
+L
+2
+(0,T;L
+2
+)
+≤C(T).
+Hence,
+∥I
+5
+∥
+L
+2
+(0,T;H
+−2
+)
+≤C∥(u
+2
+)
+xx
+∥
+L
+2
+(0,T;L
+2
+)
+≤C(T). (35)
+3.5 Conclusion
+Combining estimates (30)–(35) and applying the triangle inequality, we obtain
+∥∂
+t
+u
+ε
+∥
+L
+2
+(0,T;H
+−2
+)
+≤ 6
+X
+i=1
+∥I
+i
+∥
+L
+2
+(0,T;H
+−2
+)
+≤C(T), (36)
+which is as required.
+3.6 Compactness and selecting a convergent subsequence
+To justify the passage to the limit ε → 0, we use the Aubin–Lions lemma.
+Recall its formulation (see [13]).
+Theorem 2 (Aubin–Lions) [13] Let X, Y, Z be Banach spaces such that
+X ,→,→Y ,→Z,
+where the first embedding is compact and the second is continuous. Then if the
+family{f
+ε
+}
+ε>0
+is bounded in L
+p
+(0,T;X) and the family{∂
+t
+f
+ε
+}
+ε>0
+is bounded in
+L
+p
+(0,T;Z), then{f
+ε
+}
+ε>0
+is relatively compact in L
+p
+(0,T;Y).
+We apply this lemma to our family{u
+ε
+}
+ε>0
+. From the H
+2
+-estimate, we have
+∥u
+ε
+∥
+L
+∞
+(0,T;H
+2
+(R))
+≤C(T). (37)
+Electronic Journal: http://diffjournal.spbu.ru/ 87Differential Equations and Control Processes, N. 4, 2026
+From the time derivative estimate (27) it follows
+∥∂
+t
+u
+ε
+∥
+L
+2
+(0,T;H
+−2
+(R))
+≤C(T). (38)
+Consider the following chain of embeddings:
+H
+2
+(R),→,→H
+1
+loc
+(R),→H
+−2
+(R). (39)
+Here the first embedding is compact by the Rellich–Kondrashov theorem (on
+any bounded set), and the second embedding is continuous, since H
+1
+loc
+(R) ⊂ H
+−2
+(R) in the sense of embedding distributions.
+In the Aubin–Lyons lemma, we set
+X =H
+2
+(R), Y =H
+1
+loc
+(R), Z =H
+−2
+(R), p = 2.
+Then from (37), (38), and the chain (39), we conclude that the family{u
+ε
+}
+ε>0
+is relatively compact in the space
+L
+2
+(0,T;H
+1
+loc
+(R)). (40)
+Therefore, there exists a sequence ε
+k
+→ 0 and a function
+u∈L
+2
+(0,T;H
+1
+loc
+(R)) (41)
+such that
+u
+ε
+k
+→u in L
+2
+(0,T;H
+1
+loc
+(R)). (42)
+In particular, (42) implies almost-everywhere convergence (after extracting
+a subsequence)
+u
+ε
+k
+(t,x)→u(t,x) for a.e. (t,x)∈ (0,T)×R, (43)
+and convergence of derivatives:
+∂
+x
+u
+ε
+k
+→∂
+x
+u in L
+2
+(0,T;L
+2
+loc
+(R)). (44)
+Moreover, from (37) and the weak compactness of the space
+L
+∞
+(0,T;H
+2
+(R)), we can extract a subsequence (which we do not re-denote)
+such that
+u
+ε
+k
+⇀u weakly in L
+∞
+(0,T;H
+2
+(R)). (45)
+Similarly, from the H
+2
+-estimate and the estimate on u
+xxxx
+, we have
+u
+ε
+k
+⇀u weakly in L
+2
+(0,T;H
+4
+(R)). (46)
+Electronic Journal: http://diffjournal.spbu.ru/ 88Differential Equations and Control Processes, N. 4, 2026
+Thus, the limit function u has the following regularity:
+u∈L
+∞
+(0,T;H
+2
+(R))∩L
+2
+(0,T;H
+4
+(R)). (47)
+From (42) and (45) it also follows that
+u
+ε
+k
+→u in L
+2
+(0,T;H
+1
+loc
+(R)) (48)
+and
+u
+ε
+k
+⇀u weakly in L
+2
+(0,T;H
+2
+loc
+(R)). (49)
+These convergence properties will be used in the next section to justify the
+passage to the limit in the nonlinear terms of the equation.
+3.7 Passage to the limit in the equation
+Based on the convergences established in the previous section, we will show
+that the limit function u satisfies the original equation (1) in the distributional
+sense.
+Recall that u
+ε
+k
+satisfies equation (2):
+∂
+t
+u
+ε
+k
++u
+ε
+k
+,xx
++σu
+ε
+k
+,xxx
++u
+ε
+k
+,xxxx
++βu
+ε
+k
+u
+ε
+k
+,x
++χ(u
+2
+ε
+k
+)
+xx
+=ε
+k
+u
+ε
+k
+,xxxxx
+. (50)
+Our goal is to pass to the limit k→∞ in (50) in the sense of distributions
+on (0,T)×R. To do this, it suffices to multiply (6.1) by an arbitrary function
+φ∈C
+∞
+0
+((0,T)×R) and integrate by parts.
+3.8 Convergence of linear terms
+From (45) and (46), we have
+u
+ε
+k
+⇀u weakly-* in L
+∞
+(0,T;H
+2
+(R)),
+u
+ε
+k
+⇀u weakly in L
+2
+(0,T;H
+4
+(R)).
+Therefore, for the linear terms, we obtain the following distributional con-
+vergences:
+u
+ε
+k
+,xx
+⇀u
+xx
+weakly in L
+2
+(0,T;L
+2
+loc
+(R)), (51)
+u
+ε
+k
+,xxx
+⇀u
+xxx
+weakly in L
+2
+(0,T;H
+−1
+loc
+(R)), (52)
+u
+ε
+k
+,xxxx
+⇀u
+xxxx
+weakly in L
+2
+(0,T;L
+2
+loc
+(R)). (53)
+These convergences are sufficient for passing to the limit in the linear part
+of the equation.
+Electronic Journal: http://diffjournal.spbu.ru/ 89Differential Equations and Control Processes, N. 4, 2026
+3.9 Convergence of the viscous term
+We show that the viscous term ε
+k
+u
+ε
+k
+,xxxxx
+tends to zero in L
+2
+(0,T;L
+2
+loc
+(R)).
+From the H
+2
+-estimate, we have
+ε
+k
+Z
+T
+0
+∥u
+ε
+k
+,xxxxx
+(s)∥
+2
+L
+2ds≤C(T).
+Hence,
+∥ε
+k
+u
+ε
+k
+,xxxxx
+∥
+2
+L
+2
+(0,T;L
+2
+)
+=ε
+2
+k
+Z
+T
+0
+∥u
+ε
+k
+,xxxxx
+∥
+2
+ds =
+=ε
+k
+ 
+ε
+k
+Z
+T
+0
+∥u
+ε
+k
+,xxxxx
+∥
+2
+ds
+ 
+≤C(T)ε
+k
+→ 0.
+Thus,
+ε
+k
+u
+ε
+k
+,xxxxx
+→ 0 in L
+2
+(0,T;L
+2
+(R)). (54)
+3.10 Convergence of the nonlinear term βuu
+x
+We prove that
+u
+ε
+k
+u
+ε
+k
+,x
+→uu
+x
+in the sense of distributions. (55)
+To do this, consider the difference:
+u
+ε
+k
+u
+ε
+k
+,x
+−uu
+x
+= (u
+ε
+k
+−u)u
+ε
+k
+,x
++u(u
+ε
+k
+,x
+−u
+x
+). (56)
+From (42) we have u
+ε
+k
+→u in L
+2
+(0,T;H
+1
+loc
+(R)). In particular,
+u
+ε
+k
+→u in L
+2
+(0,T;L
+2
+loc
+(R)), (57)
+u
+ε
+k
+,x
+→u
+x
+in L
+2
+(0,T;L
+2
+loc
+(R)). (58)
+Furthermore, from (45) and the embedding H
+2
+(R)⊂L
+∞
+(R) it follows
+∥u
+ε
+k
+∥
+L
+∞
+(0,T;L
+∞
+(R))
+≤C(T). (59)
+Let us estimate the first term in (56). For any function φ ∈ C
+∞
+0
+((0,T)×R),
+we have
+ 
+ 
+ 
+ 
+Z
+T
+0
+Z
+R
+(u
+ε
+k
+−u)u
+ε
+k
+,x
+φdxdt
+ 
+ 
+ 
+ 
+≤∥u
+ε
+k
+−u∥
+L
+2
+(0,T;L
+2
+suppφ
+)
+∥u
+ε
+k
+,x
+∥
+L
+∞
+(0,T;L
+∞
+)
+∥φ∥
+L
+2
+(0,T;L
+2
+)
+(60)
+≤C(T)∥u
+ε
+k
+−u∥
+L
+2
+(0,T;L
+2
+suppφ
+)
+→ 0, (61)
+Electronic Journal: http://diffjournal.spbu.ru/ 90Differential Equations and Control Processes, N. 4, 2026
+Let us estimate the second term in (56):
+ 
+ 
+ 
+ 
+Z
+T
+0
+Z
+R
+u(u
+ε
+k
+,x
+−u
+x
+)φdxdt
+ 
+ 
+ 
+ 
+≤∥u∥
+L
+∞
+(0,T;L
+∞
+suppφ
+)
+∥u
+ε
+k
+,x
+−u
+x
+∥
+L
+2
+(0,T;L
+2
+suppφ
+)
+∥φ∥
+L
+2
+(0,T;L
+2
+)
+(62)
+≤C(T)∥u
+ε
+k
+,x
+−u
+x
+∥
+L
+2
+(0,T;L
+2
+suppφ
+)
+→ 0, (63)
+where we used (58) and the boundedness of u in L
+∞
+(0,T;L
+∞
+loc
+) (which follows
+from (47) and the embedding H
+2
+⊂L
+∞
+).
+3.11 Convergence of the nonlinear term χ(u
+2
+)
+xx
+We prove that
+(u
+2
+ε
+k
+)
+xx
+→ (u
+2
+)
+xx
+in the sense of distributions. (64)
+We expand the derivative:
+(u
+2
+ε
+k
+)
+xx
+= 2(u
+ε
+k
+,x
+)
+2
++2u
+ε
+k
+u
+ε
+k
+,xx
+. (65)
+Consider the first term. From (58) we have u
+ε
+k
+,x
+→ u
+x
+in L
+2
+(0,T;L
+2
+loc
+). In
+addition, from (45) and the embedding H
+2
+⊂W
+1,∞
+it follows
+∥u
+ε
+k
+,x
+∥
+L
+∞
+(0,T;L
+∞
+(R))
+≤C(T). (66)
+Therefore, for any φ∈C
+∞
+0
+((0,T)×R)
+ 
+ 
+ 
+ 
+Z
+T
+0
+Z
+R
+ 
+(u
+ε
+k
+,x
+)
+2
+−(u
+x
+)
+2
+ 
+φdxdt
+ 
+ 
+ 
+ 
+=
+ 
+ 
+ 
+ 
+Z
+T
+0
+Z
+R
+(u
+ε
+k
+,x
+−u
+x
+)(u
+ε
+k
+,x
++u
+x
+)φdxdt
+ 
+ 
+ 
+ 
+≤∥u
+ε
+k
+,x
+−u
+x
+∥
+L
+2
+(0,T;L
+2
+suppφ
+)
+∥u
+ε
+k
+,x
++u
+x
+∥
+L
+∞
+(0,T;L
+∞
+suppφ
+)
+∥φ∥
+L
+2
+(0,T;L
+2
+)
+≤C(T)∥u
+ε
+k
+,x
+−u
+x
+∥
+L
+2
+(0,T;L
+2
+suppφ
+)
+→ 0.
+Thus,
+(u
+ε
+k
+,x
+)
+2
+→ (u
+x
+)
+2
+in the sense of distributions. (67)
+Consider the second term. From (42), we have u
+ε
+k
+→ u in L
+2
+(0,T;L
+2
+loc
+),
+and follows that u
+ε
+k
+,xx
+⇀u
+xx
+weakly in L
+2
+(0,T;L
+2
+loc
+). Moreover, from (59), we
+Electronic Journal: http://diffjournal.spbu.ru/ 91Differential Equations and Control Processes, N. 4, 2026
+seethatu
+ε
+k
+isboundedinL
+∞
+(0,T;L
+∞
+loc
+). Therefore, foranyφ∈C
+∞
+0
+((0,T)×R)
+ 
+ 
+ 
+ 
+Z
+T
+0
+Z
+R
+(u
+ε
+k
+u
+ε
+k
+,xx
+−uu
+xx
+)φdxdt
+ 
+ 
+ 
+ 
+=
+=
+ 
+ 
+ 
+ 
+Z
+T
+0
+Z
+R
+(u
+ε
+k
+−u)u
+ε
+k
+,xx
+φdxdt+
+Z
+T
+0
+Z
+R
+u(u
+ε
+k
+,xx
+−u
+xx
+)φdxdt
+ 
+ 
+ 
+ 
+≤ ≤∥u
+ε
+k
+−u∥
+L
+2
+(0,T;L
+2
+suppφ
+)
+∥u
+ε
+k
+,xx
+∥
+L
+2
+(0,T;L
+2
+suppφ
+)
+∥φ∥
+L
+∞
+(0,T;L
+∞
+)
++
++
+ 
+ 
+ 
+ 
+Z
+T
+0
+Z
+R
+u(u
+ε
+k
+,xx
+−u
+xx
+)φdxdt
+ 
+ 
+ 
+ 
+→ 0.
+Here the first term tends to zero due to (57) and the boundedness of u
+ε
+k
+,xx
+in
+L
+2
+(0,T;L
+2
+loc
+), and the second term tends to zero due to the weak convergence
+of u
+ε
+k
+,xx
+⇀u
+xx
+.
+Thus,
+u
+ε
+k
+u
+ε
+k
+,xx
+→uu
+xx
+in the distributional sense.
+3.12 Convergence of the time derivative
+From (45) and equation (50), it follows that ∂
+t
+u
+ε
+k
+is bounded in
+L
+2
+(0,T;H
+−2
+(R)). Therefore, there exists a subsequence (which we do not re-
+denote) such that
+∂
+t
+u
+ε
+k
+⇀∂
+t
+u weakly in L
+2
+(0,T;H
+−2
+(R)). (68)
+3.13 Limit equation
+Putting together convergences (51)–(55), (64), (68) and passing to the limit
+k→∞ in (50), we obtain
+∂
+t
+u+u
+xx
++σu
+xxx
++u
+xxxx
++βuu
+x
++χ(u
+2
+)
+xx
+= 0 (69)
+in the sense of distributions on (0,T)×R.
+Thus, the limit function u is a solution of the original equation (1).
+3.14 Initial conditions
+It remains to verify that u(0,·) = u
+0
+. From (45) and equation (50) it follows
+that u∈ C([0,T];H
+−2
+(R)) (or at least u∈ C
+w
+([0,T];H
+2
+(R))). Therefore, the
+Electronic Journal: http://diffjournal.spbu.ru/ 92Differential Equations and Control Processes, N. 4, 2026
+initial condition makes sense. From the convergence u
+ε
+k
+(0,·) = u
+ε
+k
+,0
+→ u
+0
+in
+H
+2
+(R), we obtain
+u(0,·) =u
+0
+in H
+2
+(R). (70)
+3.15 Uniqueness of a solution
+Let us prove the uniqueness of a solution to problem (1).
+Let u
+1
+,u
+2
+be two solutions with the same initial data
+u
+1
+(0,x) =u
+2
+(0,x) =u
+0
+(x).
+Let us denote the difference
+w =u
+1
+−u
+2
+.
+Subtracting the equations, we obtain
+w
+t
++w
+xx
++σw
+xxx
++w
+xxxx
++β(u
+1
+u
+1,x
+−u
+2
+u
+2,x
+)+χ((u
+2
+1
+)
+xx
+−(u
+2
+2
+)
+xx
+) = 0.
+Transforming the nonlinearities
+u
+1
+u
+1,x
+−u
+2
+u
+2,x
+=u
+1
+w
+x
++wu
+2,x
+,
+(u
+2
+1
+)
+xx
+−(u
+2
+2
+)
+xx
+= (w(u
+1
++u
+2
+))
+xx
+.
+Multiplication by 2w and integration overR:
+d
+dt
+∥w∥
+2
+L
+2−2∥w
+x
+∥
+2
+L
+2 +2∥w
+xx
+∥
+2
+L
+2 =−β Z
+(2u
+2,x
+−u
+1,x
+)w
+2
+dx
++2χ Z
+(u
+1
++u
+2
+)w
+2
+x
+dx−χ Z
+(u
+1,xx
++u
+2,xx
+)w
+2
+dx.
+We use interpolation
+∥w
+x
+∥
+2
+L
+2 ≤∥w∥
+L
+2∥w
+xx
+∥
+L
+2.
+By Young’s inequality with small δ > 0
+2∥w
+x
+∥
+2
+L
+2 ≤ δ 2
+∥w
+xx
+∥
+2
+L
+2 +C
+δ ∥w∥
+2
+L
+2.
+For the terms with β and χ, we use the boundedness of the solutions in
+L
+∞
+(0,T;H
+2
+)
+ 
+ 
+ 
+ 
+−β Z
+(2u
+2,x
+−u
+1,x
+)w
+2
+dx
+ 
+ 
+ 
+ 
+≤C(T)∥w∥
+2
+L
+2,
+ 
+ 
+ 
+ 
+2χ Z
+(u
+1
++u
+2
+)w
+2
+x
+dx
+ 
+ 
+ 
+ 
+≤C(T)∥w
+x
+∥
+2
+L
+2 ≤ δ 2
+∥w
+xx
+∥
+2
+L
+2 +C
+δ (T)∥w∥
+2
+L
+2,
+Electronic Journal: http://diffjournal.spbu.ru/ 93Differential Equations and Control Processes, N. 4, 2026
+ 
+ 
+ 
+ 
+−χ Z
+(u
+1,xx
++u
+2,xx
+)w
+2
+dx
+ 
+ 
+ 
+ 
+≤ δ 2
+∥w
+xx
+∥
+2
+L
+2 +C
+δ (T)∥w∥
+2
+L
+2.
+Recall our original energy identity (where all terms with w
+x
+and w are
+collected from the right-hand side)
+d
+dt
+∥w∥
+2
+L
+2 +2∥w
+xx
+∥
+2
+L
+2 = 2∥w
+x
+∥
+2
+L
+2 +C
+1
+(T)∥w
+x
+∥
+2
+L
+2 +C
+2
+(T)∥w∥
+2
+L
+2 (71)
+Here 2∥w
+x
+∥
+2
+L
+2
+came from the left-hand side (there was a term −2∥w
+x
+∥
+2
+L
+2
+),
+and C
+1
+(T)∥w
+x
+∥
+2
+L
+2
+is a nonlinear term with coefficient χ. Let’s combine them
+into a single term with a common bounded constant C
+3
+(T) = 2+C
+1
+(T)
+d
+dt
+∥w∥
+2
+L
+2 +2∥w
+xx
+∥
+2
+L
+2 ≤C
+3
+(T)∥w
+x
+∥
+2
+L
+2 +C
+2
+(T)∥w∥
+2
+L
+2 (72)
+Now, instead of∥w
+x
+∥
+2
+L
+2
+, we substitute the estimate we obtained in terms of
+δ d
+dt
+∥w∥
+2
+L
+2 +2∥w
+xx
+∥
+2
+L
+2 ≤C
+3
+(T)
+ 
+δ 2
+∥w
+xx
+∥
+2
+L
+2 +
+1
+2δ ∥w∥
+2
+L
+2
+ 
++C
+2
+(T)∥w∥
+2
+L
+2 (73)
+We expand the brackets and group terms with the same norms
+d
+dt
+∥w∥
+2
+L
+2 +2∥w
+xx
+∥
+2
+L
+2 ≤  
+δ·C
+3
+(T)
+2
+ 
+∥w
+xx
+∥
+2
+L
+2 +
+ 
+C
+3
+(T)
+2δ +C
+2
+(T)
+ 
+∥w∥
+2
+L
+2 (74)
+Since the inequality holds for any δ > 0, we can choose it so that the coef-
+ficient of∥w
+xx
+∥
+2
+L
+2
+on the right-hand side is strictly smaller than the coefficient
+2 on the left-hand side. Let’s say we want the condition to be satisfied:
+δ·C
+3
+(T)
+2
+≤ 1 (75)
+To do this, it is sufficient to fix:
+δ =
+2
+C
+3
+(T)
+(76)
+Let’s substitute this specific value of δ into our inequality. We denote
+the huge but finite constant at the second term as C
+4
+(T) =
+C
+3
+(T)
+2δ +C
+2
+(T) =
+C
+3
+(T)
+2
+4
++C
+2
+(T).
+We get:
+d
+dt
+∥w∥
+2
+L
+2 +2∥w
+xx
+∥
+2
+L
+2 ≤ 1·∥w
+xx
+∥
+2
+L
+2 +C
+4
+(T)∥w∥
+2
+L
+2 (77)
+Electronic Journal: http://diffjournal.spbu.ru/ 94Differential Equations and Control Processes, N. 4, 2026
+Let’s move∥w
+xx
+∥
+2
+L
+2
+from the right side to the left:
+d
+dt
+∥w∥
+2
+L
+2 +2∥w
+xx
+∥
+2
+L
+2−1·∥w
+xx
+∥
+2
+L
+2 ≤C
+4
+(T)∥w∥
+2
+L
+2 (78)
+d
+dt
+∥w∥
+2
+L
+2 +1·∥w
+xx
+∥
+2
+L
+2 ≤C
+4
+(T)∥w∥
+2
+L
+2 (79)
+Since∥w
+xx
+∥
+2
+L
+2
+is always non-negative (≥ 0), discarding it only strengthens
+the inequality:
+d
+dt
+∥w∥
+2
+L
+2 ≤C
+4
+(T)∥w∥
+2
+L
+2 (80)
+Integrate (80) from 0 to t:
+∥w(t)∥
+2
+L
+2 ≤∥w(0)∥
+2
+L
+2e
+C(T)t
+.
+But w(0,x) =u
+1
+(0,x)−u
+2
+(0,x) = 0. Therefore,
+∥w(t)∥
+2
+L
+2 = 0.
+Therefore, w≡ 0, i.e., u
+1
+=u
+2
+. Uniqueness is proved. □ 4 Conclusion
+In this paper, we have established the well-posedness of the Cauchy problem
+for a generalized fourth-order Kuramoto–Sivashinsky equation incorporating
+third-order dispersion, convective nonlinearity, and nonlinear diffusion on the
+real line. To overcome the absence of standard conservation laws and prevent
+potential gradient blow-up caused by the interplay of nonlinear terms, we em-
+ployed the viscous regularization method by introducing a sixth-order dissipa-
+tive term. Assuming sufficiently small initial data, we derived uniform a priori
+estimates independent of the regularization parameter using energy identities,
+classicalinterpolationinequalities, andthedynamicbarriermethod. Combined
+with uniform bounds on the time derivative and the Aubin–Lions compactness
+lemma, theseestimatesallowedustopasstothevanishingviscositylimitinthe
+sense of distributions and verify that the limit function satisfies both the gov-
+erning equation and the initial condition, while global uniqueness was proved
+via energy estimates and Gronwall’s inequality. The analytical framework de-
+veloped in this study provides a rigorous foundation for further qualitative
+investigations of higher-order dissipative-dispersive evolutionary equations, in-
+cluding their long-time asymptotic behavior and stability analysis.
+Electronic Journal: http://diffjournal.spbu.ru/ 95Differential Equations and Control Processes, N. 4, 2026
+References
+[1] Aspe H., Depassier M.C. Evolutionequation ofsurvacewavesin aconvect-
+ing fluid. Physical Review A, 1990; 22: 4135–4142.
+[2] Kuramoto Y., Tsuzuki T. On the formation of dissipative structures in
+reaction-diffusion systems. Progress of Theoretical Physics, 1975; 54(3):
+687–699.
+[3] SivashinskyG.I.Nonlinearanalysisofhydrodynamicinstabilityinlaminar
+flames—I. Derivation of basic equations. Acta Astronautica, 1977; 4(11-
+12): 1177–1206.
+[4] Benney D. J. Long waves on liquid films. Journal of Mathematics and
+Physics, 1966; 45(1-4): 150–155.
+[5] CohenB.I.andKrommesJ.A.andTangW.M.andRosenbluth,M.N.Non-
+linear saturation of the dissipative trapped-ion mode by mode coupling.
+Nuclear Fusion, 1976; 16(6): 971–992.
+[6] Kudryashov N. A. Solitary and Periodic Solutions of the Generalized
+Kuramoto–Sivashinsky Equation. Regular and Chaotic Dynamics, 2008;
+Vol.13(3), pp. 234–238.
+[7] Coclite G.M., di Ruvo L. On the Solutions for the Conserved Ku-
+ramoto–Sivashinsky Equation. Milan J. Math, 2025; (93): 75–107.
+[8] Coclite G.M., di Ruvo, L. A note on a Kawahara type equation. European
+Journal of Mathematics, 2026; 12(12).
+[9] Coclite G.M., di Ruvo, L. Existence results for the
+Kudryashov–Sinelshchikov–Olver equation. Proceedings of the Royal
+Society of Edinburgh: Section A Mathematics, 2021; 151(2):425–450.
+[10] Kudryashov N. A. Traveling wave solutions of the Kuramoto-Sivashinsky
+equation with nonlinear convection. Physics Letters A, 2026; Vol.585,
+131644.
+[11] Kudryashov N. A., Lavrova S.F. Dynamical features of the general-
+ized Kuramoto-Sivashinsky equation. Chaos, Solitons and Fractals, 2021;
+Vol.142, 110502.
+Electronic Journal: http://diffjournal.spbu.ru/ 96Differential Equations and Control Processes, N. 4, 2026
+[12] Humbu I., Muatjetjeja B., Motsumi T.G. et al. On the Integrability of
+an Extended Coupled Kuramoto–Sivashinsky System: Exact Solution and
+Conserved Vectors. Int. J. Appl. Comput. Math., 2026; 12(12).
+[13] SimonJ.CompactsetsinthespaceL
+p
+(0,T;B).AnnalidiMatematicaPura
+ed Applicata, 1987; Vol. 146,65–96.
+[14] Kudryashov N. A. Painlev´ e test, first integrals and exact solutions of non-
+linear dis sipative differential equations. Regular Chaotic Dynam., 2025;
+30(5), 819–836.
+[15] Kudryashov N. A. Implicit solitary waves for one of the generalized nonlin
+ear schrodinger equations. Mathematics, 2021; 9(23).
+[16] Kudryashov N. A. Simplest equation method to look for exact solutions of
+nonlinear differential equations. Chaos, Solitons and Fractals, 2005; 24(5),
+1217–1231.
+[17] Kudryashov N. A. One method for finding exact solutions of nonlin-
+ear differential equations. Commun. Nonlinear Sci. Numer. Simul., 2012;
+17(6),2248–2253.
+Electronic Journal: http://diffjournal.spbu.ru/ 97

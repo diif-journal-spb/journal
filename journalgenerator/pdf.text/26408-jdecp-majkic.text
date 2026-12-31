@@ -1,0 +1,5946 @@
+﻿dx
+dt
+6
+ 
+-
+?
+DIFFERENTIAL EQUATIONS
+AND
+CONTROL PROCESSES
+N. 4, 2026
+Electronic Journal,
+reg. N ΦC77-39410 at 15.04.2010
+ISSN 1817-2172
+http://diffjournal.spbu.ru/
+e-mail: jodiff@mail.ru
+Applications to physics
+Strong Mathematical Completion of Quantum Mechanics
+Zoran Majki´ c
+International Society for Research in Science and Technology
+email: majk.1234@yahoo.com
+Abstract. SQM (Statistical QM) is rigorously no-hidden-variables theory,
+based on Schr¨ odinger equation where the eigenvalues of Hamiltonian opera-
+tor are possible outcomes of total energies and wavefunction are correspond-
+ing eigenvectors representing probability density (epistemic functions) that the
+outcome of measurement (in quantum ensemble) will have a particular eigen-
+value. So, Schr¨ odinger’s wavefunction can not represent a real individual par-
+ticle and hence shows that SQM is an incomplete theory as noted by Einstein
+and we represent a particle by ontological complex wavefunction, based on its
+energy-density and principle of least action. Thus, based on Noether’s continu-
+ity equation of energy-density flow (hidden variable), we take in consideration
+theontologicalversionofSchr¨ odingerequation,wheretheHamiltonianoperator
+is substituted by classical ontological operator, derived from particle’s hidden
+variables. Then, we demonstrate how by quantization of this ontological PDE
+of a massive particle we derive the statistical Schr¨ odinger equation and explain
+whyinthisprocessthehiddenvariablesdisappear. Finally,wedefinetheclassi-
+calensemble ofrepeatedmeasurementsofrealparticlewithidenticallyprepared
+measurement systems, and derive the Born rule for it.
+InthiswaynotonlyIQMandSQMaretwocomplementarypartsofQM,giving
+the same results as demonstrated previously, but we show that the statistical
+QM can be derived from the more sophisticated IQM classical theory of indi-
+vidualparticles. So,weobtainedthestrongcompletionofQuantumMechanics.
+Keywords: Classical Mechanics, Quantum Mechanics.Differential Equations and Control Processes, N. 4, 2026
+1 Introduction to Statistical Quantum Mechanics
+(SQM)
+Every description of an experiment on a microscopic system is essentially sta-
+tistical. Typicallyoneperformsanexperimentonasampleconsistingofsimilar
+microscopicsystems. Inanidealizedtheoreticaldescriptionweviewsuchanex-
+perimentasequivalenttoperformingasequenceofmeasurementsoneach(now
+supposedly identical) microscopic system in isolation. This generates a definite
+result for each individual experiment, and the statistics of the distribution of
+results is described by SQM (standard Statistical Quantum Mechanics). The
+abstraction of an experiment shows that SQM describes the statistical outcome
+ofanexperimentperformedonanquantum ensemble ofidenticalmicrosystems.
+UnlikeGeneralRelativity(GR),currentSQMisaprobabilistictheory. This
+means it only tells us the chance that a measurement has a certain outcome.
+Makinganobservationforcesasystemtochooseonepossiblevalue. Thusitwas
+insomewayreducedtoanepistemologicaldiscipline,basednotonaaffirmative
+model of the nature but only on the image that we can have by experimental
+measurements. Although it is not publicly stated too frequently, Einstein had
+grave doubts about the various aspects of quantum mechanics. Much of the
+wary has revolved around the role of the observer and over the question of
+whether quantum mechanics is an objective theory or not. In previous history
+ofdevelopmentofquantumtheory,wehaveonlytheinitialworkofEinsteinand
+that of de Broglie oriented to an individual particle, that is to the Individual-
+particle Quantim Mechanics (IQM), and not to a statistical ensemble.
+In the non-relativistic case, in the standard SQM, a massive elementary
+particlewithrest-massm
+0
+isrepresentedbyprobabilisticcomplexwavefunction
+ψ(t,
+− →
+r) which defines the probability density ψ ψ, and Schr¨ odinger equation,
+based on the Hamiltonian (Schr¨ odinger defined his famous differential equation
+[2])
+iℏ
+∂ψ ∂t
+=
+b
+Hψ (1)
+which is based on the Hamiltonian (total energy)
+H(t,
+− →
+r,
+− →
+p) =E
+k
++V
+e
+=
+X
+j
+p
+2
+j
+2m
+0
++V
+e
+(
+− →
+r) =
+|
+− →
+p|
+2
+2m
+0
++V
+e
+(
+− →
+r) (2)
+for the momentum vector
+− →
+p and time-independent potential energy V
+e
+and
+3D position vector
+− →
+r = (q
+1
+,q
+2
+,q
+3
+), we define the corresponding Hamiltonian
+Electronic Journal: http://diffjournal.spbu.ru/ 130Differential Equations and Control Processes, N. 4, 2026
+operator (by quantization transformation of momentum vector
+− →
+p 7→ b p≡−iℏ∇ =
+3
+X
+j=1
+−iℏ
+∂
+∂q
+j
+(3)
+so that:
+b
+H =
+3
+X
+j=1
+−ℏ
+2
+2m
+0
+∂
+2
+∂q
+2
+j
++V
+e
+(q
+1
+,q
+2
+,q
+3
+) =
+−ℏ
+2
+2m
+0
+∇
+2
++V
+e
+(
+− →
+r) (4)
+So, given an Hermitian operator
+b
+A, we can use the normalized solutions ψ of
+the Schr¨ odinger equation, such that the scalar (inner) product
+⟨ψ|ψ⟩ =
+Z
+ψψdV = 1 (5)
+means that the integration of the probability density ψψ in whole 3D space is
+equal to one, the average value of this operator is defined by:
+b
+A
+av
+=⟨ψ|
+b
+A|ψ⟩ =
+Z
+ψ b
+AψdV (6)
+with deterministic evolution in time of the wavefunction for any fixed 3D point
+− →
+r
+ψ(t) =U(t)ψ(0) (7)
+for unitary U(t).
+From the fact that ψ(t,
+− →
+r) are vectors of the Hilbert space, with the vector
+basis derived from the eigenvalues of the Hamiltonian operator
+b
+H, it is possible
+to make a linear composition of these vectors (linear vector space) leading to
+the superposition and to the introduction also the operators b α for the total
+energy, momentum and position.
+Einstein supported his opinion concerning the incomplete representation of
+SQM by asking whether the ψ wavefunction describes ”a real condition or a
+mechanical system”. For this purpose, he selected a periodic system which,
+according to SQM, possessed discrete energy states E
+1
+,E
+2
+,... (eigenvalues of
+the Hamiltonian operator). Now, if the system in the lowest state E
+1
+were per-
+turbed during a finite time by a small force, the wavefunction can be written
+as ψ =
+P
+∞
+j=1
+c
+j
+ψ j
+with |c
+1
+| ≈ 1 and |c
+j
+|,j = 2,3,..., very small quantities.
+But, he argued that ψ can not describe a real condition of the system, be-
+cause this should have an energy exceeding E
+1
+by a small amount and hence
+it would lie between E
+1
+and E
+2
+, which is excluded by SQM. ”Our ψ-function
+Electronic Journal: http://diffjournal.spbu.ru/ 131Differential Equations and Control Processes, N. 4, 2026
+represents rather a statistical description in which c
+j
+represent probabilities of
+the individual energy values”, Einstein suggested:
+”The ψ-function does not in any way describe a condition which could be
+that of a single system; it relates rather to many systems ”to an ensemble of
+systems” in the sense of statistical mechanics”.
+Initially Schr¨ odinger intended his wavefunction as a real physical density of
+an individual particle, but it was demonstrated to be wrong, and the solution
+wastheBorninterpretationasaprobabilitydensitytofindaparticleinagiven
+position. The Schr¨ odinger complex wavefunction can be written by ψ(t,
+− →
+r) =
+p
+ρ(t,
+− →
+r)e
+iφ(t,
+− →
+r)
+where e
+−iφ(t,
+− →
+r)
+isaplain-wavepracticallypresentinwhole3-D
+spacefromthefactthat
+− →
+r isafreepositionvector-variable. Thus,wavefunction
+ψ is is non-local and we obtain the positive probabilistic density ρ, current
+− →
+ȷ
+and continuity equation,
+ρ(t,
+− →
+r) =ψψ,
+− →
+ȷ ≡ ℏ
+i2m
+0
+(ψ∇ψ−(∇ ψ)ψ) =ρ(t,
+− →
+r)(
+ℏ
+m
+0
+∇φ(t,
+− →
+r))
+∂
+∂t
+ρ+∇· − →
+ȷ = 0 (continuity equation) (8)
+where
+ℏ
+m
+0
+∇φ(t,
+− →
+r) although appears to play the role of vector-velocity it does
+not represent the velocity at point (t,
+− →
+r) since simultaneous measurement of
+positionandvelocityviolatesuncertaintyprinciple. Consequently, ifweassume
+that the Schr¨ odinger equation can be applied to an individual particle, we
+obtain the results that are inconsistent with physical reality. The Schr¨ odinger
+wavefunction in SQM describes the properties of the ensemble.
+Generally, almost all ”strange” results obtained in conventional SQM are
+obtainedwhenSQMmethodsareappliedtothecaseswhichareoutofitsproper
+statisticaldomain. InSQMwecannotspeakaboutatrajectoryofanindividual
+particle. Note that SQM do not preclude that individual particles (systems)
+have definite values for all observables, but only that within the realm of SQM
+we can not create an ensemble to prove it. In fact, in the complementary part
+of quantum theory, provided by IQM for the individual particles (systems), we
+have not such problem and all observables have definite values (computable as
+integrals, that is, as average values of the operators).
+Thestatisticalensembleinterpretation (EI)makesdistinctionbetweenthese
+complex wavefunctions and the physical entities involved. The physical entities
+are, for example, the electrons (an electron occupies a finite region of space
+which can not, at the same time, be occupied by another massive particle),
+Electronic Journal: http://diffjournal.spbu.ru/ 132Differential Equations and Control Processes, N. 4, 2026
+but the wavefunctions are abstract (non-physical) mathematical concepts char-
+acterising probabilistically the positions of the particles just as the action8 in
+classical mechanics is a function characterizing the classical paths of particles.
+The explanation of the laws underlying SQM themselves need be expected only
+intheIQMtheorywhichismorefundamentalbecauseisnotstatisticalbutcon-
+siders the individual systems and particles. Thus, by providing the completion
+of quantum theory by new IQM, we dissolve the ”mystery” from the quantum
+theory, andprovidetheonlyphysicallyfoundedensembleinterpretation(EI)to
+the SQM, and hence by eliminating definitely the Copenhagen interpretation
+from the quantum theory. The most prominent supporters of such an interpre-
+tationwasAlbertEinsteinand, afterhim, LeslieBallentine[4]. AlbertEinstein
+supported EI by the following words [3]:
+”The attempt to conceive the quantum-theoretical description as the com-
+plete description of the individual systems leads to unnatural theoretical inter-
+pretations, which become immediately unnecessary if one accepts the interpreta-
+tion that the description refers to ensembles if systems and not to the individual
+systems”.
+The EI of SQM claims that it is minimalist, making the fewest assumptions
+about the meaning of the Schr¨ odinger wavefunction ψ, and proposes to take to
+the fullest extent the statistical interpretation of Max Born. The attraction of
+the EI is that it immediately dispenses with the metaphysical issues associated
+with reduction (collapse) of the state vector (wavefunction) ψ, Schr¨ odinger cat
+states, and other issues related to the concepts of multi-simultaneous states.
+The EI postulates that the wavefunction is never physically required to be
+reduced (collapsed). It is clear that on each measurement, only one of the
+possible states will be observed, but there is no requirement for any notion of
+collapse of the wavefunction. The state ψ is not taken to be physically real
+or to be a literal summation of states. The wavefunction ψ is taken to be an
+abstract statistical (epistemic) function that the people need in the presence of
+uncomplete knowledge (but the nature does not epistemic concepts to exists,
+andalwaysobeysthephysicallaws),onlyapplicabletothestatisticsofrepeated
+preparation procedures for the measurements, similar to Statistical Classical
+Mechanics (SCM).
+TheensembleinSQMisdescribedbynormalizedprobabilistic-density(with
+purestateoperator|ψ⟩⟨ψ|)ofthecomplexwavefunctionψ, suchthatthescalar
+productm from (5), is⟨ψ|ψ⟩≡ R
+ψψdV = 1, and the results of measurement of
+an observable quantity A (of a linear Hermitian operator
+b
+A, such that for any
+Electronic Journal: http://diffjournal.spbu.ru/ 133Differential Equations and Control Processes, N. 4, 2026
+basis vectore
+k
+of this Hilbert space
+b
+Ae
+k
+=α k
+e
+k
+, where α k
+∈R, and any vector
+ψ =
+P
+k
+c
+k
+e
+k
+with c
+k
+=⟨e
+k
+|ψ⟩∈C) for the entire ensemble can be described as
+follows:
+1. Onlyeigenvaluesα k
+canbeobtained,oneofthemfor”eachmeasurement
+onanindividualsystemintheensemble”. Collectingthedataontheindividual
+measurements yields the statistical information.
+2. Bornrule: Eachpossiblevalueα k
+showsupwithprobabilityP
+k
+=|c
+k
+|
+2
+=
+c
+k
+c
+k
+= |⟨e
+k
+|ψ⟩|
+2
+. This probability depends on the sample, described by the
+normalized wavefunction ψ, and it depends on the observable being measured
+(through its eigenfunction e
+k
+).
+3. After measuring A, the initial ensemble is splitting up in subensembles,
+onecorrespondingtoeachofthepossibleeigenvaluesα k
+. Thewavefunctionthat
+describes the subensemble corresponding toα k
+is the corresponding normalized
+eigenstate e
+k
+.
+4. If we would continue to pursue with some further measurements on the
+complete ensemble, we would work with each of the subensembles described by
+e
+k
+, and collect the results by summing over each subensemble and multiplying
+this subresult with the respective probability P
+k
+.
+So, the ensemble interpretation provides a consistent statistical framework
+for the SQM which can not be applied to the deterministic classical quantum
+theoryIQMfortheindividualsystems(particles). Ontheotherhand,theusual
+formofSQMdoes not say anything about actual deterministic causes that lie be-
+hind the probabilistic quantum phenomena. Thisfactisoftenusedtoclaimthat
+SQM implies that nature is fundamentally random. SQM declared the rigor-
+ous no-hidden-variable theorems. These theorems are often used to claim that
+hidden variables cannot exist and, consequently, that nature is fundamentally
+random. However, this assumption alone is not sufficient to provide a theorem
+and, moreover, such assumption is not valid: the hidden variables (the flux of
+energy-density of an individual massive particle) are used in IQM, provided in
+next section, and they do not violate the principle of locality. Therefore, the
+claim that quantum theory implies fundamental randomness is only a myth.
+Previous Classical to Quantum Mechanics Method: In this derivation
+of statistical Schr¨ odinger equation from classical deterministic IQM theory of
+individual particles, we will use the operatorial formulation of this classical
+IQM. This method has been used by Koopman and von Neumann (KvN) in
+1931-32 [7, 8], and has been based on statistical classical mechanics of Gibbs’
+Electronic Journal: http://diffjournal.spbu.ru/ 134Differential Equations and Control Processes, N. 4, 2026
+ensemble concept [5], for a mechanical system withn degrees of freedom, where
+the elementary phase volume is equal to dx≡ dr
+1
+...dr
+n
+dp
+1
+...dp
+n
+= dx
+1
+...dx
+6n
+,
+where
+− →
+r
+i
+arethegeneralizedcoordinatesand
+− →
+p
+i
+arethegeneralizedmomentum
+of the system. The phase volume of a finite phase region V
+P
+⊆ M is equal to
+the 6n-dimensional integral
+R
+V
+P
+dx. In general, an ensemble is defined by its
+phase space distribution function f(t,x), for x ∈ M, which may possibly de-
+pend explicitly on time t. Let∇
+x
+be the 6n-dimensional gradient on the phase
+space∇
+x
+≡ (
+∂
+∂
+− →
+r
+1
+,...,
+∂
+∂
+− →
+r
+n
+,
+∂
+∂
+− →
+p
+1
+,...,
+∂
+∂
+− →
+p
+n
+) = (
+∂
+∂x
+1
+,...,
+∂
+∂x
+6n
+) and the ’velocity vector’ in
+phase space at a point x, which can be seen as the vector of the velocity field
+W at a point x, w = W(x)≡ dx
+dt
+= (
+dx
+1
+dt
+,...,
+dx
+6n
+dt
+) = (
+d
+− →
+r
+1
+dt
+,...,
+d
+− →
+r
+n
+dt
+,
+d
+− →
+p
+1
+dt
+,...,
+d
+− →
+p
+n
+dt
+) =
+(
+∂H
+∂
+− →
+p
+1
+,...,
+∂H
+∂
+− →
+p
+n
+,− ∂H
+∂
+− →
+r
+1
+,...,− ∂H
+∂
+− →
+r
+n
+), if the system is described by Hamilton’s equations
+of motion, so that we have that this ’velocity vector’ has zero divergence in
+Hamiltonian systems,
+∇
+x
+·w≡∇
+x
+·(
+dx
+dt
+) =
+n
+X
+i=1
+(
+∂
+2
+H
+∂
+− →
+r
+i
+∂
+− →
+p
+i
+− ∂
+2
+H
+∂
+− →
+p
+i
+∂
+− →
+r
+i
+) = 0 (9)
+and the system’s phase volume remains constant when the system moves (Li-
+ouville’s theorem). In fact, the phase space probabilistic density function f,
+such that at each instance of time t,
+R
+M
+f(t,x)dx = 1, must satisfy the Liou-
+ville’s equation [6] for the divergence-less flows, which is just a version of the
+Noethercontinuityequationfortheconservedcurrent
+1
+, which, forsystemsgov-
+erned by Hamiltonian dynamics (9), reduces to Liouville’s equation (or Gibbs’s
+”conservation of density in phase space”):
+df(t,x)
+dt
+=
+∂f(t,x)
+∂t
++
+dx
+dt
+∇
+x
+f(t,x) = 0 (10)
+That is, viewing the motion through phase space as a ”fluid flow” of system
+points, the theorem that the convective derivative of the density,
+df(t,x)
+dt
+, is zero
+follows from the Noether’s equation of continuity by noting that the ”velocity
+field”
+dx
+dt
+in phase space has zero divergence (which follows from Hamilton’s
+relations).
+ThestartingpointoftheirworkisthepossibilityofdefiningaHilbertspace
+of complex and square integrable classical ”wave” functions ψ c
+(t,x) such that
+f(t,x)≡|ψ c
+(t,x)|
+2
+=ψ c
+(t,x)ψ c
+(t,x) (11)
+1
+The probability density f in phase space can be defined as the relative number density of the phase points
+associated with an infinite statistical ensemble. The statistical ensemble have to be infinite because otherwise f
+would be a step function with an a.e. null derivative. Imposing some conditions on the statistical ensemble and
+usingtheRadon-Nikodymtheorem, onecanrigorouslydefinef asafunctionwithcontinuouspartialderivatives
+over all the phase space.
+Electronic Journal: http://diffjournal.spbu.ru/ 135Differential Equations and Control Processes, N. 4, 2026
+can be interpreted as a probability density of finding a particle at the point
+(t,x)ofthephasespace. So, KvNproposedtoextendittoacomplex”classical
+wave function” in the phase-space
+ψ c
+(t,x) =
+p
+f(t,x)e
+i
+ℏ
+S(t,x)
+(12)
+with the inner product defined in the phase-space as ⟨ψ c
+1
+,ψ c
+2
+⟩ ≡ R
+ψ c
+1
+ψ c
+2
+dx.
+The relations presented above represent the basic equations of the KvN theory,
+as developed by Gozzi, Mauro [9], and others. In the KvN formulation of
+Statistical Classical Mechanics (SCM) the Hilbert space is made up of complex
+”wave functions” over the phase space variables. It was demonstrated, recently
+in 2017, [10] that the proper physical meaning of the phase-space function
+S(t,x)istheclassicalaction(see(12)in[10])duringthechangingofthephase-
+space from the initial value x
+0
+(at t = 0) to the value x
+t
+at some later time
+t> 0. So, it is obtained the Liouville equation for the ’classical wave function’
+in the phase-space (the equation (19) in [10]) :
+(
+ℏ
+i
+∂
+∂t
++
+n
+X
+i=1
+[− ℏ
+i
+∂H
+∂r
+i
+∂
+∂p
+i
++
+∂H
+∂p
+i
+(
+ℏ
+i
+∂
+∂r
+i
+−p
+i
+)]+H(x))ψ c
+(t,x) = 0 (13)
+Remark: Quantization principle: The ”quantization” of the classic wave
+equationhastosubstitutethe”classicalwavefunction”ψ c
+(t,r
+1
+,...,r
+n
+,p
+1
+,...,p
+n
+)
+by the quantum wavefunction ψ(t,r
+1
+,...,r
+n
+) by elimination of all momentum
+components,sothat
+∂
+∂p
+i
+ψ = 0,andbyreplacingthemomentump
+i
+withitsquan-
+tumoperator
+ℏ
+i
+∂
+∂r
+i
+usedforquantizationoftheHamiltonianusedbySchr¨ odinger
+in (1).
+So, the classical wave equation above reduces into the following quantum
+equation (
+ℏ
+i
+∂
+∂t
++H(r
+1
+,...,r
+n
+,
+ℏ
+i
+∂
+∂r
+1
+,...,
+ℏ
+i
+∂
+∂r
+n
+))ψ(t,r
+1
+,...,r
+n
+) = 0, which is just the
+Schr¨ odinger equation. This derivation shows that the version (13) of the Liou-
+ville equation may be interpreted as classical counterpart of the Schr¨ odinger
+equation. The common quantization rule, replacing a momentum p
+i
+by a
+derivative−iℏ
+∂
+∂q
+i
+, can be understood as part of a projection from phase space
+(t,x) = (t,r
+1
+,...,r
+n
+,p
+1
+,...,p
+n
+) to configuration space (t,r
+1
+,...,r
+n
+) for n parti-
+cles.
+□ Thus, in next we will use this method where the phase space is replaced by
+4D Minkowski timespace, the probability density f(t,x) in phase space by the
+rest-mass energy-density Φ m
+(t,
+− →
+r), the classical action S(t,x) by classical least
+action S(t,
+− →
+r
+T
+) on particle’s trajectory
+− →
+r
+T
+(t), and ψ c
+(t,x) =
+p
+f(t,x)e
+i
+ℏ
+S(t,x)
+is replaced by ontological wavefunction Ψ of an individual particle.
+Electronic Journal: http://diffjournal.spbu.ru/ 136Differential Equations and Control Processes, N. 4, 2026
+2 Short Introduction of Ontological IQM Theory of In-
+dividual Particles
+The problem about an incompleteness of Quantum Mechanics was discussed
+from the beginning of the early development of the Quantum Mechanics bused
+on the concepts of the point-like elementary particles. Nevertheless, even one
+century since its birth, many problems related to interpretation of this the-
+ory persists: non-local effects of entagled states, wave function reduction and
+the concept of measurement in QM, the transition from a microscopic proba-
+bilistic world to a macroscopic deterministic world an so on. A possible way
+out from these problems would be if QM represents a statistical approximation
+(suggestion dating since the EPR (Einstein, Podolsky, Rosen) paper of 1935)
+of an unknown deterministic theory, where all observables have defined values
+fixed by ’hidden’ unknown variables. The main idea of Einstein to resolve this
+problem has been to consider a massive elementary particle not as a point-like
+object. So, he proposed the idea that a real physical massive particle can be
+represented by the packet of energy density localized at each instance of time
+in a small 3D volume. My most important teacher is Albert Einstein, with this
+message in [15]:
+”We could therefore regard matter as being constituted by the regions of
+space in which the field is extremely strong. A thrown stone is, from this point
+of view, a changing field in which the states of the greatest field intensity travel
+trough space with the velocity of stone. There is no place in this new kind of
+physics both for the field and the matter, for the Field is the only reality...and
+the laws of motion would automatically follow from the laws of field”
+and Luis de Broglie [16]:
+”In my view, the wave is a physical one having a very small amplitude which
+cannot be arbitrarily normed, and which is distinct from the ψ wavefunction.
+The latter is normed and has a statistical significance in the usual quantum me-
+chanical formalism... For me, the [individual]particle, precisely located in space
+at every instant, forms on the v wave a small region of high energy concentra-
+tion, which may be likened in a first approximation, to a moving singularity.”
+These principles has been accepted at a very beginning of my research
+[17, 18, 19, 20].
+By completion of Quantum Mechanics we mean that this theory should be
+consistent with obtained results of quantum mechanics, so that it should fully
+reproduceallthequantumoutcomesbutitcouldprovideamorerefineddescrip-
+Electronic Journal: http://diffjournal.spbu.ru/ 137Differential Equations and Control Processes, N. 4, 2026
+tionofthemicroscopicreality. Thefamilyofcompletionsofquantummechanics
+hasbeenusuallydenotedashiddenvariablemodels,althoughmorerecentlythe
+term ’ontological models’ is preferred. In an ontological model of quantum me-
+chanics there is a deeper specification of the state of the particle, and in this
+approach to completion I specified these states by the energy-density distribu-
+tions of a given particle in the Minkowski time-space. Such an ontic state, also
+not fully accessible (non fully observable by the measurements, represents the
+complete description of an elementary particle (or of the system of elementary
+particles), in order to be able to compute from it all properties of a particle as,
+for example, its rest-mass, position, speed, momentum, total energy, etc... The
+main part of this research program to define the ontological wavefunctions Ψ and new equations for them has been provided by three volumes [21, 22, 23],
+and by my Research Gate open-access book [24].
+The idea about inadequate representation of a given individual elementary
+particles is based also on the fact that the Hamiltonian operators are adequate
+mainly to find the set of all possible energy levels which possibly can have
+a particle in a given situation, and to associate a probability to each such a
+possible energy level. However, the differential wave-function equations based
+on the Hamiltonian are not adequate to represent the current state, proper-
+ties and concrete deterministic trajectory of a given individual particle with a
+given energy-momentum level. We need a new complementary set of quantum
+operators and differential equations, to describe the ’reality’ of such an individ-
+ual concrete particle, as a deterministic system of the time-evolution of such a
+concrete particle with appropriate Hilbert spaces.
+The proposed completion of QM theory, with the new non-probabilistic
+equations and a new mathematical basis for the deterministic quantum me-
+chanics, presented here as a conservative extension of the Standard Quantum
+Mechanics by non point-like elementary particles, can reshape our view of the
+quantumworld, allowingustoincludealsoclassicalgravityandtoanswersome
+of the deep unresolved questions at the heart of quantum mechanics. This new
+theory of particles is a constructive approach where the massive particles are
+not point-like but the 3D conservative distributions of energy/matter in afinite
+volume (for each fixed time-instance) during their propagation. Thus, it avoids
+the infinitary problems of the inverse square low for gravitational and electric
+forces,andmaybeusedasaformalbasisfortheEinstein’sunificationtheory. It
+isknownthatifthemassmoftheparticleisinsideaspherewithSchwarzschild
+radius r
+s
+=
+2Gm
+c
+2
+than it would become a black hole. Hence, it is clear that the
+Electronic Journal: http://diffjournal.spbu.ru/ 138Differential Equations and Control Processes, N. 4, 2026
+massive particles can not be a point-like particles as in SQM, and that we need
+the non point-likemodels forthe massiveparticles inorder torender valid both
+special and general relativity theory for the quantum mechanics.
+There is no single universally agreed scientific meaning of the word mat-
+ter. Scientifically, the term mass is well-defined (it is a mathematical relation
+between magnitude of external force acting on a matter body and the body’s
+linear acceleration, for any kind of bodies in the time-space, thus also for the
+particles), but matter is not. In my approach the matter is different from the
+rest-mass(whichisonlyaphysicalpropertyofthematter),andthatallparticles
+are composed by matter.
+Still, special relativity shows that matter may disappear by conversion into
+energy,eveninsideclosedsystems,anditcanalsobecreatedfromenergy,within
+such systems. The quantity of energy remain the same during a transformation
+of matter (which represents a certain amount of energy) into non-material (i.e.,
+non-matter) energy. This is also true in the reverse transformation of energy
+into matter.
+In what follows, we considered the matter as a stuff from which is build any
+particle, but it will be used the more rigorous physical concept of its observable
+rest-mass energy propertythatistime-invariantinanygiveninertialMinkowski
+referenceframe(itisfundamentalexperimentalproperty,becauseeachphysical
+experiment is strictly connected to its locally-flat inertial reference frame).
+Remark: Here, for the non-relativistic case, we will consider the standard 3D
+open space dimensions with the time dimension. So, a vector of position in this
+time-time4-dimensionalsystemisgivenbytheMinkowskitetrad (4-dimensional
+vectorbase)(e
+0
+,e
+1
+,e
+2
+,e
+3
+)andtherealsη ij
+=e
+i
+·e
+j
+,wherethematrix(η ij
+)(and
+its inverse (η ij
+) ) is given by the metric tensor
+(η ij
+) = (η ij
+) =diag(1,−1,−1,−1) =
+
+
+
+
+
+
+1 0 0 0
+0 −1 0 0
+0 0 −1 0
+0 0 0 −1
+
+
+
+
+
+
+(14)
+so that
+1. Any point of this time-space is given by a position four-dimensional vector
+(or Minkowski tetrad [1])
+r
+4
+=q
+0
+e
+0
++q
+1
+e
+1
++q
+2
+e
+2
++q
+3
+e
+3
+=cte
+0
++xe
+1
++ye
+2
++ze
+3
+=cte
+0
++
+− →
+r,
+where t is the time (i.e., ct is the time-like component of
+− →
+r
+4
+, where c is the ve-
+locityoflightinthevacuum)and
+− →
+r =xe
+1
++ye
+2
++ze
+3
+isanordinaryEuclidean
+Electronic Journal: http://diffjournal.spbu.ru/ 139Differential Equations and Control Processes, N. 4, 2026
+vector with three spatial coordinates x,y,z, and with squared Minkowski norm
+∥r
+4
+∥
+2
+≡r
+4
+·r
+4
+= (ct)
+2
+−x
+2
+−y
+2
+−z
+2
+, and∥
+− →
+r∥
+2
+≡− − →
+r · − →
+r =x
+2
++y
+2
++z
+2
+≥ 0.
+2. The 4-dimensional angular wavenumber,
+k
+4
+=k
+t
+e
+0
++k
+x
+e
+1
++k
+y
+e
+2
++k
+z
+e
+3
+≡ ω
+c
+e
+0
++
+− →
+k,
+whereℏ =
+h
+2π istheDirac’sconstant,forthePlanck’sconstanth = 6.6210
+−34
+Js.
+ω is the angular frequency and
+− →
+k = k
+x
+e
+1
++k
+y
+e
+2
++k
+z
+e
+3
+, with k
+2
+= ∥
+− →
+k∥
+2
+=
+k
+2
+x
++ k
+2
+y
++ k
+2
+z
+, is the spatial component of the angular wavenumber vector:
+k
+x
+=
+2π λ x
+, k
+y
+=
+2π λ y
+, k
+z
+=
+2π λ z
+, where λ x
+,λ y
+,λ z
+are spatial wavelengths w.r.t
+the axes x,y and z respectively.
+De Brogle established that each 4-momentum vector of a given particle p
+4
+de-
+fines the angular wavenumber vector k
+4
+, such that p
+4
+=ℏk
+4
+=
+ℏω
+0
+c
+e
+0
++
+− →
+p =
+E
+c
+e
+0
++
+− →
+p, where
+− →
+p = ℏ
+− →
+k is the 3-dimensional momentum (obtained from
+derivative of Lagrangian) and H =ℏω
+0
+the total particle’s energy.
+3. ∇ ≡ e
+1
+∂
+∂x
++e
+2
+∂
+∂y
++e
+3
+∂
+∂z
+is the gradient, so that the Laplacian is defined
+by
+△≡−∇
+2
+=
+∂
+2
+∂x
+2
++
+∂
+2
+∂y
+2
++
+∂
+2
+∂z
+2
+; and divergence,∇· − →
+v ≡ ∂v
+x
+∂x
++
+∂v
+y
+∂y
++
+∂v
+z
+∂z
+.
+□ Fundamental assumption in this theory of the elementary particles is that they
+can be represented in the n-dimensional pseudo-Euclidean Minkowski space,
+with 1+3 open time-space dimensions (14), by the complex wave-packets (the
+Einstein’sproposedfieldintheformofageneralizedFourierexpression)Ψ[17],
+based on the fact that ω depends on
+− →
+k,
+Ψ(r
+4
+) =
+Z
+C(k
+4
+)e
+i(−k
+4
+r
+4
+)
+dk =
+Z
+− →
+k∈R
+3
+A(
+− →
+k)e
+i(− − →
+k
+− →
+r−ω(
+− →
+k)t)
+dk
+=
+Z Z Z
++∞
+−∞
+A(
+− →
+k)e
+i(k
+x
+x+k
+y
+y+k
+z
+z−ω(
+− →
+k)t)
+dk
+x
+dk
+y
+dk
+z
+(15)
+where A(
+− →
+k) = C(k
+4
+) (because the component k
+t
+=
+ω(
+− →
+k)
+c
+is a function of
+− →
+k)
+2
+,
+such that
+Φ m
+(r
+4
+) =|Ψ|
+2
+= ΨΨ (16)
+is the real rest-mass energy density of the massive elementary particle, and by
+2
+Moreover, from the fact that a time-space perturbation Ψ is just a local time-space curvature (from the
+General Relativity point of view), only if the particle follows the time-space geodesics (that is, when propagates
+with a constant velocity) then the complex coefficients A(
+− →
+k) in (15) are constant, that is does not depend on
+time-space; Otherwise, during the accelerations, the particle changes locally the time-space geometry, and the
+coefficients A(
+− →
+k) become dependent both on time and space (i.e, time-space dependent).
+Electronic Journal: http://diffjournal.spbu.ru/ 140Differential Equations and Control Processes, N. 4, 2026
+definition of the real function Φ =
+√
+Φ m
+and r
+4
+substituted by (t,
+− →
+r), from
+derivation in Section 2 in [23], we obtain the mathematical representation of
+anyindividual massiveobject(elementaryparticlesandallboundmulti-particle
+material objects of Universe) by ontological wavefunction
+Ψ = Φ(t,
+− →
+r) e
+−iφ
+T
+(17)
+(different from epistemological Schr¨ odinger’s wavefunctions denoted by ψ) is
+only a mathematical representation of two fundamental physical phenomena
+that determine the movement of each material object at a given time-instance
+t:
+  Object’s rest-mass energy-density, delimited in a finite 3-D space at each
+instance of time t and where
+− →
+r is a free 3-D vector-variable (a space
+point) differently from the derived (non free) vector variable
+− →
+r
+T
+(t) used
+for object’s barycenter,
+Φ m
+= Ψ Ψ = Φ 2
+(t,
+− →
+r) (18)
+Withthis, byfixingthatmaterialobjectsintheUniverse, fromelementary
+particlestostars,arerepresentablebyrest-massenergy-densities,weobtain
+a direct connection with curved time-space General Relativity.
+  The de Broglie pilot-wave phase φ
+T
+of mathematical object’s ontological
+wavefunction Ψ, computed in object’s barycenter
+− →
+r
+T
+(t), which represents
+the principle of least action (of object’s Lagrangian L(t,
+− →
+r
+T
+,
+− →
+v) ) for a
+canonical momentum
+− →
+p(t), speed (group velocity of particle’s barycenter)
+− →
+v(t) =
+d
+dt
+− →
+r
+T
+and total energy (Hamiltonian H)
+φ
+T
+(t,
+− →
+r
+T
+)≡− 1
+ℏ
+S|
+t
+0
+=0
+=
+1
+ℏ
+Z
+t
+0
+(
+− →
+p(t
+′
+)
+− →
+v(t
+′
+)+H(t
+′
+,
+− →
+r
+T
+(t
+′
+),
+− →
+p(t
+′
+))dt
+′
+(19)
+where S|
+t
+0
+=0
+is the Hamiltonian principal function when initial position
+t
+0
+= 0 (the necessary condition to have φ
+T
+= 0 for t = 0), which is the
+property of Universe valid for movement of any object in open 4D time-
+space.
+Thus,− 1
+ℏ
+L =
+d
+dt
+φ
+T
+(t,
+− →
+r
+T
+) =
+∂φ
+T
+∂t
+− ∂φ
+T
+∂
+− →
+r
+T
+d
+− →
+r
+T
+dt
+=
+∂φ
+T
+∂t
+− ∂φ
+T
+∂
+− →
+r
+T
+− →
+v, where
+∂φ
+T
+∂
+− →
+r
+T
+=− 1
+ℏ
+− →
+p (20)
+Electronic Journal: http://diffjournal.spbu.ru/ 141Differential Equations and Control Processes, N. 4, 2026
+and during the observation, from
+∂
+∂t
+φ
+T
+=− 1
+ℏ
+(L+
+− →
+p
+− →
+v), we obtain in a general
+case (with accelerations as well) at each instance of time t≥ 0,
+ω
+p
+≡ ∂φ
+T
+∂t
+=
+H(t,
+− →
+r
+T
+,
+− →
+p)
+ℏ
+(21)
+Thus, de Broglie anticipated this my work and ontological wavefunction Ψ in
+his article [16]:
+”Above, was only introduced the Ψ wave, containing a very small singular
+region, generally in motion, which constitutes the particle... It defines the par-
+ticle’s internal structure. We will not insist on this point the study of which at
+the time being seems premature. It looks quite natural that the propagation in
+space and time of the truly physical Ψ wave should determine, as was assumed
+in the guidance theory, the particle’s motion, as it is integrated into the wave...
+However, since the publication of Schr¨ odinger’s works in 1926, it became cus-
+tomary to only consider the ψ wave, of arbitrarily normed amplitude. But this
+wave cannot be considered as a physical wave...” pp.13-14,
+Notethatthisrepresentationoftheparticle’smatter-densitywave-packetis
+analog to the representation of the perfect isotropic fluid with density ρ = Φ m
+andpressure
+− →
+p whichisproportionaltothematter-densityspeed
+− →
+w(t,
+− →
+r)(i.e.,
+there is no viscosity, but the pressure is not equal in the 3 spatial directions).
+Moreover,theintegralof
+− →
+w overthematter-distributionoftheparticlegivesthe
+particles velocity (the velocity of the particle’s barycenter). According to GR,
+the metric of time-space is not given once and for all, but is a dynamical field
+interacting with matter, acting and being acted upon. This dynamic nature of
+the metric is the most important insight of principle of GR.
+Let us denote the finitely small volume of the whole wave-packet of massive
+particle with rest-mass m
+0
+, in a given instance of time t, by V
+t
+. Consequently,
+we obtain that the time-invariant energy in a given inertial reference frame is
+obtained by integration,
+1
+Φ ≡ Z
+Φ m
+(r
+4
+)dV =
+Z
+r
+4
+∈V
+t
+Φ 2
+(r
+4
+)dV =m
+0
+c
+2
+(22)
+For any massive elementary particle that propagates in the 3D space with a
+velocity that changes in the time, because of external forces that influence this
+particle, the 3D wave-packet distribution Φ(r
+4
+) changes as well, but it must
+satisfy the following auto-conservation properties:
+The wave-packet of an elementary particle do not undergo a spreading, also
+Electronic Journal: http://diffjournal.spbu.ru/ 142Differential Equations and Control Processes, N. 4, 2026
+when it changes its matter density distribution (i.e., its energy-density Φ m
+),
+and tends to its stable stationary distribution in the vacuum far from another
+elementary particles. That is, the matter has some internal self-gravitational
+autocohesive force analogously to the peace of fluid in the vacuum, so that
+at any instance of time, the 3D space topology of the matter distribution,
+and consequently its compressible energy-distribution Φ m
+is simply-connected,
+closed, continuous and differentiable.
+The simply connected matter distribution at any fixed instance of time t
+(thespacewhereitsmatter/energydistributioninthe3Dspacelikehypersurface
+Σ t
+⊂Misgreaterthanzero)meansthateveryclosed3Dloopinit,suchthatfor
+each point r
+4
+∈ V
+t
+⊂ Σ t
+of this loop, Φ(r
+4
+) > 0, can be deformed continuously
+to a point. A simply-connected space is alternatively characterized by the
+property if c
+1
+and c
+2
+are two open curves connecting two points in this space,
+then c
+1
+can be continuously deformed into c
+2
+. The assumption of the simply-
+connected space topology for the matter distribution is based on the fact that
+the autocohesive self-gravitational matter force does not permit the formation
+of the vacuum bubbles inside the matter/energy distribution (
+3
+). Thus, there is
+a finite closed external surface S
+t
+(in Σ t
+) of matter-density, such that for each
+pointr
+4
+insidethevolumeclosedbyS
+t
+,Φ m
+(r
+4
+)̸= 0,whileforeachpointoutside
+S
+t
+, Φ m
+(r
+4
+) = 0. The plausible explanation of the nature of this autocohesive
+self-gravitational matter force can be based on the elastic nature of the matter-
+density which can be expanded and compressed as well by generation of an
+internal potential energy V.
+Forthemassiveparticlesweconsiderthatthematterisneverentirelywithin
+Schwarzschildradius, alsowhen stronglycompressedby external forces, so that
+in the classical solutions of Einstein’s theory it should be not a black hole (dif-
+ferently from the point-like theory for the massive particles). The equilibrium
+of the autocohesive forces is obtained during the inertial propagation (a free
+particle), when this internal compression/extension potential energy is equal to
+zero.
+Remark: This topological assumption is very important, so that at each in-
+stance of time the 3D submanifold V
+t
+of the spacelike hypersurface Σ t
+of a
+pseudo-Riemannian 4D time-space manifold M, is a simply-connected closed
+3-manifold where we can put a Riemannian metric h (which is a 3× 3 sub-
+3
+Analogproblemsofcompressiblefluidmechanics, asitwasemphasizedbymanyauthors, showthatvacuum
+is major difficulty as far as existence of strong solutions for the Navier-Stokes equations is concerned. From the
+threecompressibleisotropicNavier-Stokesequations,hereweareinterestedonlyonthefirstone,
+∂ρ ∂t
++∇·(ρ − →
+w)=
+0, where ρ(t,
+− →
+r) is the gas/fluid density and w(t,
+− →
+r) the ’velocity field’. In fact, it will be demonstrated that
+this continuity equation is valid for the matter/energy density Φ m
+(r
+4
+) of a particle.
+Electronic Journal: http://diffjournal.spbu.ru/ 143Differential Equations and Control Processes, N. 4, 2026
+matrix of the pseudo-Riemannian manifold metric g, by taking out the first
+row and first column. That means, than any possible deformation V
+t
+of the
+particle’s energy-density distribution must satisfy this topological property (in
+what follows we will consider the ’radial expansions’ of the energy-density dis-
+tributions connected with unstationary particle’s states and accelerations. In
+fact, from the Poincare conjecture (demonstrated recently by Grigorij Perel-
+man, [11, 12, 13]):
+”Every simply connected closed 3-manifold is homeomorphic to the 3-sphere”,
+we have the fact that in stationary cases when a massive particle propagates
+withaconstantspeed(w.r.t. agivenMinkowskiframe),thenaturaltopologyof
+the energy-density distribution V
+t
+is a sphere, like the topology of stars in uni-
+verse. During acceleration this ’geometry’ of V
+t
+changes, but with autocohesive
+forces when the particle again returns in its inertial propagation, its ’geometry’
+again becomes perfectly a sphere (3D space symmetry). The physical explana-
+tion of this ’implosion’ process can be, for example, provided by using the Ricci
+flow, defined by Richard Hamilton [14].
+□ In fact, it can be demonstrated that the stable stationary energy-density Φ m
+of a massive particle during its inertial propagation in the vacuum (locally flat
+Minkowski time-space) is spherically symmetric in a sphere with a radius r
+0
+with radial distribution proportional to
+1
+r
+2
+, for r ≤ r
+0
+. In the unstable states
+(during interaction of a particle with external fields) we have the spatial exten-
+sionofΦ m
+whichagainreducestothissphericallysymmetricstabledistribution
+in a sphere with radius r
+0
+.
+We define the barycenter as the position of the center of the matter of a
+given particle in a time-instance t in the Minkowski time-space of the quantum
+laboratory with observes, corresponding to the particle’s trajectory as it is
+measured by an observer,
+− →
+r
+T
+(t)≡ 1
+1
+Φ Z
+r
+4
+∈V
+t
+− →
+rΦ 2
+(r
+4
+)dV (23)
+where
+− →
+r is the corresponding space-vector (expressed in the observer’s Eu-
+clidean space) of the 4D point r
+4
+∈ V
+t
+⊂ Σ t
+of the time-space manifold M in
+which Φ m
+is a scalar field, with the following assumptions:
+1. It is also the center of the mass for the massive particles, and the vector
+velocity
+− →
+v =
+d
+− →
+r
+T
+(t)
+dt
+corresponds to this barycenter position, so that the trajec-
+tory of a particle is just the trajectory of this barycenter and
+− →
+v is tangent on
+it. The transfer of the energy/mass of a particle is effected by the barycenter.
+Electronic Journal: http://diffjournal.spbu.ru/ 144Differential Equations and Control Processes, N. 4, 2026
+During inertial propagation, each infinitesimal amount of particle’s density Φ m
+propagates by the same constant speed
+− →
+v as particle’s barycenter.
+4
+2. The limit of the light velocity is applied to the barycenter (energy transfer);
+there is no velocity limitation for the density distribution, if its effect to the
+barycenter is coherent with the previous assumptions.
+The real scalar field Φ of the particle’s wave-packet propagates in the or-
+dinary 3D space with a velocity
+− →
+v = v
+x
+e
+1
++v
+y
+e
+2
++v
+z
+e
+3
+) (which is the group
+speed of particle’s wave-packet), where e
+i
+are the unit orthonormal vectors of
+the Minkowski time-space basis. In the stationary case, when it propagates in
+the vacuum with a constant velocity, it has a constant distribution, that prop-
+agates as a wave-packet.
+This assumption is in accordance both with the classical mechanics and special
+relativity: The mass/energy is transferred by the particle barycenter, so the
+velocity of a particle, which lies on the barycenter, can not be greater than the
+velocity of light. But the changing of the energy-density distribution Φ m
+of a
+particle, which lies in the plain perpendicular to the trajectory (i.e., to the vec-
+tor velocity
+− →
+v has no such a limitation and, for example, if it does not produce
+the significant changes of the barycenter velocity, we may have quasi instan-
+taneous ’explosions’ of the density propagation in this perpendicular plane. It
+is significant in the case of the ’tunneling effects’ of the particles, when they
+find a material barriers in direction of their propagation: in such cases their
+distribution changes with enormous velocity (without speed of light limit) in
+the perpendicular directions to the particle trajectory, so if in the barrier we
+have the slits also in significant distances, the matter distribution will reach
+quasi instantly these slits and pass through all of them contemporarily into
+other side of the barrier, where this particle will recompose its compact distri-
+bution again (thanks to the autocohesive self-gravitational matter properties)
+. From the fact that such a radial ’explosion’ do not change significatively the
+barycenter, it will appear that the continuous trajectory of the particle passes
+directly through the barrier as ’tunneling effect’.
+The next assumption considers the basic energy-density properties during ac-
+celerations:
+Definition 1 Internal Dynamics Assumption: The matter-density has a
+kind of the following properties of the fluids (non relativistic case):
+1. The matter-density distribution, for a real constant ⋌ of relationship of
+4
+During the accelerations this is not so, and in that case we introduce the energy-flow velocity vector
+− →
+w(r
+4
+)
+in Definition 1.
+Electronic Journal: http://diffjournal.spbu.ru/ 145Differential Equations and Control Processes, N. 4, 2026
+the matter-density with its rest-mass density, ⋌Φ m
+(r
+4
+) = ⋌Ψ Ψ = ⋌Φ 2
+(r
+4
+)
+at a point r
+4
+∈ M with compressible fluid dynamics; The extension or the
+matter-density volume (generated by the locally-strong external to this particle
+4-D time-space curvature), w.r.t. the stationary stable particle state when a free
+particle propagates in the vacuum with a constant speed, generates an internal
+self-gravitational potential energy V by changing particle’s kinetic energy (par-
+ticle’s accelerations).
+2. The compressible matter/energy-flow velocity vector
+− →
+w(t,
+− →
+r), in the
+Minkowski time-space M
+4
+coordinate system, of the infinitesimal amount of
+the matter at point r
+4
+= (t,
+− →
+r), introduced as a 3-dimensional ’velocity field’ at
+a given point r
+4
+, must satisfy the following conservation law for the matter:
+5
+∂Φ m
+∂t
++∇·(Φ
+m
+− →
+w(t,
+− →
+r)) = 0 (24)
+In fact, from time-invariance of particle’s rest-mass, we have that 0 =
+d
+dt
+1
+Φ =
+d
+dt
+R
+Φ m
+dV =
+R
+∂Φ m
+∂t
+dV. We can substitute
+∂Φ m
+∂t
+by −∇· (Φ
+m
+− →
+w(t,
+− →
+r)), be-
+cause from Gauss theorem, in any fixed time-instance t, from the finiteness
+assumption there is a finite sphere with the surface S which contains parti-
+cle’s volume V
+t
+, so that
+R
+∇· (Φ
+m
+− →
+w(t,
+− →
+r))dV =
+R
+V
+t
+∇· (Φ
+m
+− →
+w(t,
+− →
+r))dV =
+H
+S
+Φ m
+− →
+w(t,
+− →
+r)
+− →
+dS = 0. Viceversa, the time-invariance
+d
+dt
+1
+Φ is directly derived
+in this way from the conservation law (24).
+Moreover, the following property is satisfied [21, 24] for the particle’s veloc-
+ity:
+− →
+v(t)≡ d
+dt
+− →
+r
+T
+(t) =
+1
+1
+Φ Z
+V
+t
+Φ m
+(t,
+− →
+r)
+− →
+w(t,
+− →
+r)dV (25)
+and variation of the matter-density speed
+− →
+u(t,
+− →
+r) has to satisfy the following
+property:
+Z
+V
+t
+Φ m
+(t,
+− →
+r)
+− →
+u(t,
+− →
+r)dV = 0 (26)
+Remark: Let V be an internal potential energy caused by external locally-
+strong4-Dtime-spacecurvature(contrastingtheautocohesiveself-gravitational
+forces) which changes the massive-particle’s matter-density from its natural
+equilibrium distribution. In the case of the stationary particle’s state, when it
+propagates in the vacuum with a constant speed, we have that V = 0 (mater-
+density natural equilibrium) because the external time-space curvature is zero
+5
+In the case of an inertial propagation with a constant speed
+− →
+v and hence
+− →
+w =
+− →
+v, from this conservation
+law we obtain
+∂Φ m
+∂t
+=
+− →
+v∇Φ m
+. Thus, by substitution Φ m
+= Φ 2
+, we obtain
+∂Φ ∂t
+=
+− →
+v∇Φ which is exactly the
+equation in (27).
+Electronic Journal: http://diffjournal.spbu.ru/ 146Differential Equations and Control Processes, N. 4, 2026
+(when this particle propagates in locally flat Minkowski time-space around it).
+Consequently, the expansion of a massive particle makes lower value of the
+kinetic energy, and hence determines a deceleration of this particle. The reduc-
+tion of an expanded particle toward its equilibrium stable state produces the
+inverse process: this potential energy is transformed into kinetic energy, and
+hence determines the acceleration and augmentation of the total energy of a
+particle.
+□ Based on the conservation law (24), we obtain the following definite partial
+differential equations (PDE) [21, 24]:
+Proposition 1 Let us consider the general, also non-stable, particle’s state
+with the accelerations on its trajectory and the velocity
+− →
+v(t) of its barycenter.
+Then, we obtain the following PDE:
+∂Φ m
+∂t
+=−∇·(Φ
+m
+− →
+w), Noether
+′
+s continuity equation,
+∂Φ ∂t
+=
+− →
+w∇Φ−Φ ∇· − →
+w
+2
+∂Ψ ∂t
+=−iω
+p
+Ψ+
+− →
+w∇Ψ−Ψ ∇· − →
+w
+2
+(27)
+where ω
+p
+=
+∂φ
+T
+∂t
+and
+− →
+w(t,
+− →
+r) =
+− →
+v(t)+
+− →
+u(t,
+− →
+r) (28)
+is the (total) velocity of each piece of matter at a position (t,
+− →
+r), while
+− →
+u(t,
+− →
+r)
+is its speed relative to particle’s barycenter
+− →
+r
+T
+(t).
+Based on obtained PDEs in (27), we are able to introduce [23, 24] the following
+TSPF selfadjoint (Hermitian) oparator:
+Theorem 1 Given a trajectory
+− →
+r
+T
+(t) and a vector field
+− →
+w(t,
+− →
+r) for t≥ 0, let
+us define the linear ’time-space-perturbation-flux’ (TSPF) operator:
+b
+M≡iℏ(
+− →
+v(t)+
+− →
+u(t,
+− →
+r))∇−iℏ
+∇· − →
+u(t,
+− →
+r)
+2
+(29)
+where
+− →
+v(t) =
+d
+− →
+r
+T
+dt
+and
+− →
+u(t,
+− →
+r) =
+− →
+w(t,
+− →
+r)− − →
+v(t).
+This operator is selfadjoint (Hermitian) with the infinite set of real continu-
+ous eigenvalues −ℏ
+− →
+k
+− →
+v(t) for each wavenumber (index)
+− →
+k and corresponding
+complex eigenfunctions
+Φ − →
+k
+(t,
+− →
+r) =
+c
+0
+(
+√
+2π)
+3
+e
+h
+0
+(t,
+− →
+r)
+e
+ih
+1
+(t,
+− →
+k,
+− →
+r)−i
+− →
+k
+− →
+r
+(30)
+Electronic Journal: http://diffjournal.spbu.ru/ 147Differential Equations and Control Processes, N. 4, 2026
+where the real dimensionless functions h
+0
+and h
+1
+are determined by the equa-
+tions:
+(
+− →
+v +
+− →
+u)∇h
+1
+(t,
+− →
+k,
+− →
+r) =− − →
+k
+− →
+u, (
+− →
+v +
+− →
+u)∇h
+0
+(t,
+− →
+r) =
+∇· − →
+u
+2
+(31)
+An important subset of solutions, when we can separate the time and position
+in the eigenfunctions with Φ − →
+k
+(t,
+− →
+r) = T
+− →
+k
+(t)R
+− →
+k
+(
+− →
+r), can be obtained in the
+cases when there exist two real dimensionless functions h
+0
+(
+− →
+r) and h
+1
+(
+− →
+k,
+− →
+r)
+such that the following equations are satisfied
+(
+− →
+v +
+− →
+u)∇h
+1
+(
+− →
+k,
+− →
+r) =− − →
+k
+− →
+u, (
+− →
+v +
+− →
+u)∇h
+0
+(
+− →
+r) =
+∇· − →
+u
+2
+(32)
+and hence we obtain the following set of the eigenfunctions
+Φ − →
+k
+(t,
+− →
+r) =
+c
+0
+(
+√
+2π)
+3
+e
+h
+0
+(
+− →
+r)
+e
+ih
+1
+(
+− →
+k,
+− →
+r)
+e
+−i
+− →
+k(
+− →
+r− − →
+r
+T
+(t))
+(33)
+where c
+0
+= (
+√
+2π)
+3
+(
+R
+e
+2h
+0
+(
+− →
+r)
+dV)
+−1/2
+. In the simplest case, when
+− →
+v is constant
+and
+− →
+u = 0, we have that h
+0
+and h
+1
+are equal to zero and c
+0
+= 1 in equation
+(33).
+Then, the time evolution of massive particle’s shape Φ(t,
+− →
+r) which propagates
+on the trajectory
+− →
+r
+T
+(t), heaving the internal energy-density speed (w.r.t. it
+barycenter)
+− →
+u(t,
+− →
+r) and a given initial shape Φ(0,
+− →
+r) at initial position
+− →
+r
+0
+≡ − →
+r
+T
+(0) =
+R
+− →
+rΦ(0,
+− →
+r)dV, is defined by the following differential equation for
+any t> 0:
+iℏ
+∂
+∂t
+Φ(t,
+− →
+r) =
+b
+MΦ(t,
+− →
+r) (34)
+wherethisPDEisequaltothesecondPDEin(27). Itisshownthattheaverage
+value (expectation value) of the TSPF operaor is
+b
+M
+av
+=⟨Φ|
+b
+M|Φ⟩ =
+Z
+Φ(
+b
+MΦ)dV = 0 (35)
+It is shown [23, 24] that the TSPF operator
+b
+M has the Hilbert space with
+orthonormal basis:
+B
+H
+≡{Φ x
+(t,
+− →
+r) =
+c
+0
+(
+√
+2π)
+3
+e
+h
+0
+(
+− →
+r)
+e
+ih
+1
+(x
+− →
+v(0),
+− →
+r)
+e
+−ix
+− →
+v(0)(
+− →
+r− − →
+r
+T
+(t))
+| x∈R} (36)
+with the constant c
+0
+= (
+√
+2π)
+3
+(
+R
+e
+2h
+0
+(
+− →
+r)
+dV)
+−1/2
+for an accelerated particle,
+while for a free particle c
+0
+= 1 and the functions h
+0
+and h
+1
+are the constants
+equal to zero.
+Electronic Journal: http://diffjournal.spbu.ru/ 148Differential Equations and Control Processes, N. 4, 2026
+Thus, based on the infinite o.n.b. (36), any particle’s body shape Φ can be
+expressed by the expression
+Φ(t,
+− →
+r) =
+Z
+x∈R
+b
+x
+c
+0
+(
+√
+2π)
+3
+e
+h
+0
+(
+− →
+r)
+e
+ih
+1
+(x
+− →
+v(0),
+− →
+r)
+e
+−ix
+− →
+v(0)(
+− →
+r− − →
+r
+T
+(t))
+dx (37)
+with the coefficients b
+x
+∈C.
+We can show [23, 24] that obtained particle shape Φ eis really a real function:
+thesuperpositionsΦ(t,
+− →
+r)oftheo.n.b. B
+H
+,definedin(36),withthecoefficients
+b
+x
+∈C, for each x∈R, can be expressed by the following integral of only real
+functions,byusingthepolarexpressionofthecomplexcoefficientsb
+x
+=|b
+x
+|e
+iβ
+x
+,
+Φ(t,
+− →
+r) =
+2c
+0
+(
+√
+2π)
+3
+e
+h
+0
+(
+− →
+r)
+Z
+x>0
+|b
+x
+| cos(h
+1
+(x
+− →
+v(0),
+− →
+r)−x
+− →
+v(0)(
+− →
+r− − →
+r
+T
+(t))+β x
+)dx
+(38)
+We have seen that in the stationary cases, during inertial propagation in the
+vacuum, is easy to represent the trajectories of the matter (the barycenter) of
+the particles. The question about what is the trajectory of a particle in the
+unstationary situations (necessarily during accelerations), when the shape of
+the wave-packet Φ changes (also drastically in quasi infinitesimal amounts of
+time [20, 25]), has to be examined in details in what follows, and this requires
+theformaldefinitionofthetrajectorypositionlinearoperatorsfortheparticles,
+and examination of them in such dynamic unstationary conditions:
+Proposition 2 Let c r
+T
+= b q
+1
+e
+1
++b q
+2
+e
+2
++b q
+3
+e
+3
+≡ − →
+r
+1
+Φ denote the linear position
+operators and let |Φ⟩ be a vector ket of the wave-packet of a particle. where
+each b q
+i
+is an operation of multiplication by
+q
+i
+1
+Φ for each Cartesian coordinate
+q
+i
+∈{x,y,z}. So, the barycenter of this particle is given by the average values
+of these position operators:
+(x
+T
+(t),y
+T
+(t),z
+T
+(t)) = (⟨Φ|b q
+1
+|Φ⟩,⟨Φ|b q
+2
+|Φ⟩,⟨Φ|b q
+3
+|Φ⟩)∈R
+3
+, that is,
+− →
+r
+T
+=c r
+Tav
+≡⟨Φ| c r
+T
+|Φ⟩ (39)
+This new position operator is a generalization of the Schr¨ odinger’s position op-
+erator and hence satisfies the commutativity relationship with the Schr¨ odinger’s
+momentum operatorsb p
+i
+=−iℏ
+∂
+∂q
+i
+,
+[b p
+i
+,b q
+i
+]
+av
+= (b p
+i
+b q
+i
+−b q
+i
+b p
+i
+)
+av
+=iℏ, i = 1,2,3 (40)
+Hence, the trajectory of the barycenter of a particle is an ’expected value’
+or average value of the position operators computed from the trajectories of all
+Electronic Journal: http://diffjournal.spbu.ru/ 149Differential Equations and Control Processes, N. 4, 2026
+point-like matter’s pieces of the wave-packet by
+− →
+r
+T
+=⟨Φ|b q
+1
+|Φ⟩e
+1
++⟨Φ|b q
+2
+|Φ⟩e
+2
++
+⟨Φ|b q
+3
+|Φ⟩e
+3
+.
+The computation of such expected values of the trajectory and particle’s
+velocity of a given particle is done in the same way as the expected (average)
+values of the energies computed by Hamiltonian operators of the Schr¨ odinger’s
+differential equation. The difference is only that instead of the ’energy-type’
+of the Schr¨ odinger’s hamiltonian operator
+b
+H and its corresponding eigenval-
+ues (representing the sum of the kinetic and potential energy levels), here we
+are using a new ’trajectory-type’ position linear TSPF operator
+b
+M, given by
+equation (29), with a continuous infinite spectra of the eigenvalues.
+Ontological IQM theory is attempt to build a continuum mechanics of ele-
+mentary particles:
+1. Particles are finite localized energy-density continua.
+2. Internal energy flow defines the hidden variables.
+3. Topology and conservation laws determine the dynamics.
+4. Hilbert-space quantum mechanics emerges statistically from ensembles.
+More about quantum operators in this IQM theory, as momentum and
+energy operators, is provided in [23, 24].
+3 Strong Completion of Quantum Mechanics
+In last publications [23, 24] we have shown that the QM is composed by two
+mutually complementary point of views: the ontological IQM theory of real
+individual particles represented by their rest-mass energy densities and onto-
+logical complex function Ψ, and from the SQM statistical theory based on an
+epistemic point of view based on the quantum ensemble where a quantum state
+isdefinedasanensembleofidenticallypreparedsystems, withadensitymatrix
+representing a mixed state (where ψ is Schr¨ odinger wavefunction).
+However, these two complementary representations of QM theory are not
+strongly unified in a single complete QM theory in which the statistical
+Schr¨ odinger equation is derived from the ontological IQM theory of individ-
+ual particles. So, in what follows we will present this strong unification in order
+to obtain a strong completion of Quantum Mechanics.
+In fact, it has been demonstrated [23] that in the IQM theory each sin-
+gle prepared setup, as a part of an ontological ensemble, corresponds to an
+Electronic Journal: http://diffjournal.spbu.ru/ 150Differential Equations and Control Processes, N. 4, 2026
+individual particle which propagates with its unique trajectory
+− →
+r
+T
+(t) during
+the measurement. The result of the measurement of all prepared setups in a
+given ensemble will give the statistical probabilistic average result of measure-
+ments. So, we obtain a clear physical explanation of the relationship between
+the statistical SQM with quantum ensemble and deterministic IQM theory of
+the quantum mechanics with ontological ensemble. This question has been an-
+ticipated by Luis de Broglie in 1987:
+”It is nevertheless unquestionable that use of the ψ wave and its generaliza-
+tion did lead to accurate prediction and fruitful theories. This is an indisputable
+fact. The situation is clarified by introducing together with the statistical ψ wave, the Ψ wave, which being an objective physical reality, may give rise to
+phenomena the statistical aspect of which is given by the ψ wave.
+It becomes importanttoestablishtherelationshipbetweentheψ andΨwaves...
+These arguments present great similarity with those used by Einstein and his
+co-workers to justify in General Relativity the statement that a material particle
+moves along a space-time geodesic. ” pp.13-14,
+Notethatthecontinuityequation(24)oftherest-massenergydensityΦ m
+(t,
+− →
+r)
+of an individual massive particle has the same mathematical form of the Liou-
+ville’s equation [6] for the divergenceless flows in (10), which is just a version
+of the Noether continuity equation for the conserved current where the phase
+space probabilistic density functionf, such that at each instance of timet holds
+R
+M
+f(t,x)dx = 1. So if we work with normalized energy density
+1
+m
+0
+c
+2
+Φ m
+(t,
+− →
+r),
+the only difference between them is that in our case we are working in real 4D
+Minkowski timespace with the points (t,
+− →
+r) while the probability density f is
+in phase space and can be defined as the relative number density of the phase
+points associated with an infinite statistical ensemble.
+This is just a good indication that, also in our case, we can introduce the
+classical ensemble for observed elementary particles during the set of repeti-
+tive measurements. It will be provided in what follows by equation (74). Such
+classical ensemble of repetitive measurements on the set of individual particles
+need the following definition of normalized multi-particle system.
+Normalized multi-particle system for quantum ensemble:
+TheEI(anensembleofsimilarlypreparedmeasurementsystems)ofSQMclaims
+that it is minimalist, making the fewest assumptions about the meaning of the
+Electronic Journal: http://diffjournal.spbu.ru/ 151Differential Equations and Control Processes, N. 4, 2026
+Schr¨ odingerwavefunctionψ,andproposestotaketothefullestextentthestatis-
+tical interpretation of Max Born. A fundamental principle of SQM is that only
+probabilisticstatementscanbemade, whetherforindividualsystems/particles,
+a simultaneous group of systems/particles, or a collection (ensemble) of sys-
+tems/particles.
+The ensemble is not a single preparation and observation of one simulta-
+neous set of particles. The members of a quantum ensemble are said to be in
+the same state ψ (Schr¨ odinger complex wavefunction), and this state ψ (a state
+vector |ψ⟩inHilbertspaceisnotunique,becauseanyvectore
+iα
+|ψ⟩,forarealα,
+is equivalent to|ψ⟩) can be mathematically denoted by a statistical pure state
+operator b ρ = |ψ⟩⟨ψ| = ψ R
+ψ( )dV which is a function from Hilbert space to
+Hilbert space and may be written as a density matrix.
+Definition 2 Quantum Ensemble:
+Let, for simplicity, the Hilbert orthonormal base B
+H
+of Hamiltonian operator
+b
+H be a finite set with n≥ 2 of its eigenfunctions e
+i
+, such that
+b
+He
+i
+= H
+i
+e
+i
+for
+1≤i≤n.
+Then, for this quantum ensemble the mixed state operator, used for the statis-
+tical mixture of the states (for example, it is either |e
+j
+⟩ or |e
+k
+⟩, but we do not
+know which one), with its spectral representation
+b ρ =
+n
+X
+i=1
+P
+i
+|e
+i
+⟩⟨e
+i
+| (41)
+is the Hermitian (self-adjoint) one with positive eigenvalues P
+i
+such that
+n
+X
+i=1
+P
+i
+= 1 (42)
+that is P
+i
+are the probabilities, 0<P
+i
+≤ 1.
+So, differently from the superposition of pure states
+P
+n
+i=1
+c
+i
+e
+i
+, with c
+i
+∈ C,
+where the probability is quantum intrinsic, for quantum ensemble the proba-
+bility is classically statistic. The problem in SQM is that the eigenfunctions
+e
+i
+(t,
+− →
+r) of the Hamiltonian operator are, at any fixed time t, present practi-
+callyinthewhole3-Dspace, sothateachpairofthemaremutuallysuperposed
+with mutual interference generating an ”intrinsic randomness”. So we can not
+use the superposition of pure states
+P
+n
+i=1
+c
+i
+e
+i
+as representation of ensembles
+where the reason of randomness of measurement outcomes is just classical sta-
+tistical during the measurements in which the initial states of each individual
+measurement are unknown.
+Electronic Journal: http://diffjournal.spbu.ru/ 152Differential Equations and Control Processes, N. 4, 2026
+This problem does not exists for the particle’s ontological wavefunctions
+Ψ i
+(t,
+− →
+r) which are spatially always delimited in small 3-D volumes in which
+is present particle’s rest-mass energy-density, and if we have no fusion (with
+generation of new particles) of two elementary particles, like during ensemble
+of measurement: we have the separability property of individual particles and
+their ontological wavefunctions.
+So in SQM, the quantum ensemble is represented by this mixed state op-
+erator in (41). The expectation value of any operator
+b
+A is then defined as
+(
+b
+A)
+av
+= Tr(b ρ b
+A) which for a pure state b ρ = |ψ⟩⟨ψ| , gives the usual result
+(
+b
+A)
+av
+=Tr(|ψ⟩⟨ψ|
+b
+A) =⟨ψ|
+b
+A|ψ⟩. For the mixed states, it gives
+(
+b
+A)
+av
+=Tr(
+n
+X
+i=1
+P
+i
+|e
+i
+⟩⟨e
+i
+|
+b
+A) =
+n
+X
+i=1
+P
+i
+⟨e
+i
+|
+b
+A|e
+i
+⟩ (43)
+Thus, for the Hamiltonian operator
+b
+H in Definition 2, its expectation value of
+the quantum ensemble is
+(
+b
+H)
+av
+=Tr(
+n
+X
+i=1
+P
+i
+|e
+i
+⟩⟨e
+i
+|
+b
+H) =
+n
+X
+i=1
+P
+i
+⟨e
+i
+|
+b
+H|e
+i
+⟩ =
+n
+X
+i=1
+P
+i
+H
+i
+(44)
+We need to define the ontological counterpart to the quantum ensemble with
+the set of particle’s Ψ i
+, for ≤ i ≤ N, and N >> 1 used in such repetitive
+measurements, so that such physical system is just a particular multi-particle
+system, in which for a given interval △t, with t = 0 be the beginning of this
+time-interval, of this total measurements process, for each time instance t∈△t
+only one of these particle’s is under laboratory measurement.
+LetthissetofparticlesobservedinaenoughhighnumberN >> 1ofrepeti-
+tivemeasurements,sothatintheserepetitivemeasurementsforeacheigenvalue
+H
+i
+of the Hamiltonian operator
+b
+H used in Schr¨ odinger’s equation there is at
+least one observed particle with this total energy, and denote by
+B
+N
+(△t) ={Ψ(t,
+− →
+r)| t∈△t} (45)
+thesetofallN >> 1observedparticlesduringthetime△tofthewholeprocess
+of repetitive measurements.
+In order to formalize this mutual-independence, that is, that fact that their
+energy-densityvolumesV
+i
+(t)arenotmutuallysuperposed,thatis,for1≤i,k≤ n, we have the separability property
+V
+i
+(t)
+\
+V
+k
+(t) =∅ if i̸=k, for all t∈△t (46)
+Electronic Journal: http://diffjournal.spbu.ru/ 153Differential Equations and Control Processes, N. 4, 2026
+That is, from the orthogonal property, for Ψ i
+,Ψ k
+∈B
+n
+, et each 4-D time-space
+point (t,
+− →
+r) from (46) we have that for each t∈△t,
+Ψ i
+(t,
+− →
+r)Ψ
+k
+(t,
+− →
+r) = 0 if i̸=k (47)
+However, the multi/particle vector base B
+n
+(△) is not normalized because it
+holds that, for each t∈△t,
+⟨Ψ i
+|Ψ k
+⟩ =
+Z
+Ψ i
+(t,
+− →
+r)Ψ
+k
+(t,
+− →
+r)dV =m
+i
+c
+2
+δ ik
+, (48)
+where δ ik
+= 1 if i =k; 0 otherwise, is Kronecker function.
+Now, if we consider an individual elementary particle (in a multi-particle
+system defined by orthogonal vector space B
+n
+(△t) in (50)) represented by its
+ontological wavefunction Ψ i
+∈B
+n
+(△t), but now represented by its normalized
+ontological wavefunction ψ o
+i
+(t,
+− →
+r) in (53) the equation (48) reduces to the or-
+thonormal form
+⟨ψ o
+j
+|ψ o
+k
+⟩ =⟨
+Ψ j
+p
+m
+j
+c
+2
+|
+Ψ k
+√
+m
+k
+c
+2
+⟩ =δ jk
+(49)
+so that⟨ψ o
+i
+|ψ o
+i
+⟩ = 1.
+However, theorthogonalvectorbaseB
+N
+(△t) is degenerate becausewehave
+more than one eigenvector with the same Hamiltonian, so it is convenient to
+reduce it into a subset such that there are no more than one eigenvector for
+each Hamiltonian H
+i
+used in Definition 2 of quantum ensemble for 1≤ i≤ n.
+So, we can define any subset of n representative observed particles,
+B
+n
+(△t) ={Ψ i
+(t,
+− →
+r)| 1≤i≤n,t∈△t} ⊂ B
+N
+(△t) (50)
+such that the total energy of particle Ψ i
+is equal to the Hamiltonian H
+i
+used in
+Definition 2 of quantum ensemble, in the way thatB
+n
+(△t) covers all spectra of
+eigenvalues of Hamiltonian operator
+b
+H used to define the quantum ensemble.
+This set B
+n
+(△t) is multi-particle system, which is a collection of n ≥ 2
+individual particles such that there is no any kind of fusion between them,
+that is, each of them for a given instance of time have no superposition of its
+energy-density with other individual particles of this multi-particle system.
+Thus, we are able to define the multi-particle system with the following
+orthonormal basis:
+Definition 3 By considering non normalized vector baseB
+n
+(△t) in (50), with
+n≥ 2 elements, we define the following orthonormal vector base:
+B
+P
+(△t) ={ψ o
+i
+=
+Ψ i
+√
+m
+i
+c
+2
+| Ψ i
+∈B
+n
+(△t)} (51)
+Electronic Journal: http://diffjournal.spbu.ru/ 154Differential Equations and Control Processes, N. 4, 2026
+so that we have the following bijection with the Hilbert vector baseB
+H
+in Defi-
+nition 2 of quantum ensemble,
+σ :B
+P
+(△t)≃B
+H
+(52)
+such that σ(ψ 0
+i
+) = e
+i
+, for 1≤ 1≤n.
+which will be used in next for definition of ontological ensemble, as dual repre-
+sentation of quantum ensemble in Definition 2 (usually all observed particles in
+such repetitive measurements have the same rest-mass).
+3.1 DerivationofSchr¨ odingerEquationfromtheDeterministicIQM
+Theory
+Consequently,thefirststepinderivationofstatisticalQMSchr¨ odingerequation
+(with its complex normal wavefunction ψ) from the deterministic IQM theory
+with hidden variables of individual particles, is to define a complex normalized
+ontological classical wavefunction ψ o
+from the complex wave packet (17) of an
+elementary particle with rest-mass m
+0
+, Ψ = Φ(t,
+− →
+r) e
+−iφ
+T
+,as provided in by
+vector base in (51),B
+P
+(△t),
+ψ o
+(t,
+− →
+r)∈B
+P
+(△t) (53)
+whichnowisanormalizedspace-perturbation(abstractparticle’smathematical
+density forms with no physical dimension) of an individual particle.
+TheHilbertspaceandscalar(inner)productforsuchclassicalwavefunction
+ψ o
+we can provide from its Hermitian (self-adjoint) normalized operator
+b
+M
+w
+=
+[
+b
+F] introduced in [23] (in Section 4.6) and in [24] (in Section 7.4.2) respectively,
+from the third PDE in (27). It is demonstrated that this fundamental operator
+b
+F is Hermitian (self-adjoint) obtained from hidden particle’s variables
+− →
+w(t,
+− →
+r)
+(internal particle’s energy-density flux) which, for the ontological wavefunction
+of the particle, has a simple form
+b
+F≡ℏω
+p
++
+b
+M (54)
+where the for each instance of time ω
+p
+=
+∂
+∂t
+φ
+T
+is a real number and
+b
+M =iℏ
+− →
+w(t,
+− →
+r)∇−iℏ
+∇· − →
+w(t,
+− →
+r)
+2
+(55)
+is the TSPF Hermitian operator in (29), so that from the third PDE in (27) we
+obtain the fundamental ontological wavefunction equation
+iℏ
+∂
+∂t
+ψ o
+=
+b
+Fψ o
+(56)
+Electronic Journal: http://diffjournal.spbu.ru/ 155Differential Equations and Control Processes, N. 4, 2026
+The orthonormal vector basis for the Hilbert spaceH
+o
+of this time-dependent
+Hermitian linear operators
+b
+M
+w
+and
+b
+F is, from [23] (in Section 4.6) and in [24]
+(in Section 7.4.2) respectively,
+B
+H
++≡{Ψ x
+=
+c
+0
+(
+√
+2π)
+3
+e
+h
+0
+(
+− →
+r)
+e
+ih
+1
+(x
+− →
+v(0),
+− →
+r)
+e
+−ix
+− →
+v(0)(
+− →
+r− − →
+r
+T
+(t))
+e
+−iφ
+T
+| x∈R} (57)
+that is, it is equal to that of the TSPF operator given in (36) multi-
+plied by particle’s phase component e
+−iφ
+T
+in (53), with the constant c
+0
+=
+(
+√
+2π)
+3
+(
+R
+e
+2h
+0
+(
+− →
+r)
+dV)
+−1/2
+for an accelerated particle, while for a free particle
+c
+0
+= 1 and the functions h
+0
+and h
+1
+are the constants equal to zero.
+So, based on the vector baseB
+H
++ above of this Hilbert space L
+2
+(R
+3
+), the onto-
+logical wavefunction ψ o
+(whose hidden flux variable
+− →
+w(t,
+− →
+r) is used to define
+the Hermitian operator
+b
+F of this individual particle) can be expressed as
+ψ 0
+=
+Z
+b
+x
+b
+x
+Ψ x
+dx (58)
+with x∈R and b
+x
+∈C. Note that from the fact that ψ 0
+represent the normal-
+ized particles energy-density, the |b
+x
+|
+2
+of the complex constants in this super-
+position of orthonormal vectors can not be interpreted as probabilities !
+However,insuchaHilbertspaceH
+o
+ofanindividualparticlewithrest-mass
+m
+0
+, for its scalar (inner) product we obtain the normalization
+⟨ψ o
+|ψ o
+⟩ =
+Z
+ψ o
+ψ o
+dV = 1 (59)
+analogtothatfortheSchr¨ odingerwavefunctionsψin(5). So,givenaHermitian
+IQM operator
+b
+A, the average value of this operator is defined by:
+b
+A
+av
+=⟨ψ o
+|
+b
+A|ψ o
+⟩ =
+Z
+ψ ob
+Aψ
+o
+dV (60)
+So, we also need to show that deterministic evolution in time of the ontological
+wavefunction is equal to that in (7) for the Schr¨ odinger wavefunctions ψ;
+Lemma 1 Deterministic evolution in time of the ontological wavefunction for
+any fixed 3D point
+− →
+r is equal to
+ψ o
+(t) =U(t)ψ o
+(0) (61)
+for some U(t) which is unitary for a free particle.
+Electronic Journal: http://diffjournal.spbu.ru/ 156Differential Equations and Control Processes, N. 4, 2026
+Proof: In order to show this let us consider the (total) time-evolution of par-
+ticle’s shape Φ, with the particle’s velocity
+d
+dt
+− →
+r
+T
+(t) =
+− →
+v(t), and with the
+velocity of each infinitesimal amount of particle’s rest-mass energy density
+(28) at a point
+− →
+r = q
+1
+e
+1
++ q
+2
+e
+2
++ q
+3
+e
+3
+inside the particle’s body, defined
+by
+d
+dt
+− →
+r =
+− →
+w(t,
+− →
+r) =
+− →
+v(t)+
+− →
+u(t,
+− →
+r).
+So, we obtain for the total derivation in time that
+d
+dt
+Φ(t,
+− →
+r) =
+∂
+∂t
+Φ+
+∂Φ ∂
+− →
+r
+d
+− →
+r
+dt
+=
+∂
+∂t
+Φ+
+d
+− →
+r
+dt
+∂Φ ∂
+− →
+r
+=
+∂
+∂t
+Φ+
+− →
+w(t,
+− →
+r)
+∂Φ ∂
+− →
+r
+=
+∂
+∂t
+Φ− − →
+w(t,
+− →
+r)∇Φ =−Φ ∇·
+− →
+w
+2
+from the second PDE in (27).
+So, for the total derivation of ontological complex wave-packet Ψ(t,
+− →
+r) we ob-
+tain:
+dΨ dt
+=
+d
+dt
+Φ e
+−iφ
+T
+= e
+−iφ
+T
+dΦ dt
++Φ e
+−iφ
+T
+d(−iφ
+T
+)
+dt
+= e
+−iφ
+T
+dΦ dt
+−iΨ dφ
+T
+dt
+= e
+−iφ
+T
+(−Φ ∇·
+− →
+w
+2
+)−iΨ dφ
+T
+dt
+from above
+=−(i
+dφ
+T
+dt
++
+∇·
+− →
+w
+2
+)Ψ
+and hence
+1
+Ψ dΨ dt
+=
+d
+dt
+lnΨ =−i
+dφ
+T
+dt
+− ∇·
+− →
+w
+2
+where for t = 0 the phase, denoted by φ
+T
+|
+0
+is zero, with e
+−iφ
+T
+|
+0
+= 1, so that by
+integration in time, for each t≥o, we obtain
+R
+t
+0
+d
+dt
+lnΨdτ =lnΨ|
+t
+0
+=−i(φ
+T
+−φ
+T
+|
+0
+)− R
+t
+0
+∇·
+− →
+w
+2
+dτ =−iφ
+T
+− R
+t
+0
+∇·
+− →
+w
+2
+dτ
+that is, we obtained the deterministic time-evolution
+Ψ(t,
+− →
+r) = Ψ(0,
+− →
+r)e
+−iφ
+T
+− R
+t
+0
+∇·
+− →
+w
+2
+dτ
+, rewritten in compact form
+Ψ(t,
+− →
+r) =U(t,
+− →
+r)Ψ(0,
+− →
+r) (62)
+for U(t,
+− →
+r) = e
+−iφ
+T
+− R
+t
+0
+∇·
+− →
+w
+2
+dτ
+which is unitary for a free particle when
+− →
+w is con-
+stant speed so that∇· − →
+w = 0, so that U(t) = e
+−iφ
+T
+.
+So, by dividing both sides of this equation by
+√
+m
+0
+c
+2
+, for each prefixed point
+− →
+r, we obtain the time-evolution equation (61) for ontological (clasical) wave-
+function ψ o
+of an individual particle with rest-mass m
+0
+.
+□ However, remains the fundamental physical difference of ontological wavefunc-
+tionψ o
+andSchr¨ odinger’swavefunctionψ: theevolutionU(t,
+− →
+r)isunitaryonly
+for non accelerated particles and the continuity equations are very different. In
+fact, if we use the continuity equation of probabilistic density flow from (8),
+Electronic Journal: http://diffjournal.spbu.ru/ 157Differential Equations and Control Processes, N. 4, 2026
+and apply it to the ontological wavefunction ψ 0
+=
+p
+ρ(t,
+− →
+r) e
+−iφ
+T
+(t,
+− →
+r
+T
+)
+, where
+ρ =
+Φ m
+(t,
+− →
+r)
+m
+0
+c
+2
+, we obtain
+− →
+ȷ ≡ ℏ
+i2m
+0
+(ψ 0
+∇ψ 0
+−(∇ ψ o
+)ψ o
+) =ρ(− ℏ
+m
+0
+∇φ
+T
+(t,
+− →
+r
+T
+(t))) = 0
+from the fact that∇φ
+T
+(t,
+− →
+r
+T
+(t)) becauseφ
+T
+is not plain-wave phase (with free
+position variable
+− →
+r) but is defined only on particle’s trajectory
+− →
+r
+T
+(t), and
+hence with continuity equation
+0 =
+∂
+∂t
+ρ+∇· − →
+ȷ =
+∂
+∂t
+ρ that is,
+∂
+∂t
+Φ m
+(t,
+− →
+r) = 0, which holds only for a free particle in particular frame
+in which its speed is zero! Thus, we see how it is important that ontologi-
+cal wavefunction is always local: normalized ontological wavefunctions ψ o
+have
+very different topology from the Schr¨ odinger’s wavefunctions ψ.
+Remark: Noticethattheontologicalclassicalwavefunctionψ o
+(t,
+− →
+r)isanalog
+to the complex ”wave function” ψ c
+(t,x) in phase-space (introduced by Koop-
+man and von Neumann (KvN)[7, 8]) given in (12), where the phase-space prob-
+abilistic density function f(t,x) is replaced by our
+1
+m
+0
+c
+2
+Φ m
+(t,
+− →
+r).
+Based on the method used by KvN of ”quantization” of the statistical Liouville
+equation to obtain the quantum statistical Schr¨ odinger equation, we will use in
+an analog process of quantization of our fundamental ontological wavefunction
+equation (56) in order to obtain from it the statistical Schr¨ odinger equation.
+This approach implies that in classical mechanics (IQM theory of individual
+particles is part of classical mechanics) one can employ operators (like that
+above in (54)) entirely analogous to those in quantum mechanics. However,
+from the Hilbert spaceH
+o
+of the classical operator
+b
+F or
+b
+M
+w
+= [
+b
+F] for a single
+individual particle represented by classical ontological wavefunction ψ 0
+, we can
+not derive the Born rule (see the explanation bellow equation (58)).
+Born rule can emerge only from the repetitive measurement, composed by
+N >> 1 measurements under practically equal conditions of some observable
+particle’s property. That is, Born rule can emerge only by using such ontologi-
+cal ensemble. Thus, in what follows, we will introduce the ontological ensemble
+and corresponding Hermitian IQM operator
+b
+H
+e
+, whose Hilbert space L
+2
+(R
+3
+)
+provides the appearance of the probabilities during these repetitive measure-
+ments and hence Born rule as well.
+□ So, in this ontological description we obtained:
+1. 3Dnonlinearlocalizedrest-massenergy-densityfieldΦ m
+withdeterministic
+internal energy-density flow.
+Electronic Journal: http://diffjournal.spbu.ru/ 158Differential Equations and Control Processes, N. 4, 2026
+2. Complex ontological wavefunction ψ o
+with normalized representation of
+internal energy-density dynamics.
+3. Particle’s Hilbert structure of fundamental IQM operator
+b
+F as a scalar
+extensionofTSPFoperatorcontainingthehiddenvectorvariables
+− →
+w(t,
+− →
+r)
+of internal particle’s dynamics.
+4. Eigenvector decomposition.
+5. Deterministic evolution.
+6. Probability might emerge only from ontological ensemble of repeated mea-
+surements.
+So we need a derivation of quantum probability during measurements of the
+same kind of particles with the fixed rest-mass m
+0
+in an ontological ensemble
+which will be provided in next subsection. That is a deeper foundational move.
+With this, the quantum mechanics is effective, and in order to show that from
+this IQM ontological theory of individual particles also the Born rule for the
+ensemble of measurements is derivable.
+Such a framework is rigorous and resembles:
+Ensemble 7→ spectral decomposition 7→ quadratic probability
+law.
+The strong completion of QM can done by the derivation of the Schr¨ odinger
+wavefunctionsequationfromtheclassicalmechanicequation(56)forontological
+wavefunctions ψ o
+which are complex, normal, and with the same deterministic
+evolution in time with unitary U(t) as the Schr¨ odinger wavefunctions.
+Unique difference from the Schr¨ odinger and ontological equation of their
+complex wavefunctions are their eigenfunctions which in statistical equation of
+Schr¨ odinger are derived from the Hamiltonian operator
+b
+H while in classical
+ontological equation are derived from the IQM fundamental operator
+b
+F.
+So, by passing from the classical deterministic equation to quantum sta-
+tistical equation, we have to use the standard process of ’quantification’, as
+we provided in Section 2 for quantization of classical Liuville wave equation to
+obtain the quantum statistical Schr¨ odinger equation. So, during this quanti-
+zation we replace the classical ontological wavefunction ψ o
+by the probabilistic
+Schr¨ odinger wavefunction ψ.
+Electronic Journal: http://diffjournal.spbu.ru/ 159Differential Equations and Control Processes, N. 4, 2026
+Thus, it remains only to do the quantization of the classical IQM funda-
+mental operator (54) which, by using ω
+p
+=
+H
+ℏ
+from (21), becomes
+b
+F≡ℏω
+p
++
+b
+M =H +
+b
+M (63)
+whereH istheHamiltonian(totalenergyofthisindividualparticle),andwhere
+TSPF operator
+b
+M is composed by hidden variables (particles flux of energy-
+density) only. In this quantisation of
+b
+F we have two steps:
+1. From the fact that SQM is rigorously no-hidden-variables theory, we have
+to forget the TSPF operator component in (63). This is fundamental step
+to transform a classic equation of an individual particle into statistical no-
+hidden variables Schr¨ odinger equation: particular outcome of each mea-
+surementinanensembleexplainswhytheoutcomeofaquantumensemble
+is probabilistic (statistical result of repeated measurements).
+2. After first quantization step, we obtained the transformation
+b
+M
+w
+7→H, so
+in this second step we only have to quantize the Hamiltonian by replace-
+ment of the momentum vector
+− →
+p by its quantum operator−iℏ∇, as used
+by Schr¨ odinger in (3). So, we obtain that the final result of quantization
+of
+b
+F is the Hamiltonian operator
+b
+H in (4).
+Thiscompletequantizationcanberepresentedbytransformationsfromclassical
+to quantum equation:
+ψ o
+7→ ψ and
+b
+F 7→
+b
+H (64)
+and hence, with this, we derived statistical Schr¨ odinger equation (1) from the
+classical ontological equation (56). That this quantization is mathematically
+correct can be shown by the following corollary:
+Corollary 1 Let the quantum ensemble in Definition 2 of identically prepared
+systems, be represented in SQM by the mixed state operator (41). Then the
+probabilistic average of the total energy outcomes of this quantum ensemble
+satisfies, for all ψ o
+i
+∈B
+P
+(△t) in Definition 3,
+(
+b
+H)
+av
+=
+n
+X
+i=1
+P
+i
+⟨ψ o
+i
+|
+b
+F
+i
+|ψ o
+i
+⟩ (65)
+where, from (44), P
+i
+is the probability of the measurement outcome H
+i
+with the
+”IQM to derived SQM point-to point” relationship, from (52), e
+i
+=σ(ψ o
+i
+),
+⟨e
+i
+|
+b
+H|e
+i
+⟩ =⟨ψ o
+i
+|
+b
+F
+i
+|ψ o
+i
+⟩ =H
+i
+for each 1≤i≤n (66)
+Electronic Journal: http://diffjournal.spbu.ru/ 160Differential Equations and Control Processes, N. 4, 2026
+Proof: Note that in EI interpretation (as follows from Section 1) of the quan-
+tum ensemble in (41), and from Definition 2, the eigenfunction e
+i
+in o.n.b.
+of the Hilbert space H of the Hamiltonian operator
+b
+H corresponds ontologi-
+cal wavefunction ψ o
+i
+with its fundamental IQM Hermitian linear operator
+b
+F
+i
+containing the hidden variables (rest-mass energy density flux
+− →
+w(t,
+− →
+r) inside
+particle’s finite volume).
+The well known probabilistic average in (44) of the total energy outcomes
+of this ensemble is obtained as
+(
+b
+H)
+av
+=
+n
+X
+i=1
+P
+i
+H
+i
+with
+n
+X
+i=1
+P
+i
+= 1 (67)
+so,inordertoderivetheequation(65)itisenoughtoshowthatthetotalenergy
+H
+i
+of elementary particle represented by ψ 0
+i
+∈B
+P
+(△t) is equal to⟨ψ o
+i
+|
+b
+F
+i
+|ψ o
+i
+⟩.
+In fact,
+⟨ψ o
+i
+|
+b
+F
+i
+|ψ o
+i
+⟩ =
+R
+ψ o
+i
+b
+F
+i
+ψ o
+i
+dV =
+R
+ψ o
+i
+(ℏω
+p
++
+b
+M
+i
+)ψ o
+i
+dV
+=ℏω
+p
+R
+ψ o
+i
+ψ o
+i
+dV +
+R
+ψ o
+i
+b
+M
+i
+ψ o
+i
+dV
+=ℏω
+p
++iℏ
+R
+ψ o
+i
+(
+− →
+w
+i
+∇ψ o
+i
+− 1
+2
+ψ o
+i
+∇· − →
+w
+i
+)dV
+=ℏω
+p
+−i
+ℏ
+2
+R
+∇·(|ψ o
+i
+|
+2
+− →
+w
+i
+)dV
+=ℏω
+p
+from theorem of Gauss and ψ o
+i
+= 0 out of particle’s small
+volume
+=H
+i
+from (21),
+and hence, we obtained the equation (65) expressing the relationship between
+the Hilbert space of the Hamiltonian operator
+b
+H and the n different Hilbert
+spacesoftheindividualparticle’sIQMfundamentaloperators
+b
+F
+i
+ofcorrespond-
+ing classical ontological wavefunctions ψ o
+i
+, for 1≤i≤n.
+□ Thus: Hidden variables7→ No modification of observable spectra.
+This is a significant point. It suggests that the transition is based on a spectral
+property of the ontological operator rather than on an ad hoc omission of the
+hidden-variableterm. Thehiddenvariablesgoverntheinternaldynamicsofthe
+individualparticle,whiletheobservablespectrumremainsidenticaltostandard
+quantummechanics. Thisisconceptuallyclosertoanontologicalcompletionof
+QM than to an alternative quantum theory. In this new mathematical frame-
+work the logical structure is as follows:
+1. Postulate a finite-support ontological particle (localized energy-density ob-
+ject). 2. Derive a continuity equation for that object.
+Electronic Journal: http://diffjournal.spbu.ru/ 161Differential Equations and Control Processes, N. 4, 2026
+3. Construct the classical TSPF operator
+b
+F
+i
+with hidden-variable term.
+4. Show that the hidden-variable term contributes only through a divergence.
+5. Use Gauss’ theorem and the particle’s finite topology to show that the con-
+tribution vanishes for physical states.
+6. Recover the standard Hamiltonian spectrum.
+This gives the IQM theory several technical advantages: finite integration do-
+mains, natural use of the divergence theorem, localized topology, well-defined
+particle boundaries.
+Note that the physical meaning of statistical theory of SQM, based on
+unique Hamiltonian operator
+b
+H, used in equation (65), is explicitly provided
+by the equation (67).
+Moreover, the equation (66) explains why in such a quantization of
+b
+F
+i
+we
+canforgetitshiddenvariablestoobtainthenon-hidden-variablesstatisticalQM
+theory with the unique Hamiltonian operator
+b
+H: this phenomena is explained
+by application of theorem of Gauss in computation of⟨ψ o
+i
+|
+b
+F
+i
+|ψ o
+i
+⟩.
+3.2 Emergence of Born Rule from Ontological Ensemble
+Tocompletethiswork, wewilldefinetheontological ensemble ofamassivepar-
+ticles, and the relationship with the quantum ensemble (41). Differently from a
+quantum ensemble of similarly prepared measurement systems, the ontological
+ensemble considers N >> 1 repeated measurements of the massive elemen-
+tary particle in the conditions specified by quantum ensemble. Thus, we have
+the strong relationship between these two kinds of ensemble, with the common
+setting: the ”similarly prepared measurement systems”.
+So, ontological ensemble is defined by considering the massive particle with
+the rest mass m
+0
+, with ontological wave functions ψ o
+i
+(such that |ψ o
+i
+|
+2
+is not
+probabilistic density but a normalized energy-density) and its corresponding
+fundamental classic operator
+b
+F
+i
+for 1 ≤ i ≤ n, during the set of repeated
+measurements with identically prepared system for each of them (as required
+by statistical quantum EI ensemble).
+Thus, in what follows we assume that, as in Corollary 1, the eigenfunction
+e
+i
+in o.n.b. of the Hilbert space H of the Hamiltonian operator
+b
+H and, from
+the ontological point of view, the real particle which participate to the mea-
+surement of this individual system is represented by ontological wavefunction
+ψ o
+i
+∈B
+P
+(△t).
+So, in our ontological layer of QM we obtained ontological representation of
+Electronic Journal: http://diffjournal.spbu.ru/ 162Differential Equations and Control Processes, N. 4, 2026
+massive individual particle by its classical ontological complex wavefunction ψ o
+i
+in (53), with real normalized density ρ i
+(t,
+− →
+r) =|ψ o
+i
+|
+2
+, i.e. equal to
+Φ m
+m
+0
+c
+2
+and its
+density flow
+− →
+J
+i
+= ρ i
+(t,
+− →
+r)
+− →
+w
+i
+(t,
+− →
+r) with classical continuity equation, derived
+by dividing the equation (24) with particle’s rest-mass energy m
+0
+c
+2
+, for each
+1≤i≤n,
+∂ρ i
+∂t
++∇· − →
+J
+i
+= 0 (68)
+which is a system that is:
+  Fully deterministic
+  Non linear (in general)
+  Defined in 3D space
+Thus, we can define the following energy multi-particle operator which, differ-
+ently from fundamental operators
+b
+F
+i
+which can be applied only to one onto-
+logical wavefunction, can be applied to every ontological wavefunction, like the
+Hamiltonian operator for Schr¨ odinger’s wavefunctions:
+Proposition 3 Given a n-particle system, n≥ 1, with orthonormal vector base
+B
+P
+(△t) defined by (51), we define the following functions:
+1. The vector-decomposition function D
+n
+that reduce a vector
+P
+k
+i=1
+c
+i
+ψ o
+i
+), 1≤ k ≤ n, with base orthonormal vectors ψ o
+i
+=
+Φ i
+√
+m
+i
+c
+2
+e
+−iφ
+T
+i
+∈ B
+P
+(△t) and
+constants c
+i
+∈C, into the n-tuple [c
+1
+ψ o
+1
+...c
+k
+ψ o
+k
+] of its mutually-orthogonal
+vector components, such that for k = 1 it is the identity and for k≥ 2,
+D
+n
+(
+P
+k
+i=1
+c
+i
+ψ o
+i
+) = [c
+1
+ψ o
+1
+...c
+n
+ψ o
+k
+],
+2. The function id
+T
+which is an identity for k = 1, and for k≥ 2 transforms
+a n-tuple row in the identical n-tuple column, that is
+id
+T
+([c
+1
+ψ o
+1
+...c
+k
+ψ o
+k
+]) = [c
+1
+ψ o
+1
+...c
+n
+ψ o
+k
+]
+T
+=
+
+
+
+
+
+
+c
+1
+ψ o
+1
+.
+.
+c
+k
+ψ o
+k
+
+
+
+
+
+
+3. The n-tuple phase-projection function π n
+, such that for k≥ 2,
+π n
+([c
+1
+ψ o
+1
+...c
+k
+ψ o
+k
+]) = [e
+−iφ
+T
+1
+... e
+−iφ
+T
+k
+]
+while for k = 1, π n
+(c
+1
+ψ o
+1
+) = e
+−iφ
+T
+1
+.
+Electronic Journal: http://diffjournal.spbu.ru/ 163Differential Equations and Control Processes, N. 4, 2026
+4. The n-tuple generalization of natural logarithm ln
+n
+, such that for k≥ 2,
+ln
+n
+([e
+−iφ
+T
+1
+... e
+−iφ
+T
+k
+]) = [−iφ
+T
+1
+... −iφ
+T
+k
+]
+while, for k = 1, reduces to the standard one-argument natural logarithm
+ln.
+5. The n-tuple generalization of partial derivation
+∂
+n
+∂t
+, such that for k≥ 2,
+∂
+n
+∂t
+([−iφ
+T
+1
+... −iφ
+T
+k
+) = [
+∂
+∂t
+(−iφ
+T
+1
+) ...
+∂
+∂t
+(−iφ
+T
+k
+)]
+while, for k = 1, reduces to the standard one-argument natural logarithm
+∂
+∂t
+.
+6. The binary multiplication ×( , ), standard for k = 1 and matrix multi-
+plication for k≥ 2.
+and hence for the orthonormal vector baseB
+P
+(△t), the following IQM operator
+is linear and Hermitian (self-adjoint) with time variable introduced by partial
+derivation operations,
+b
+H
+o
+n
+≡iℏ×(
+∂
+n
+∂t
+◦ln
+n
+◦π n
+,id
+T
+)◦D
+n
+(69)
+where id
+T
+is the tuple-identity function and◦ denotes the composition of func-
+tions.
+Proof: Thus, from definition of the operator
+b
+H
+o
+n
+, for each single ψ o
+i
+∈B
+P
+(△t)
+and c∈C, when k = 1, we obtain
+b
+H
+o
+n
+cψ
+o
+i
+=iℏ×(
+∂
+n
+∂t
+◦ln
+n
+◦π n
+,id
+T
+)◦D
+n
+(cψ
+o
+i
+)
+=iℏ×(
+∂
+n
+∂t
+◦ln
+n
+◦π n
+,id
+T
+)(cψ
+o
+i
+) =iℏ×(
+∂
+n
+∂t
+◦ln
+n
+◦π n
+(cψ
+o
+i
+),id
+T
+(cψ
+o
+i
+))
+iℏ×(
+∂
+n
+∂t
+◦ln
+n
+( e
+−iφ
+T
+i
+),cψ
+o
+i
+) =iℏ×(
+∂
+n
+∂t
+(−iφ
+T
+i
+),cψ
+o
+i
+)
+=cℏ
+∂φ
+T
+i
+∂t
+ψ o
+i
+=cH
+i
+ψ o
+i
+from (21),
+sothatforconstantc = 1,weobtainthatψ o
+i
+∈B
+P
+(△t)areindeeditseigenfunc-
+tion, that is, from the fact thatℏ
+∂φ
+T
+i
+∂t
+=H
+i
+is the total energy (Hamiltonian) of
+i-th eigenfunction (i.e., i-th particle),
+b
+H
+o
+n
+ψ o
+i
+=H
+i
+ψ o
+i
+and
+b
+H
+o
+n
+ψ o
+i
+=H
+i
+ψ o
+i
+(70)
+Thus, the Hamiltonian H
+i
+of i-th particle is the eigenvalue of this operator
+b
+H
+o
+n
+,
+for its eigenfunction ψ o
+i
+, in this n-dimensional Hilbert spaceH
+P
+with the inner
+product such that⟨ψ o
+k
+|ψ o
+k
+⟩≡ R
+ψ o
+k
+ψ o
+k
+dV = 1, and
+⟨ψ o
+i
+b
+H
+o
+n
+ψ o
+i
+⟩ =
+Z
+ψ o
+i
+b
+H
+o
+n
+ψ o
+i
+dV =H
+i
+(71)
+Electronic Journal: http://diffjournal.spbu.ru/ 164Differential Equations and Control Processes, N. 4, 2026
+equal to the total energy of i-th individual particle.
+Moreover, for each constant c ∈ C, from above, we obtain the following
+property of this operator:
+b
+H
+o
+n
+(cψ
+o
+i
+) =c
+b
+H
+o
+n
+ψ o
+i
+(72)
+Let us show that this operator is Hermitian (self-adjoint). For any two its
+eigenvalues ψ o
+i
+,ψ o
+j
+we have one of the two cases:
+1. for the case when i̸=j:
+⟨ψ o
+i
+|
+b
+H
+o
+n
+ψ o
+j
+⟩≡ R
+ψ o
+i
+b
+H
+o
+n
+ψ o
+j
+dV
+=
+R
+ψ o
+i
+H
+k
+ψ o
+j
+from (70)
+=H
+k
+⟨ψ o
+i
+|ψ o
+l
+⟩ = 0 =H
+i
+⟨ψ o
+i
+|ψ o
+j
+⟩
+=⟨H
+i
+ψ o
+i
+|ψ o
+j
+⟩
+=
+R
+H
+i
+ψ o
+i
+ψ o
+j
+dV
+=
+R
+b
+H
+o
+n
+ψ o
+i
+ψ o
+j
+dV from (70)
+=⟨
+b
+H
+o
+n
+ψ o
+i
+|ψ o
+j
+⟩
+2. Case when j =i:
+⟨ψ o
+i
+|
+b
+H
+o
+n
+ψ o
+i
+⟩≡ R
+ψ o
+i
+b
+H
+o
+n
+ψ o
+i
+dV =
+R
+ψ o
+i
+H
+i
+ψ o
+i
+dV from (70)
+=
+R
+H
+i
+ψ o
+i
+ψ o
+i
+dV
+=
+R
+b
+H
+o
+n
+ψ o
+i
+ψ o
+i
+dV from (70)
+=⟨
+b
+H
+o
+n
+ψ o
+i
+|ψ o
+i
+⟩
+Thus
+b
+H
+o
+n
+is self-adjoint operator.
+Let us show that it is linear as well, for example, for k = 2, taking two dif-
+ferent eigenvectors ψ o
+1
+= ρ 1
+e
+−iφ
+T
+1
+and ψ o
+1
+= ρ 2
+e
+−iφ
+T
+2
+we can define their linear
+composition
+ψ o
+=c
+1
+ψ o
+1
++c
+2
+ψ o
+2
+, c
+1
+,c
+2
+∈C (73)
+and to apply this operator
+b
+H
+o
+n
+, to it,
+b
+H
+o
+n
+ψ o
+=
+b
+H
+o
+n
+(c
+1
+ψ o
+1
++c
+2
+ψ o
+2
+)
+=iℏ×(
+∂
+n
+∂t
+◦ln
+n
+◦π n
+,id
+T
+)◦D
+n
+(c
+1
+ψ o
+1
++c
+2
+ψ o
+2
+)
+=iℏ×(
+∂
+n
+∂t
+◦ln
+n
+◦π n
+,id
+T
+)([c
+1
+ψ o
+1
+c
+2
+ψ o
+2
+])
+=iℏ×(
+∂
+n
+∂t
+◦ln
+n
+◦π n
+([c
+1
+ψ o
+1
+c
+2
+ψ o
+2
+]),id
+T
+([c
+1
+ψ o
+1
+c
+2
+ψ o
+2
+]))
+=iℏ×(
+∂
+n
+∂t
+◦ln
+n
+◦π n
+([c
+1
+ψ o
+1
+c
+2
+ψ o
+2
+]),[c
+1
+ψ o
+1
+c
+2
+ψ o
+2
+]
+T
+)
+=iℏ×(
+∂
+n
+∂t
+◦ln
+n
+([e
+−iφ
+T
+1
+e
+−iφ
+T
+2
+]),[c
+1
+ψ o
+1
+c
+2
+ψ o
+2
+]
+T
+)
+=iℏ×(
+∂
+n
+∂t
+([−iφ
+T
+1
+−iφ
+T
+2
+]),[c
+1
+ψ o
+1
+c
+2
+ψ o
+2
+]
+T
+)
+Electronic Journal: http://diffjournal.spbu.ru/ 165Differential Equations and Control Processes, N. 4, 2026
+=iℏ×([−i
+∂
+∂t
+φ
+T
+1
+−i
+∂
+n
+∂t
+φ
+T
+2
+],[c
+1
+ψ o
+1
+c
+2
+ψ o
+2
+]
+T
+)
+=iℏ [−i
+∂
+∂t
+φ
+T
+1
+−i
+∂
+n
+∂t
+φ
+T
+2
+]
+ 
+c
+1
+ψ o
+1
+c
+2
+ψ o
+2
+!
+= [ℏ
+∂
+∂t
+φ
+T
+1
+ℏ
+∂
+n
+∂t
+φ
+T
+2
+]
+ 
+c
+1
+ψ o
+1
+c
+2
+ψ o
+2
+!
+=c
+1
+ℏ
+∂φ
+T
+1
+∂t
+ψ o
+1
++c
+2
+ℏ
+∂φ
+T
+2
+∂t
+c
+2
+ψ o
+2
+=c
+1
+H
+1
+ψ o
+1
++c
+2
+H
+2
+ψ o
+2
+from (21)
+=c
+1
+b
+H
+o
+n
+ψ o
+1
++c
+2
+b
+H
+o
+n
+ψ o
+2
+from (70).
+□ In the approach codified by John von Neumann, a measurement of a physical
+system is represented by a self-adjoint linear operator on the Hilbert space.
+The eigenvectors of such an operator form an orthonormal basis for the Hilbert
+space, and each possible outcome of that measurement corresponds to one of
+the vectors comprising the basis. Thus, a measurement of a physical system is
+represented by this linear self-adjoint operator
+b
+H
+o
+n
+on the Hilbert space denoted
+by H
+P
+. These facts strongly constrain the underlying deterministic dynamics
+which is not imposed because:
+1. |ψ o
+i
+|
+2
+=ρ i
+already has normalization⟨ψ o
+i
+|ψ o
+i
+⟩ = 1, as provided in (59),
+2. Conservation of
+R
+ρdV, so that:
+- norm preservation
+- deterministic wavefunction evolution (61)
+-H
+P
+Hilbert structure forced
+So, this ”ontological” Hilbert space H
+P
+with orthonormal base equal to the
+eigenfunctions ψ o
+i
+of the IQM classical operator
+b
+H
+o
+n
+, is dual to the ”statistical”
+Hilbert space with orthonormal base equal to the eigenfunctionse
+i
+of the SQM
+quantumHamiltonianoperator
+b
+H. However,bothHilbertspaceshavethe same
+set of eigenvalues.
+That is, we obtained the following strong relationship between the eigen-
+functions e
+i
+of the Hamiltonian operator
+b
+H of a quantum ensemble, and the
+eigenfunctions ψ o
+i
+of the operator
+b
+H
+o
+n
+, by using equation (66),
+⟨e
+i
+|
+b
+H|e
+i
+⟩ =⟨ψ o
+i
+|
+b
+H
+o
+n
+|ψ o
+i
+⟩ =H
+i
+by considering that both operators, classical
+b
+H
+o
+n
+and statistical Namiltonian
+operator
+b
+H are without hidden-variables.
+Electronic Journal: http://diffjournal.spbu.ru/ 166Differential Equations and Control Processes, N. 4, 2026
+Emergence of Born rule:
+We recall that the normalized ontological particle’s rest-mass energy-density
+ρ i
+(t,
+− →
+r) and its speed
+− →
+w
+i
+(t,
+− →
+r) inside particle’s finite volume are not observ-
+able, that is, the
+− →
+J
+i
+= ρ i
+− →
+w
+i
+is hidden flow which changes deterministically,
+caused by external fields that interact with massive particles.
+Note,asprovidedpreviouslyintheprocessofquantizationofthefundamen-
+tal ontological equation in order to obtain the statistical Schr¨ odinger equation,
+the hidden variables appear only in the ontological representation of massive
+individual particles and not in the SQM (statistical QM), so there is no sense
+to consider hidden variables in the statistical QM. The hidden variables are
+necessary components of the ontological deterministic theory of particles. So,
+1. Measurement is coarse-graining of hidden flow and assume that:
+- the underlying dynamics is deterministic
+- but measurement only accesses coarse-grained configurations.
+Thus, probabilities arise from ignorance over coarse-grained flow configu-
+rations.
+2. Uniqueness of quadratic forms now impose:
+- Probabilities depend only on the ontological ensemble ψ e
+.
+- Additivity over mutually exclusive outcomes.
+The statistical ensemble interpretation (EI) makes distinction between
+Schr¨ odinger complex wavefunctions and the physical entities involved. The
+physical entities are, for example, the electrons (an electron occupies a finite
+region of space which can not, at the same time, be occupied by another mas-
+sive particle), but the wavefunctions are abstract (non-physical) mathematical
+concepts characterising probabilistically the positions of the particles just as
+the action in classical mechanics is a function characterizing the classical paths
+of particles.
+From the fact that in the IQM theory we have no intrinsic quantum prob-
+ability, but only the classical statistical probability of outcomes of an ensem-
+ble measurements (the mutual interference between particles does not exists
+because of the timespace separation (46) of energy-densities of particles, dif-
+ferently from eigenfunctions of the Hamiltonian operator
+b
+H that are, for each
+Electronic Journal: http://diffjournal.spbu.ru/ 167Differential Equations and Control Processes, N. 4, 2026
+instant of time, present practically in whole 3-D space, so that we have the su-
+perpositionofthem),wedonotneedtousetheparticularmixedstateoperators
+(41) used for quantum ensemble.
+Definition 4 Ontologicalensemble: So, we can define an ontological en-
+semble as a linear composition of eigenvectors inB
+P
+(△t), based on the property
+(73) of this L
+2
+(R
+3
+) Hilbert spaceH
+P
+, during whole process of repeated measure-
+ments. That is, for t∈△T
+ψ e
+=
+n
+X
+i=1
+b
+i
+ψ 0
+i
+(t,
+− →
+r), b
+i
+∈C, ψ 0
+i
+∈B
+P
+(△t) (74)
+is an ontological counterpart to quantum ensemble in (41), with the condition
+that we use very high number of repetitive measurements N >> n, so that the
+i-th outcome H
+i
+is obtained N
+i
+times of the repetitive measurements, in the
+way that
+P
+n
+i=1
+N
+i
+=N, and
+N
+i
+N
+represents the well defined statistical probability
+that, for any single measurement, we will obtain the H
+i
+output. So, in such
+well defined statistical framework of repetitive measurements, the ontological
+ensemble ψ e
+in (74) has to satisfy the condition for each 1≤i≤n,
+b
+i
+b
+i
+=
+N
+i
+N
+=P
+i
+and hence
+n
+X
+i=1
+b
+i
+b
+i
+=
+n
+X
+i=1
+P
+i
+= 1 (75)
+where P
+i
+is the probability to obtain H
+i
+as outcome of a measurement.
+The Born rule provides a link between the mathematical formalism of quantum
+theory and experiment, and as such is almost single-handedly responsible for
+practically all predictions of statistical QM (SQM). Both Born and Heisenberg
+acknowledge the profound influence of Einstein on the probabilistic formula-
+tion of quantum mechanics. Whereas Born and the others just listed after him
+believed the outcome of any individual quantum measurement to be unpre-
+dictable in principle, Einstein felt this unpredictability was just caused by the
+incompleteness of quantum mechanics.
+In effect, the development of IQM theory of massive non point-like individ-
+ual particles with small volume of their rest-mass energy-density which gener-
+ates internal energy-density flow, which is a hidden (non observable) variable
+of this theory, confirms Einstein’s decision about incompleteness of standard
+statistical QM.
+When a measurement device couples to the particle with energy-density
+flow, the measurement outcome depends on projection onto certain eigenvec-
+tors. Thus, this process provides the following generation of probabilities in
+Electronic Journal: http://diffjournal.spbu.ru/ 168Differential Equations and Control Processes, N. 4, 2026
+an ontological ensemble of repetitive measurements ψ e
+for each i-th individual
+measurement, that is, the Born rule for ontological ensemble:
+Corollary 2 Emergence of Born rule: The Born rule is valid for the
+ontological ensemble as well, that is, the probability that the outcome of the
+eigenvalue H
+i
+is given by
+6
+P
+i
+=⟨ψ e
+|
+Y
+i
+ψ e
+⟩ (76)
+where
+Q
+i
+is Born’ projection operator onto the basic eigenvector in B
+P
+(△t) to
+the measurement outcome H
+i
+.
+Proof: In fact, from (75) we have that
+P
+i
+=
+N
+i
+N
+=b
+i
+b
+i
+=b
+i
+b
+i
+⟨ψ o
+i
+|ψ o
+i
+⟩ from⟨ψ o
+i
+|ψ o
+i
+⟩ = 1
+=⟨b
+i
+ψ o
+i
+|b
+i
+ψ o
+i
+⟩ =⟨
+P
+n
+k=1
+b
+k
+ψ o
+k
+|b
+i
+ψ o
+i
+⟩ fromtheorthogonalityofeigenvectors
+=⟨ψ e
+|b
+i
+ψ o
+i
+⟩
+=⟨ψ e
+|
+Q
+i
+ψ e
+⟩
+□ So, let us show in details how the probabilities appear during the measurement
+process. From the fact that for the orthonormal eigenfunctions of the operator
+b
+H
+o
+n
+,
+R
+ψ o
+k
+ψ o
+i
+dV = δ ik
+= 1 if i = k; 0 otherwise (δ ik
+is Kronecker delta function),
+we obtain
+⟨ψ e
+|
+b
+H
+o
+n
+|ψ e
+⟩ =⟨ψ e
+|
+b
+H
+o
+n
+(
+P
+n
+i=1
+b
+i
+ψ o
+i
+)⟩
+=⟨ψ e
+|
+P
+n
+i=1
+b
+i
+b
+H
+o
+n
+ψ o
+i
+⟩ from linear operator
+b
+H
+o
+n
+property
+=⟨
+P
+n
+k=1
+b
+k
+ψ o
+k
+|
+P
+n
+i=1
+b
+i
+H
+i
+ψ o
+i
+⟩
+=
+R
+(
+P
+n
+k=1
+b
+k
+ψ o
+k
+)
+P
+n
+i=1
+b
+i
+H
+i
+ψ o
+i
+dV
+=
+P
+n
+i,k=1
+b
+k
+b
+i
+H
+i
+R
+ψ o
+k
+ψ o
+i
+dV
+=
+P
+n
+i,k=1
+b
+k
+b
+i
+H
+i
+δ ik
+from orthogonality of eigenfunctions (49)
+=
+P
+n
+i=1
+|b
+i
+|
+2
+H
+i
+=
+P
+n
+i=1
+P
+i
+H
+i
+from (75)
+which is the expectation value.
+In order to have that the process of repeated n measurements of individual
+particlewithrest-massm
+0
+generatesthesameoutcomesfortheensemble inboth
+6
+The ontology ensembleψ e
+in IQM theory is not SQM mixed state, so we do not need to use the mixed state
+operatorb ρ in (41).
+Electronic Journal: http://diffjournal.spbu.ru/ 169Differential Equations and Control Processes, N. 4, 2026
+points of view, for ontological ensemble ψ e
+in (74) and for quantum ensemble
+represented by mixed state operators in (41), we obtain as expected that
+(
+b
+H
+o
+n
+)
+av
+≡⟨ψ e
+|
+b
+H
+o
+n
+|ψ e
+⟩ = (
+b
+H)
+av
+Consequently, we derived the Born rule also inside the IQM theory of real
+individual massive particles.
+So, we obtained the strong completion of Quantum Mechanics where the
+statistical part (SQM) is derived from the ontological theory that describes the
+real individual particles by using also hidden (non observable) variables, and
+also the probabilistic nature of Schr¨ odinger wavefunctions:
+  Determinism exists at the level of individual particle dynamics.
+  Statistical QM still emerges for ensembles.
+  Probabilities arise from incomplete knowledge of initial conditions. So
+the probabilistic structure is retained phenomenologically, but grounded
+in deterministic micro-dynamics.
+This derivation of the statistical QM from the IQM theory of an individual
+massive particle with internal energy-density speed
+− →
+w as hidden variable. can
+be formulated by the following quantization transformations table:
+Electronic Journal: http://diffjournal.spbu.ru/ 170Differential Equations and Control Processes, N. 4, 2026
+quantization7→ from classical IQM to statistical QM
+operators
+b
+H
+o
+n
+b
+H
+eigenfunctions ψ o
+i
+(t,
+− →
+r) e
+i
+(t,
+− →
+r)
+eigenvalues Hamiltonian H
+i
+Hamiltonian H
+i
+ensemble ψ e
+=
+P
+n
+i=1
+(e
+iβ
+i
+√
+P
+i
+)ψ 0
+i
+b ρ =
+P
+n
+i=1
+P
+i
+|e
+i
+⟩⟨e
+i
+|
+P
+n
+i=1
+P
+i
+= 1 for β i
+∈R
+Born rule P
+i
+=|⟨ψ o
+i
+|ψ e
+⟩|
+2
+P
+i
+=|⟨e
+i
+|ψ⟩|
+2
+probabilistic average (
+b
+H
+o
+n
+)
+av
+=
+P
+n
+i=1
+P
+i
+H
+i
+(
+b
+H)
+av
+=
+P
+n
+i=1
+P
+i
+H
+i
+PDE iℏ
+∂ψ o
+i
+∂t
+=
+b
+F
+i
+ψ o
+i
+iℏ
+∂ψ ∂t
+=
+b
+Hψ ontological Schr¨ odinger
+WiththisderivationofSchr¨ odingerequationfromtheontologicalequationofan
+individual massive elementary particle we obtain also the fundamental results
+of the SQM theory: For Hilbert space to emerge from timespace, timespace
+must contain
+1. A structure that behaves like a complex vector space.
+2. A natural inner product structure.
+3. A linear composition of eigenvectors.
+4. Areasonfordeterministicwavefunctionevolution(thisevolutionpreserves
+norm).
+5. A geometric origin of the Born rule. The statistical Hilbert layer (Born
+rule ensemble) follows from the ontological layer.
+The structure of operators
+b
+F
+i
+of individual particles in (63), containing also
+hidden variables, are more expressive than no-hidden variables Hamiltonian
+structure, and Schr¨ odinger equation emerges as statistical coarse-graining of
+Electronic Journal: http://diffjournal.spbu.ru/ 171Differential Equations and Control Processes, N. 4, 2026
+ontological PDE of a massive individual particle. Consequently this is similar
+in spirit to hydrodynamics emerging from molecular dynamics.
+With this, all statistical results of SQM for quantum ensemble are the con-
+sequences and can be physically explained by the IQM ontological theory of in-
+dividual particles (which is a local hidden-variables theory). The multi-particle
+systems generally (not only for ontological ensemble) have no superposition ef-
+fects, because each massive particle with its small volume of energy-density is
+separated spatially from other particles, and hence the superposition effect in
+statistical QM based on non-local eigenfunctions of Hamitonian operator has
+no any plausible physical interpretation.
+4 Conclusion
+Putting all together we have:
+A Ontology: for each massive particle deterministic timespace field (ρ i
+,
+− →
+J
+i
+)
+B Encodings: particle’s ontology wavefunction ψ 0
+i
+=
+√
+ρ i
+e
+−iφ
+T
+, so that Hilbert
+space L
+2
+(R
+3
+) emerges
+C Dynamics: constraint of linear evolution iℏ
+∂
+∂t
+ψ o
+i
+=
+b
+F
+i
+ψ o
+i
+D Probability: symmetry + consistency. Born rule emerges uniquely
+Notethatthephasecomponentofψ o
+i
+,from(19),representstheminimum-action
+principle for an massive individual particle during its movement in timespace
+(under actions of all principal natural forces on this individual particle that
+deterministically change particles internal flow of rest-mass energy-density).
+Einstein in his four lectures delivered at Princeton University, May 1931,
+publishedbyPrincetonUniversityPress, 1922, [26], inSection”Phenomenolog-
+ical Representation of Energy Tensor of Matter”, Hydrodynamical Equations,
+pp 55-56, expressed his ideas as follows:
+”We know that matter is built up of electrically charged particles, but we
+do not know the laws which govern the constitution of these particles. In treat-
+ing mechanical problems, we are therefore obliged to make use of an inexact
+description of matter, which corresponds to that of classical mechanics. The
+density σ, of a material substance and the hydrodynamical pressures are the
+fundamental concepts upon which such a description is based.
+Electronic Journal: http://diffjournal.spbu.ru/ 172Differential Equations and Control Processes, N. 4, 2026
+Let σ 0
+be the density of matter at a place, estimated with reference to a system
+of coordinates moving with the matter. Then σ 0
+, the density at rest, is an in-
+variant. If we think of the matter in arbitrary motion and neglect the pressures
+(particles of dust in vacuo, neglecting the size of the particles and the tempera-
+ture), then the energy tensor will depend only upon the velocity components, u
+ν and σ 0
+.”
+ThisEinsteinintuitionisconfirmedbymycalculus,withmyinitialideathat
+matter of a particle propagates in the locally-flat Minkowski time-space, as a
+complex ontological wavefunction Ψ, such that Φ m
+(t,
+− →
+r)) ≡ ΨΨ corresponds
+to the Einstein idea of matter-density, which amount 1
+Φ is an invariant, while
+− →
+w(t,
+− →
+r)) is the matter-density speed, with components w
+ν corresponding to
+Einstein’s speed components u
+ν .
+Consequently, the material exposed in this paper is a coherent continuation
+of the Einstein point of view, and these two fundamental physical properties,
+the mater (rest-energy) density distribution Φ m
+and its speed (flux)
+− →
+w, which
+are not part of the Hamiltonian-based QM, are both the kinds of hidden, non-
+observable parameters, needed for the completion of the Quantum Mechanics.
+Inthispaperwehaveshowntheirroleinquantizationprocessfromtheclassical
+IQM theory of massive particles into statistical Schr¨ odinger equation.
+Shortly after making his famous ”God does not play dice” comment, Ein-
+stein attempted to formulate a deterministic counter proposal to quantum
+mechanics, presenting a paper at a meeting of the Academy of Sciences in
+Berlin, on 5 May 1927, titled ”Bestimmt Schr¨ odinger’s Wellenmechanik die
+Bewegung eines Systems vollst¨ andig oder nur im Sinne der Statistik?” (”Does
+Schr¨ odinger’s wave mechanics determine the motion of a system completely
+or only in the statistical sense?”)[27]. However, as the paper was being pre-
+pared for publication in the academy’s journal, Einstein decided to withdraw
+it, possibly because he discovered that, contrary to his intention, his use of
+Schr¨ odinger’sfieldtoguidelocalizedparticlesallowedjustthekindofnon-local
+influences he intended to avoid [28].
+In fact, he could not use the Quantum Mechanics in that time based on
+Schr¨ odinger’s equation, because in this (standard) QM the elementary parti-
+cles has been considered as point-like objects, thus without any possibility to
+introduce the hidden variables in the particle’s internal structure and, more-
+over, Schr¨ odinger’s wavefunctions could not represent any real physical density
+like energy of charge, but only the density of probability.
+Electronic Journal: http://diffjournal.spbu.ru/ 173Differential Equations and Control Processes, N. 4, 2026
+Becauseofthat, theprobabilisticoutcomesfromequallypreparedmeasure-
+ment systems could not be explained based on any physical ontological phe-
+nomena, and only because of that the Heisenberg uncertainty principle (1927)
+could have erroneous interpretation that ”this principle limits determinism in
+quantum mechanics, shifting the view from predictable trajectories to proba-
+bilistic wave functions” with extreme conclusion that in the micro-scale there
+is an ontological chaos, differently from the all experience in our every-day life
+and observations.
+The only way to resolve this contradictions, has been to introduce a new
+non point-like model of particle in which a real particle always have some finite
+volume for its rest-mass energy density. It is just done by developing this IQM
+theory, based on intuition of Einstein that a particle is a kind of wave-pocket of
+energyconcentratedinasmallvolume,toexplainwhatarethehiddenvariables
+in this model and which is fundamental classical physical law that governs its
+time evolution (conservation law).
+IntheIQMtheory,fromthefactthattherest-massofeachindividualparti-
+cleisinvariant (equalforeachreferencesystem),ithasbeennaturaltodefinean
+individual particle as a rest-mass energy-density with internal energy-density
+flow as hidden (non observable) variable, governed by well known continuity
+equation.
+Thecontinuityequationisamathematicalexpressionoftheconservationof
+massinfluiddynamics,statingthatmassflowrateremainsconstantthroughout
+a closed system. Thus, this is a an equation of statistical classic mechanics.
+That is, in order to define an individual particle, we have to use a statistical
+equation for its hidden variables (energy-density flow inside particle’s volume).
+Just with this, intuitively, we have a motivation for physical explanation of
+different outcomes of two repetitive measurements of the same type of particles
+in two equivalently prepared measurement systems, also when we suppose that
+the initial conditions for both particles are equal.
+The trick is that in order to establish that two different particles have the
+same initial conditions (say, forinitialtimet
+0
+), wecanuseonlyobservablepar-
+ticle’s variables as velocity, momentum and total energy. But it is not enough,
+because in this initial time they (with high probability) will have very different
+values of their hidden variables (that can not be observed in any case). So, also
+if the time evolution is deterministic (as is for example deterministic also for
+Schr¨ odinger’swavefunctionψ),foreachofthesetwoparticlesintheequivalently
+prepared measurement laboratory systems, we will obtain often two different
+Electronic Journal: http://diffjournal.spbu.ru/ 174Differential Equations and Control Processes, N. 4, 2026
+outcomes.
+Theprobabilisticresultsofmeasurements, alsounderequivalentlyprepared
+measurementsystemsandequalobservablyequalconditions,aredeterminedby
+physical existence of hidden energy-density flows inside massive particles which
+can not be verified externally: thus, the probabilistic outcomes in a quantum
+ensemble is a physical (ontological) phenomena. This physical phenomena for
+massive particles explains the Heisenberg uncertainty, which could not be ex-
+plained in standard QM (SQM) based on the point-like particles.
+From the fact that the leading IQM equation, from which is derived also
+equation for ontological particle’s wavefunction Ψ, is the classical statistical
+continuity equation, and from the fact that already it was demonstrated the
+derivation of Schr¨ odinger’s equation from the classical statistical Lioville equa-
+tion(inSection1), itcannotbeancompletelyunexpectedresultthatwecould
+derive Schr¨ odinger’s equation also from the fundamental ontological wavefunc-
+tion IQM equation. The property of continuity equation for any individual
+massiveparticlehasbeendecisiveinordertoeliminate(byapplicationofGauss
+theorem) the hidden variables during reduction of deterministic IQM theory to
+no-hidden variables statistical QM theory (during derivation of Schr¨ odinger’s
+equation).
+The practical implications of the proposed framework by using IQM theory
+are provided in [23, 24], for formal derivation electromagnetic theory as a sta-
+tistical result of actions of long and short-range photons, physical explanation
+of Aharonov-Bohm effects determined by short-range (massive) photons, Tesla
+scalar waves, etc... The completion of standard quantum mechanical (SQM)
+formulations with deterministic IQM theory of individual particles, from the
+fact that now it is clear that Schr¨ odinger’s wavefunctions can not be used for
+individual particles, all current theories that use them in this way, as Bell’s
+theorem, entanglement definition of two individual particles, etc.., has to be
+revisited and enriched by new knowledge provided by this competed quantum
+theory. This requires more future work by different groups of scientists special-
+ized in these questions, which would strengthen the scientific relevance of the
+quantum theory and generate new discoveries.
+The IQM Theory Verification Test – Double-Slit Experiments is provided
+in Section 1.5 of [24]: a finite interference window exists for electron’s kinetic
+energies (which is not predicted by SQM).
+The de Broglie-Bohm pilot-wave theory which is previously defined as
+a hidden-variable theory, is not applicable to individual particles (and their
+Electronic Journal: http://diffjournal.spbu.ru/ 175Differential Equations and Control Processes, N. 4, 2026
+hidden-variables of internal energy-density flow), because its wavefunctions are
+plane waves with free variable of position
+− →
+r (for each instance of time present
+at any point of Universe) as demonstrated in [23, 24], so it can be eventually
+a part of statistical theory SQM as is Schr¨ odinger’s equation (derivable from
+the IQM theory) and its probability-density wavewfunctions. However, it is
+demonstrated that it is not well defined theory because creates contradiction
+withspecialrelativity(whiletheindividualparticlesintheIQMtheoryarewell
+defined in Minkowski time space and satisfy the special relativity as well). But
+special relativity is well found theory and experimentally confirmed. Only if
+would be demonstrated without any doubt that the special relativity does not
+hold, and that there is no limit speed for massive particles, this theory can be
+reconsidered.
+References
+[1] R. Penrose and W.Rindler: Spinors and space-time. vol.1 (Cambridge:
+Cambridge University Press), 1984
+[2] E.Schr¨ odinger: An Undulatory Theory of the Mechanics of Atoms and
+Molecules. Physical Review 28 (6), pp.1049–1070, 1926
+[3] A.Einstein: Albert Einstein, Philosopher-Scientist. ed.P.A.Schlipp (Li-
+brary of Living Philosophers, Evanston, 1949
+[4] L.E.Ballentine: Quantum Mechanics: A modern development. World Sci-
+entific Publishing Co., ISBN 981-02-4105-4, 1998
+[5] J.W.Gibbs: Elementaryprinciplesinstatisticalmechanics.YaleUniversity
+Press, New Haven, 1902
+[6] J.Liouville: Surlatheoriedelavariationdesconstantesarbitraires.J.Math.
+Pures Appl. 3, pp.342–349, 1838
+[7] B.O.Koopman: HamiltoniansystemsandtransformationsinHilbertspace.
+Proc. Natl. Acad. Sci. USA 17, 315, 1931
+[8] J.v.Neumann: Zur Operatorenmethode in der Klassischen Mechanik. Ann.
+Math. 33, 587, 1932 J.Math. Chemistry, Vol.35, No 1, 2004
+[9] E.Gozzi and D.Mauro: OnKoopman vonNeumann wavesII. Int. J. Mod.
+Phys. A 19, 1475, 2003
+Electronic Journal: http://diffjournal.spbu.ru/ 176Differential Equations and Control Processes, N. 4, 2026
+[10] U.Klein: FromKoopman-vonNeumann theory to quantum theory. Quan-
+tum Stud: Math. Found., DOI 10.1007/s40509-017=10113-2, 2017
+[11] G.Perelman: The entropy formula for the Ricci flow and its geometric
+applications. arXiv:math.DG/0211159, 2002
+[12] G.Perelman: Ricci flow with surgery on three-manifolds.
+arXiv:math.DG/0303109, 2003
+[13] G.Perelman: Finite extinction time for the solutions to the Ricci flow on
+certain three-manifolds. arXiv:math.DG/0307245, 2003
+[14] R.Hamilton: Three-manifoldswithpositiveRiccicurvature.JournalofDif-
+ferential Geometry, vol.17, n.2, pp.255–306, 1982
+[15] M.Jammer: Concepts of mass in classical and modern physics. Harvard
+University Press, 1961
+[16] L.de Broglie: Interpretation of quantum mechanics by the double solution
+theory. Annales de la Fondation Louis de Broglie, Volume 12. n.4, 1987
+[17] Z.Majki´ c: Partial Differential Equations for Wave Pack-
+ets in the Minkowski 4-dimensional Spaces, Differ-
+encialnie uravnenia i protsesy upravlenia, no.1(2011),
+http://www.math.spbu.ru/diffjournal/pdf/madjkic.pdf, 2011
+[18] Z.Majki´ c: Schr¨ odinger Equation and Wave Packets for Elemen-
+tary Particles in the Minkowski Spaces, Differencialnie uravne-
+nia i protsesy upravlenia, no.3(2011), Publisher: Mathematics
+and Mechanics Faculty of Saint-Petersburg State University, Russia,
+http://www.math.spbu.ru/diffjournal/pdf/madjkic2.pdf, 2011
+[19] Z.Majki´ c: DifferentialEquationsforElementaryParticles: BeyondDuality,
+LAP LAMBERT Academic Publishing, Saarbr¨ ucken, Germany, 2013
+[20] Z.Majki´ c: Hydrodynamic equilibrium and stability for particle’s
+energy-density wave-packets: State and revision, Differencialnie urav-
+nenia i protsesy upravlenia, no.3(2018), Publisher: Mathematics
+and Mechanics Faculty of Saint-Petersburg State University, Russia,
+http://www.math.spbu.ru/diffjournal/pdf/madjkic.pdf, 2018
+[21] Z.Majki´ c: Completion and Unification of Quantum Mechanics with
+Einstein’sGRIdeas,PartI:Completionof QM,NovaSciencePublishers,
+New York, ISBN:978-1-53611-946-6, July, 2017
+Electronic Journal: http://diffjournal.spbu.ru/ 177Differential Equations and Control Processes, N. 4, 2026
+[22] Z.Majki´ c: Completion and Unification of Quantum Mechanics with
+Einstein’s GR Ideas, Part II: Unification with GR, Nova Science Pub-
+lishers, New York, ISBN:978-1-53611-947-3, September, 2017
+[23] Z.Majki´ c: Completion and Unification of Quantum Mechanics with
+Einstein’sGRIdeas,PartIII:Advances,RevisionsandConclusions,Nova
+Science Publishers, New York, ISBN:978-1-53617-200-3, November, 2019
+[24] Z.Majki´ c: Metaphysics of Cosmology: From Epistemology to Ontology,
+Preprint open-access e-book, DOI: 10.13140/RG.2.2.28385.93288, pp.1-
+558, November, 2024
+[25] Z.Majki´ c: Double-slit Experiment: a Test for Individual Par-
+ticles Completion of Quantum Mechanics, Differencialnie uravne-
+nia i protsesy upravlenia, no.2(2019), Publisher: Mathematics
+and Mechanics Faculty of Saint-Petersburg State University, Russia,
+http://www.math.spbu.ru/diffjournal/pdf/madjkic.pdf, 2019
+[26] A.Einstein: The meaning of relativity. Translation into English by Edwin
+P.Adams, Princenton University Press, (1922).
+[27] Einstein A. ; The Collected Papers of Albert Einstein, Volume 15: The
+Berlin Years: Writings and Correspondence, June 1925-May 1927 (En-
+glish Translation Supplement), p. 512, Pricentgon University Press. ISBN:
+9780691178813, (2018)
+[28] Baggott, J. : (2011). The Quantum Story: A History in 40 Moments.
+New York: Oxford University Press. pp. 116–117, ISBN 978-0-19-956684-
+6, (2011).
+Electronic Journal: http://diffjournal.spbu.ru/ 178

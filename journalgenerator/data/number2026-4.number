@@ -1,0 +1,710 @@
+<?xml version="1.0" encoding="utf-8"?>
+<number year="2026" number="4">
+    <article>
+        <articleInfo lang="EN" FirstPage="1" LastPage="24">
+            <pdf>26401-jdecp-krylosova.pdf</pdf>
+            <abstract>A new approach is proposed for the automatic selection of the optimal location of the Poincaré section surface for constructing regime maps of continuous-time dynamical systems. In contrast to the traditional fixed section specified manually, the developed method is based on finding a plane that intersects the largest number of intervals of monotonic increase of one of the system's variables. The algorithm is characterized by computational simplicity and linear complexity O(n), where n is the number of integration steps along the trajectory. The efficiency of the approach is demonstrated using the example of the FitzHugh–Nagumo oscillator with adaptive forcing, whose phase is proportional to a state variable of the oscillator. A comparative analysis of regime maps constructed using the Poincaré map and the stroboscopic map revealed fine dynamical features that cannot be detected with a fixed section. It is shown that an increase in the adaptation parameter does not violate the Farey rule for rotation numbers of resonances, but suppresses bistability at the boundaries of transitions between resonances. Furthermore, segmentation of the parameter space into regions of resonances with different rotation numbers separated by zones of quasiperiodicity is observed. The proposed method can be applied to a wide class of nonlinear flow systems for revealing subtle bifurcation patterns of dynamics.</abstract>
+            <title>Method for Automatic Optimal Poincaré Section Selection for Regime Map Construction and Its Application to the Analysis of the Dynamics of the FitzHugh–Nagumo Oscillator with Adaptive Forcing</title>
+            <keywords>
+                <word>Regime map</word>
+                <word>Automatic Poincaré section selection</word>
+                <word>FitzHugh–Nagumo oscillator with adaptive forcing</word>
+                <word>Rotation numbers</word>
+                <word>Farey rule</word>
+                <word>Period-adding bifurcations</word>
+            </keywords>
+            <references>
+                <reference>Zhang S., Wang P., Zhang R.-H., Chen H. A new method for selecting arbitrary Poincare section. Acta Physica Sinica, 2020, vol. 69, no. 4, article 040503.</reference>
+                <reference>Mukherjee S., Palit S.K., Banerjee S., Wahab A.W.A., Kamel Ariffin M.R., Bhattacharya D.K. Computing two dimensional Poincare maps for hyperchaotic dynamics. Applied Mathematics and Computation, 2017, vol. 301, pp. 140-154.</reference>
+                <reference>Kapela T., Wilczak D., Zgliczynski P. Recent advances in a rigorous computation of Poincare maps. Communications in Nonlinear Science and Numerical Simulation, 2022, vol. 110, article 106366.</reference>
+                <reference>Endo T. A review of chaos and nonlinear dynamics in phase-locked loops. Journal of the Franklin Institute, 1994, vol. 331, no. 6, pp. 859-902.</reference>
+                <reference>Shalfeev V.D., Matrosov V.V. Nelineinaya dinamika sistem fazovoi sinkhronizatsii [Nonlinear dynamics of phase-locked systems]. Nizhny Novgorod, Nizhny Novgorod State Univ. Publ., 2013. 366 p. (In Russ.)</reference>
+                <reference>Kuznetsov N.V., Leonov G.A. Nonlinear Mathematical Models of Phase-Locked Loops. Cambridge, Cambridge Scientific Publisher, 2014. 218 p.</reference>
+                <reference>Kuznetsov N.V., Lobachev M.Yu. [Exact formula for the lock-in range of a phase-locked loop with a proportional-integrating filter and a piecewise-linear phase detector characteristic]. Differentsial'nye uravneniya i protsessy upravleniya, 2025, no. 1, pp. 182-228. (In Russ.)</reference>
+                <reference>Kuznetsov N.V., Belyaev Y.V., Styazhkina A.V., Yuldashev M.V., Yuldashev R.V. Effect of PLL architecture on MEMS gyroscope performance. Gyroscopy and Navigation, 2022, vol. 13, no. 1, pp. 44-52.</reference>
+                <reference>Buchli J., Righetti L., Ijspeert A.J. Engineering entrainment and adaptation in limit cycle systems: From biological inspiration to applications in robotics. Biological Cybernetics, 2006, vol. 95, no. 6, pp. 645-664.</reference>
+                <reference>Righetti L., Buchli J., Ijspeert A.J. Dynamic Hebbian learning in adaptive frequency oscillators. Physica D: Nonlinear Phenomena, 2006, vol. 216, no. 2, pp. 269-281.</reference>
+                <reference>Best R. Phase-Lock Loops: Design, Simulation and Application. 6th ed. New York, McGraw-Hill, 2007. 489 p.</reference>
+                <reference>Mangoni M.E., Nargeot J. Genesis and regulation of the heart automaticity. Physiological Reviews, 2008, vol. 88, no. 3, pp. 919-982.</reference>
+                <reference>Montano N., Porta A., Cogliati C. et al. Heart rate variability explored in the frequency domain: a tool to investigate the link between heart and behavior. Neuroscience and Biobehavioral Reviews, 2009, vol. 33, no. 2, pp. 71-80.</reference>
+                <reference>Hall J.E., Hall M.E. Guyton and Hall Textbook of Medical Physiology. Philadelphia, Elsevier, 2025. 1200 p.</reference>
+                <reference>Weber A.I., Krishnamurthy K., Fairhall A.L. Coding principles in adaptation. Annual Review of Vision Science, 2019, vol. 5, pp. 427-449.</reference>
+                <reference>Whitmire C.J., Stanley G.B. Rapid sensory adaptation redux: A circuit perspective. Neuron, 2016, vol. 92, no. 2, pp. 298-315.</reference>
+                <reference>Song S., Treves A., Yao H. A modular latching chain. Cognitive Neurodynamics, 2014, vol. 8, no. 1, pp. 37-46.</reference>
+                <reference>Cagnan H., Pedrosa D., Little S. et al. Stimulating at the right time: phase-specific deep brain stimulation. Brain, 2017, vol. 140, no. 1, pp. 132-145.</reference>
+                <reference>Hoang K.B., Cassar I.R., Grill W.M., Turner D.A. Biomarkers and stimulation algorithms for adaptive brain stimulation. Frontiers in Neuroscience, 2017, vol. 11, article 564.</reference>
+                <reference>Kumari L.S., Kouzani A.Z. Phase-dependent deep brain stimulation: A review. Brain Sciences, 2021, vol. 11, no. 4, article 414.</reference>
+                <reference>Schreglmann S.R., Wang D., Peach R.L. et al. Non-invasive suppression of essential tremor via phase-locked disruption of its temporal coherence. Nature Communications, 2021, vol. 12, no. 1, article 363.</reference>
+                <reference>Jourde H.R., Merlo R., Brooks M. et al. The neurophysiology of closed-loop auditory stimulation in sleep: A magnetoencephalography study. European Journal of Neuroscience, 2024, vol. 59, no. 4, pp. 613-640.</reference>
+                <reference>Seleznev E.P., Stankevich N.V. [Complex dynamics of a non-autonomous oscillator with a controlled phase of external forcing]. Pis'ma v Zhurnal Tekhnicheskoi Fiziki, 2019, vol. 45, no. 2, pp. 59-62. (In Russ.)</reference>
+                <reference>Krylosova D.A., Seleznev E.P., Stankevich N.V. Dynamics of non-autonomous oscillator with a controlled phase and frequency of external forcing. Chaos, Solitons &amp; Fractals, 2020, vol. 134, article 109716.</reference>
+                <reference>Krylosova D., Seleznev E., Stankevich N. The simplest oscillators with adaptive properties. In: 2020 4th Scientific School on Dynamics of Complex Networks and their Application in Intellectual Robotics (DCNAIR). IEEE, 2020, pp. 140-143.</reference>
+                <reference>Belyustina L.N., Belykh V.N. [On a non-autonomous phase system of equations with a small parameter containing invariant tori and structurally stable homoclinic curves]. Izvestiya Vysshikh Uchebnykh Zavedenii. Radiofizika, 1972, vol. 15, no. 7, pp. 1039-1048. (In Russ.)</reference>
+                <reference>Belyustina L.N., Belykh V.N. [On operating modes of a PLL system with low inertia in the control circuit under additive harmonic interference]. Izvestiya Vysshikh Uchebnykh Zavedenii. Radiofizika, 1972, vol. 15, no. 11, pp. 1637-1643. (In Russ.)</reference>
+                <reference>Krylosova D.A., Kuznetsov A.P., Sedova Yu.V., Stankevich N.V. [Self-oscillatory systems with a controlled phase of external forcing]. Izvestiya Vysshikh Uchebnykh Zavedenii. Prikladnaya Nelineinaya Dinamika, 2023, vol. 31, no. 5, pp. 549-565. (In Russ.)</reference>
+                <reference>Kuznetsov A.P., Sedova Yu.V., Stankevich N.V. [Rössler chaotic oscillator with a controlled forcing phase]. Differentsial'nye uravneniya i protsessy upravleniya, 2024, no. 1, pp. 61-69. (In Russ.)</reference>
+                <reference>Rössler O.E. An equation for continuous chaos. Physics Letters A, 1976, vol. 57, no. 5, pp. 397-398.</reference>
+                <reference>Kuznetsov N.V., Mokaev T.N., Vasilyev P.A. Numerical justification of Leonov conjecture on Lyapunov dimension of Rossler attractor. Communications in Nonlinear Science and Numerical Simulation, 2014, vol. 19, no. 4, pp. 1027-1034.</reference>
+                <reference>Stankevich N. Stabilization and complex dynamics initiated by pulsed force in the Rössler system near saddle-node bifurcation. Nonlinear Dynamics, 2024, vol. 112, no. 4, pp. 2949-2967.</reference>
+                <reference>Feudel U., Grebogi C. Multistability and the control of complexity. Chaos, 1997, vol. 7, no. 4, pp. 597-604.</reference>
+                <reference>Feudel U. Complex dynamics in multistable systems. International Journal of Bifurcation and Chaos, 2008, vol. 18, no. 6, pp. 1607-1626.</reference>
+                <reference>McDonald S.W., Grebogi C., Ott E., Yorke J.A. Fractal basin boundaries. Physica D: Nonlinear Phenomena, 1985, vol. 17, no. 2, pp. 125-153.</reference>
+                <reference>Shrimali M.D., Prasad A., Ramaswamy R., Feudel U. The nature of attractor basins in multistable systems. International Journal of Bifurcation and Chaos, 2008, vol. 18, no. 6, pp. 1675-1688.</reference>
+                <reference>Leonov G.A., Kuznetsov N.V. Hidden attractors in dynamical systems. From hidden oscillations in Hilbert-Kolmogorov, Aizerman, and Kalman problems to hidden chaotic attractor in Chua circuits. International Journal of Bifurcation and Chaos, 2013, vol. 23, no. 1, article 1330002.</reference>
+                <reference>Kuznetsov N.V. [Theory of hidden oscillations and stability of control systems]. Izvestiya RAN. Teoriya i Sistemy Upravleniya, 2020, no. 5, pp. 5-27. (In Russ.)</reference>
+                <reference>Dudkowski D., Jafari S., Kapitaniak T. et al. Hidden attractors in dynamical systems. Physics Reports, 2016, vol. 637, pp. 1-50.</reference>
+                <reference>Stankevich N.V., Kuznetsov N.V., Leonov G.A., Chua L.O. Scenario of the birth of hidden attractors in the Chua circuit. International Journal of Bifurcation and Chaos, 2017, vol. 27, no. 12, article 1730038.</reference>
+                <reference>Andrievskii B.R., Kuznetsov N.V., Kudryashova E.V., Kuznetsova O.A. [Torsional-flexural flutter of a wing: mathematical models, analysis and prevention. A review]. Differentsial'nye uravneniya i protsessy upravleniya, 2021, no. 4, pp. 116-191. (In Russ.)</reference>
+                <reference>FitzHugh R. Mathematical models of threshold phenomena in the nerve membrane. Bulletin of Mathematical Biophysics, 1955, vol. 17, pp. 257-278.</reference>
+                <reference>Dmitrichev A.S. et al. [Nonlinear dynamical models of neurons: A review]. Izvestiya Vysshikh Uchebnykh Zavedenii. Prikladnaya Nelineinaya Dinamika, 2018, vol. 26, no. 4, pp. 5-58. (In Russ.)</reference>
+                <reference>Cebrian-Lacasa D. et al. Six decades of the FitzHugh-Nagumo model: A guide through its spatio-temporal dynamics and influence across disciplines. Physics Reports, 2024, vol. 1096, pp. 1-39.</reference>
+                <reference>Chou M.-H., Lin Y.-T. Exotic dynamic behavior of the forced FitzHugh-Nagumo equations. Computers &amp; Mathematics with Applications, 1996, vol. 32, no. 10, pp. 109-124.</reference>
+                <reference>Croisier H., Guevara M.R., Dauby P.C. Bifurcation analysis of a periodically forced relaxation oscillator: Differential model versus phase-resetting map. Physical Review E, 2009, vol. 79, no. 1, article 016209.</reference>
+                <reference>Hellen E.H. Bifurcation analysis of the driven FitzHugh-Nagumo oscillator: Prediction and experiment. Chaos: An Interdisciplinary Journal of Nonlinear Science, 2025, vol. 35, no. 12, article 123138.</reference>
+                <reference>Takahashi H., Kousaka T., Stankevich N.V., Inaba N. Mixed-mode oscillation-incrementing bifurcations and a devil's staircase from a nonautonomous, constrained Bonhoeffer-van der Pol oscillator. Progress of Theoretical and Experimental Physics, 2018, vol. 2018, no. 10, article 103A02.</reference>
+                <reference>Szemplinska-Stupnicka W., Rudowski J. The coexistence of periodic, almost-periodic and chaotic attractors in the van der Pol-Duffing oscillator. Journal of Sound and Vibration, 1997, vol. 199, no. 2, pp. 165-175.</reference>
+                <reference>Chudzik A., Perlikowski P., Stefanski A., Kapitaniak T. Multistability and rare attractors in van der Pol-Duffing oscillator. International Journal of Bifurcation and Chaos, 2011, vol. 21, no. 7, pp. 1907-1912.</reference>
+                <reference>Masuda A., Senda A., Sanada T., Sone A. Global stabilization of high-energy response for a Duffing-type wideband nonlinear energy harvester via self-excitation and entrainment. Journal of Intelligent Material Systems and Structures, 2013, vol. 24, no. 13, pp. 1598-1612.</reference>
+                <reference>Haji Hosseinloo A., Slotine J.-J., Turitsyn K. Robust and adaptive control of coexisting attractors in nonlinear vibratory energy harvesters. Journal of Vibration and Control, 2018, vol. 24, no. 12, pp. 2532-2541.</reference>
+                <reference>Prants F.G., Rech P.C. Organization of periodic structures in a damped-forced oscillator. The European Physical Journal B, 2014, vol. 87, no. 9, article 196.</reference>
+                <reference>Recco A.A.C., Sagas J.C., Rech P.C. Multistability, period-adding, and fractality in a plasma oscillator. Physics of Plasmas, 2023, vol. 30, no. 11, article 112301.</reference>
+                <reference>Matveev A.O. Farey Sequences: Duality and Maps Between Subsequences. Berlin, De Gruyter, 2017. 168 p.</reference>
+                <reference>Granados A., Alseda L., Krupa M. The period adding and incrementing bifurcations: From rotation theory to applications. SIAM Review, 2017, vol. 59, no. 2, pp. 225-292.</reference>
+                <reference>Coombes S., Osbaldestin A.H. Period-adding bifurcations and chaos in a periodically stimulated excitable neural relaxation oscillator. Physical Review E, 2000, vol. 62, no. 3, pp. 4057-4066.</reference>
+                <reference>Kuznetsov S.P. Dinamicheskii khaos [Dynamical chaos]. Moscow, Fizmatlit Publ., 2006. 356 p. (In Russ.)</reference>
+                <reference>Press W.H., Teukolsky S.A., Vetterling W.T., Flannery B.P. Numerical Recipes: The Art of Scientific Computing. 3rd ed. Cambridge, Cambridge University Press, 2007. 1235 p.</reference>
+                <reference>Henon M. On the numerical computation of Poincare maps. Physica D: Nonlinear Phenomena, 1982, vol. 5, pp. 412-414. DOI: 10.1016/0167-2789(82)90034-3.</reference>
+                <reference>Khashin S.I. [Error estimation for classical Runge-Kutta methods]. Zhurnal Vychislitel'noi Matematiki i Matematicheskoi Fiziki, 2014, vol. 54, no. 5, pp. 746-754. (In Russ.)</reference>
+                <reference>Booth K.S., Lueker G.S. Testing for the consecutive ones property, interval graphs, and graph planarity using PQ-tree algorithms. Journal of Computer and System Sciences, 1976, vol. 13, no. 3, pp. 335-379.</reference>
+            </references>
+        </articleInfo>
+        <articleInfo lang="RU" FirstPage="1" LastPage="24">
+            <pdf>26401-jdecp-krylosova.pdf</pdf>
+            <abstract>Предложен новый подход к автоматическому выбору оптимального расположения поверхности сечения Пуанкаре для построения карт режимов потоковых динамических систем. В отличие от традиционного фиксированного сечения, задаваемого вручную, разработанный метод основан на поиске плоскости, пересекающей наибольшее число интервалов монотонного роста одной из переменных системы. Алгоритм характеризуется вычислительной простотой и линейной сложностью O(n), где n — число шагов интегрирования траектории. Эффективность подхода продемонстрирована на примере осциллятора ФитцХью–Нагумо с адаптивным воздействием, фаза которого пропорциональна переменной состояния. Сравнительный анализ карт режимов, построенных с помощью отображения Пуанкаре и стробоскопического отображения, позволил выявить тонкие особенности динамики, не обнаруживаемые при фиксированном сечении. Показано, что увеличение параметра адаптивности не нарушает правило Фарея для чисел вращения резонансов, однако подавляет бистабильность на границах переходов между резонансами. Кроме того, обнаружена сегментация пространства параметров на области резонансов с различными числами вращения, разделённые зонами квазипериодичности. Предлагаемый метод может быть применён к широкому классу нелинейных потоковых систем для выявления тонких бифуркационных закономерностей динамики.</abstract>
+            <title>Метод автоматического выбора оптимальной поверхности сечения Пуанкаре для построения карт режимов и его применение для анализа динамики осциллятора ФитцХью–Нагумо с адаптивным воздействием</title>
+            <keywords>
+                <word>карта режимов</word>
+                <word>автоматический выбор секущей поверхности Пуанкаре</word>
+                <word>осциллятор ФитцХью–Нагумо с адаптивным воздействием</word>
+                <word>числа вращения</word>
+                <word>правило Фарея</word>
+                <word>бифуркации добавления периода</word>
+            </keywords>
+            <references>
+                <reference>Zhang Shi, Wang Pan, Zhang Rui-Hao, Chen Hong. A new method for selecting arbitrary Poincare section // Acta Physica Sinica. 2020. Т. 69, №4. Article 040503.</reference>
+                <reference>Mukherjee S., Palit S. K., Banerjee S., Wahab A. W. A., Kamel Ariffin M. R., Bhattacharya D. K. Computing two dimensional Poincaré maps for hyperchaotic dynamics // Applied Mathematics and Computation. 2017. Т. 301. С. 140–154.</reference>
+                <reference>Kapela T., Wilczak D., Zgliczyński P. Recent advances in a rigorous computation of Poincaré maps // Communications in Nonlinear Science and Numerical Simulation. 2022. Т. 110. Article 106366.</reference>
+                <reference>Endo T. A review of chaos and nonlinear dynamics in phase-locked loops // Journal of the Franklin Institute. 1994. Т. 331, № 6. С. 859–902.</reference>
+                <reference>Шалфеев В.Д., Матросов В.В. Нелинейная динамика систем фазовой синхронизации. Нижний Новгород: Изд-во ННГУ, 2013. 366 с</reference>
+                <reference>Kuznetsov N.V., Leonov G.A. Nonlinear Mathematical Models of Phase-Locked Loops. Cambridge Scientific Publisher. 2014. 218 с.</reference>
+                <reference>Кузнецов Н. В., Лобачев М. Ю. Точная формула для полосы захвата системы фазовой автоподстройки частоты с пропорционально-интегрирующим фильтром и кусочно-линейной характеристикой фазового детектора // Дифференциальные уравнения и процессы управления. – 2025. – №. 1. – С. 182-228.</reference>
+                <reference>Kuznetsov N.V., Belyaev Y.V., Styazhkina A.V., Yuldashev M.V., Yuldashev R.V. Effect of PLL architecture on MEMS gyroscope performance // Gyroscopy and Navigation. 2022. Т. 13. № 1. С. 44–52.</reference>
+                <reference>Buchli J., Righetti L., Ijspeert A.J. Engineering entrainment and adaptation in limit cycle systems: From biological inspiration to applications in robotics // Biological Cybernetics. 2006. Т. 95, № 6. С. 645–664.</reference>
+                <reference>Righetti L., Buchli J., Ijspeert A.J. Dynamic Hebbian learning in adaptive frequency oscillators // Physica D: Nonlinear Phenomena. 2006. Т. 216, № 2. С. 269–281.</reference>
+                <reference>Best R. Phase-Lock Loops: Design, Simulation and Application. 6th ed. McGraw-Hill. 2007. 489 p/</reference>
+                <reference>Mangoni M.E., Nargeot J. Genesis and regulation of the heart automaticity // Physiological Reviews. 2008. Т. 88, № 3. С. 919–982.</reference>
+                <reference>Montano N., Porta A., Cogliati C. [и др.]. Heart rate variability explored in the frequency domain: a tool to investigate the link between heart and behavior // Neuroscience and Biobehavioral Reviews. 2009. Т. 33, № 2. С. 71–80.</reference>
+                <reference>Hall J. E., M. E. Hall. Guyton and Hall Textbook of Medical Physiology. Elsevier. 2025. 1200 с.</reference>
+                <reference>Weber A.I., Krishnamurthy K., Fairhall A.L. Coding Principles in Adaptation // Annual Review of Vision Science. 2019. Т. 5. С. 427–449.</reference>
+                <reference>Whitmire C.J., Stanley G.B. Rapid Sensory Adaptation Redux: A Circuit Perspective // Neuron. 2016. Т. 92, № 2. С. 298–315.</reference>
+                <reference>Song S., Treves A. A, Yao H. A modular latching chain // Cognitive neurodynamics. 2014. V. 8. №1. С. 37–46.</reference>
+                <reference>Cagnan H., Pedrosa D., Little S. [и др.]. Stimulating at the right time: phase-specific deep brain stimulation // Brain. 2017. Т. 140, № 1. С. 132–145.</reference>
+                <reference>Hoang K.B., Cassar I.R., Grill W.M., Turner D.A. Biomarkers and Stimulation Algorithms for Adaptive Brain Stimulation // Frontiers in Neuroscience. 2017. Т. 11. Ст. 564.</reference>
+                <reference>Kumari L.S., Kouzani A.Z. Phase-Dependent Deep Brain Stimulation: A Review // Brain Sciences. 2021. Т. 11, № 4. Ст. 414.</reference>
+                <reference>Schreglmann S.R., Wang D., Peach R.L. [и др.]. Non-invasive suppression of essential tremor via phase-locked disruption of its temporal coherence // Nature Communications. 2021. Т. 12, № 1. Ст. 363.</reference>
+                <reference>Jourde H.R., Merlo R., Brooks M. [и др.]. The neurophysiology of closed-loop auditory stimulation in sleep: A magnetoencephalography study // European Journal of Neuroscience. 2024. Т. 59, № 4. С. 613–640.</reference>
+                <reference>Селезнев Е. П., Станкевич Н. В. Сложная динамика неавтономного осциллятора с управляемой фазой внешнего воздействия // Письма в ЖТФ. – 2019. – Т. 45. – №. 2. – С. 59-62.</reference>
+                <reference>Krylosova D.A., Seleznev E.P., Stankevich N.V. Dynamics of non-autonomous oscillator with a controlled phase and frequency of external forcing // Chaos, Solitons &amp; Fractals. 2020. Т. 134. С. 109716.</reference>
+                <reference>Krylosova D., Seleznev E., Stankevich N. The simplest oscillators with adaptive properties. 2020. 4th Scientific School on Dynamics of Complex Networks and their Application in Intellectual Robotics (DCNAIR). IEEE. 2020. С. 140-143.</reference>
+                <reference>Белюстина Л.Н., Белых В.Н. О неавтономной фазовой системе уравнений с малым параметром, содержащей инвариантные торы и грубые гомоклинические кривые // Известия вузов. Радиофизика, 1972. Т. 15. № 7. С. 1039-1048.</reference>
+                <reference>Белюстина Л.Н., Белых В.Н. О режимах работы системы ФАП с малой инерционностью в цепи управления при действии аддитивной гармонической помехи // Известия вузов. Радиофизика, 1972. Т. 15. № 11. С. 1637-1643.</reference>
+                <reference>Крылосова Д.А., Кузнецов А.П., Седова Ю.В., Станкевич Н.В. Автоколебательные системы с управляемой фазой внешнего воздействия // Известия вузов. Прикладная нелинейная динамика. 2023. Т. 31. № 5. С. 549-565.</reference>
+                <reference>Кузнецов А. П., Седова Ю. В., Станкевич Н. В. Хаотический осциллятор Ресслера с управляемой фазой воздействия // Дифференциальные уравнения и процессы управления. – 2024. – №. 1. – С. 61-69.</reference>
+                <reference>Rössler O.E. An equation for continuous chaos // Physics Letters A. 1976. Т. 57. № 5. С. 397-398.</reference>
+                <reference>Kuznetsov N.V., Mokaev T.N., Vasilyev P.A. Numerical justification of Leonov conjecture on Lyapunov dimension of Rossler attractor // Communications in Nonlinear Science and Numerical Simulation. 2014. Т. 19. №4. С. 1027-1034.</reference>
+                <reference>Stankevich N. Stabilization and complex dynamics initiated by pulsed force in the Rössler system near saddle-node bifurcation // Nonlinear Dynamics. 2024. Т.112. №.4. С.2949-2967.</reference>
+                <reference>Feudel U., Grebogi C. Multistability and the control of complexity // Chaos. 1997. Т. 7, №4. С. 597–604.</reference>
+                <reference>Feudel U. Complex dynamics in multistable systems // International Journal of Bifurcation and Chaos. 2008. Т. 18, №6. С. 1607–1626.</reference>
+                <reference>McDonald S. W., Grebogi C., Ott E., Yorke J. A. Fractal basin boundaries // Physica D: Nonlinear Phenomena. 1985. Т. 17, №2. С. 125–153.</reference>
+                <reference>Shrimali M. D., Prasad A., Ramaswamy R., Feudel U. The Nature of Attractor Basins in Multistable Systems // International Journal of Bifurcation and Chaos. 2008. Т. 18, №6. С. 1675–1688.</reference>
+                <reference>Leonov G. A., Kuznetsov N. V. Hidden attractors in dynamical systems. From hidden oscillations in Hilbert–Kolmogorov, Aizerman, and Kalman problems to hidden chaotic attractor in Chua circuits // International Journal of Bifurcation and Chaos. 2013. Т. 23. № 01. С. 1330002.</reference>
+                <reference>Кузнецов Н. В. Теория скрытых колебаний и устойчивость систем управления // Известия РАН. Теория и Системы управления. 2020. № 5. С. 5–27.</reference>
+                <reference>Dudkowski D., Jafari S., Kapitaniak T. [и др.]. Hidden attractors in dynamical systems // Physics Reports. 2016. Т. 637. С. 1–50.</reference>
+                <reference>Stankevich N. V., Kuznetsov N. V., Leonov G. A., Chua L. O. Scenario of the Birth of Hidden Attractors in the Chua Circuit // International Journal of Bifurcation and Chaos. 2017. Т. 27. № 12. С. 1730038.</reference>
+                <reference>Андриевский Б. Р., Кузнецов Н. В., Кудряшова Е. В., Кузнецова О. А. Крутильно-изгибный флаттер крыла: математические модели, исследование и предотвращение. Обзор // Дифференциальные уравнения и процессы управления. 2021. № 4. С. 116–191.</reference>
+                <reference>FitzHugh R. Mathematical models of threshold phenomena in the nerve membrane. // Bull. Math. Biophysics. 1955. Т. 17. С. 257-278.</reference>
+                <reference>Дмитричев А. С. и др. Нелинейные динамические модели нейронов: Обзор //Известия высших учебных заведений. Прикладная нелинейная динамика. – 2018. – Т. 26. – №. 4. – С. 5-58.</reference>
+                <reference>Cebrián-Lacasa D. et al. Six decades of the FitzHugh–Nagumo model: A guide through its spatio-temporal dynamics and influence across disciplines // Physics Reports. – 2024. – Т. 1096. – С. 1-39.</reference>
+                <reference>Chou M.-H., Lin Y.-T. Exotic dynamic behavior of the forced FitzHugh–Nagumo equations // Computers &amp; Mathematics with Applications. 1996. Т. 32, №10. С. 109–124.</reference>
+                <reference>Croisier H., Guevara M. R., Dauby P. C. Bifurcation analysis of a periodically forced relaxation oscillator: Differential model versus phase-resetting map // Physical Review E. 2009. Т. 79, №1. Art. 016209.</reference>
+                <reference>Hellen E. H. Bifurcation analysis of the driven FitzHugh–Nagumo oscillator: Prediction and experiment // Chaos: An Interdisciplinary Journal of Nonlinear Science. 2025. Т. 35, №12. Art. 123138.</reference>
+                <reference>Takahashi H., Kousaka T., Stankevich N. V., Inaba N. Mixed-mode oscillation-incrementing bifurcations and a devil’s staircase from a nonautonomous, constrained Bonhoeffer–van der Pol oscillator // Progress of Theoretical and Experimental Physics. 2018. Т. 2018, №10. Art. 103A02.</reference>
+                <reference>Szemplińska-Stupnicka W., Rudowski J. The coexistence of periodic, almost-periodic and chaotic attractors in the van der Pol–Duffing oscillator // Journal of Sound and Vibration. 1997. Т. 199, №2. С. 165–175.</reference>
+                <reference>Chudzik A., Perlikowski P., Stefański A., Kapitaniak T. Multistability and rare attractors in van der Pol–Duffing oscillator // International Journal of Bifurcation and Chaos. 2011. Т. 21, №7. С. 1907–1912.</reference>
+                <reference>Masuda A., Senda A., Sanada T., Sone A. Global stabilization of high-energy response for a Duffing-type wideband nonlinear energy harvester via self-excitation and entrainment // Journal of Intelligent Material Systems and Structures. 2013. Т. 24, №13. С. 1598–1612.</reference>
+                <reference>Haji Hosseinloo A., Slotine J.-J., Turitsyn K. Robust and adaptive control of coexisting attractors in nonlinear vibratory energy harvesters // Journal of Vibration and Control. 2018. Т. 24, №12. С. 2532–2541.</reference>
+                <reference>Prants F. G., Rech P. C. Organization of periodic structures in a damped-forced oscillator // The European Physical Journal B. – 2014. – Т. 87. – №. 9. – С. 196.</reference>
+                <reference>Recco A. A. C., Sagás J. C., Rech P. C. Multistability, period-adding, and fractality in a plasma oscillator // Physics of Plasmas. – 2023. – Т. 30. – №. 11.</reference>
+                <reference>Matveev A. O. Farey Sequences: Duality and Maps Between Subsequences. — Berlin : De Gruyter, 2017. — 168 с.</reference>
+                <reference>Granados A., Alsedà L., Krupa M. The Period Adding and Incrementing Bifurcations: From Rotation Theory to Applications // SIAM Review. 2017. Т. 59, №2. С. 225–292.</reference>
+                <reference>Coombes S., Osbaldestin A. H. Period-adding bifurcations and chaos in a periodically stimulated excitable neural relaxation oscillator // Physical Review E. 2000. Т. 62, №3. С. 4057–4066.</reference>
+                <reference>Кузнецов С .П. Динамический хаос. Физматлит: Москва. 2006, 356 с.</reference>
+                <reference>Press W. H. Numerical recipes 3rd edition: The art of scientific computing. – Cambridge university press, 2007.</reference>
+                <reference>Hénon M. On the numerical computation of Poincaré maps // Physica D: Nonlinear Phenomena. 1982. Т. 5. С. 412–414.</reference>
+                <reference>Хашин С. И. Оценка погрешности классических методов Рунге–Кутты // Журнал вычислительной математики и математической физики. – 2014. – Т. 54. – №. 5. – С. 746-754.</reference>
+                <reference>Booth K. S., Lueker G. S. Testing for the Consecutive Ones Property, Interval Graphs, and Graph Planarity Using PQ-Tree Algorithms // Journal of Computer and System Sciences. — 1976. — Т. 13, №3. — С. 335–379.</reference>
+            </references>
+        </articleInfo>
+        <authors>
+            <author ref="n_2026_12_krylosova" sort-key="1" />
+            <author ref="n_2026_12_kuptsov" sort-key="2" />
+        </authors>
+    </article>
+    <article>
+        <articleInfo lang="EN" FirstPage="25" LastPage="48">
+            <pdf>26402-jdecp-barseghyan.pdf</pdf>
+            <abstract>The problem of controlling string vibrations with boundary conditions and an integral condition imposed on the string deflection functions in a certain part of the system’s operating time interval is considered. Using the method of separation of variables, the problem is reduced to the problem of controlling ordinary differential equations with given initial, final, and integral conditions. For each harmonic, conditions of complete controllability are formulated and conditions are obtained under which a solution to the control problem with an integral condition exists. It is shown that the considered problem with an integral condition imposed on the string deflection functions in a certain part of the time interval is a general case of the problem with an integral condition imposed on the entire time interval of the oscillatory process. A constructive approach to solving the problem of controlling string oscillations is proposed;</abstract>
+            <title>The Problem of Controlling String Vibrations with an Integral Condition</title>
+            <keywords>
+                <word>vibration control</word>
+                <word>string vibration</word>
+                <word>integral condition</word>
+                <word>nonlocal control problem</word>
+                <word>existence conditions of the solution</word>
+                <word>complete controllability</word>
+            </keywords>
+            <references>
+                <reference>Alekseeva S.M., Yurchuk N.I. [Method of quasi-inversion for the control problem with respect to the initial condition for the heat equation with an integral boundary condition]. Differentsial'nye uravneniya, 1998, vol. 34, no. 4, pp. 495–502. (In Russ.)</reference>
+                <reference>Ionkin N.I. [On a boundary value problem of heat conduction theory with a nonclassical boundary condition]. Differentsial'nye uravneniya, 1977, vol. 13, no. 2, pp. 294–304. (In Russ.)</reference>
+                <reference>Samarskii A.A. [On some problems of the modern theory of differential equations]. Differentsial'nye uravneniya, 1980, vol. 16, no. 11, pp. 1925–1935. (In Russ.)</reference>
+                <reference>Nakhushev A.M. Nagruzhennye uravneniya i ikh primeneniya [Loaded equations and their applications]. Moscow, Nauka Publ., 2012. 232 p.</reference>
+                <reference>Nakhushev A.M. Uravneniya matematicheskoi biologii [Equations of mathematical biology]. Moscow, Vysshaya shkola Publ., 1995. 301 p.</reference>
+                <reference>Muravei L.A., Filinovskii A.V. [On a nonlocal boundary value problem for a parabolic equation]. Matematicheskie zametki, 1993, vol. 54, no. 4, pp. 98–116. (In Russ.)</reference>
+                <reference>Pul'kina L.S., Smirnova A.N. [Solvability of a characteristic problem with integral conditions for a hyperbolic equation]. Vestnik Samarskogo universiteta. Estestvennonauchnaya seriya, 2025, vol. 31, no. 1, pp. 22–33. (In Russ.)</reference>
+                <reference>Asanova A.T. [Nonlocal problem with integral conditions for a system of hyperbolic equations in a characteristic rectangle]. Izvestiya vysshikh uchebnykh zavedenii. Matematika, 2017, no. 5, pp. 11–25. (In Russ.)</reference>
+                <reference>Gilev A.V. [On a problem with nonlocal integral conditions of the first kind for a second-order equation]. Prikladnaya matematika &amp; Fizika, 2025, vol. 57, no. 2, pp. 82–92. (In Russ.)</reference>
+                <reference>Gordeziani D.G., Avalishvili G.A. [Solutions of nonlocal problems for one-dimensional oscillations of a medium]. Matematicheskoe modelirovanie, 2000, vol. 12, no. 1, pp. 94–103. (In Russ.)</reference>
+                <reference>Kirichenko S.V., Pul'kina L.S. [Problem with nonlocal initial data for a one-dimensional hyperbolic equation]. Izvestiya vysshikh uchebnykh zavedenii. Matematika, 2014, no. 9, pp. 17–26. (In Russ.)</reference>
+                <reference>Bažant Z.P., Jirásek M. Nonlocal Integral Formulation of Plasticity and Damage: Survey of Progress. Journal of Engineering Mechanics, 2002, vol. 128, no. 11, pp. 1119–1149.</reference>
+                <reference>Lions J.L. Contrôlabilité Exacte Perturbations et Stabilisation des Systèmes Distribués. Vol. I. Paris, Masson Publ., 1988. 272 p.</reference>
+                <reference>Pul'kina L.S. [Boundary value problems for a hyperbolic equation with nonlocal conditions of the first and second kind]. Izvestiya vuzov. Matematika, 2012, no. 4, pp. 74–83. (In Russ.)</reference>
+                <reference>Avalishvili G., Avalishvili M., Gordeziani D. On Integral Nonlocal Boundary Problems for Some Partial Differential Equations. Bulletin of the Georgian National Academy of Sciences, 2011, vol. 5, no. 1, pp. 31–37.</reference>
+                <reference>Il'in V.A., Moiseev E.I. [On the uniqueness of the solution of a mixed problem for the wave equation with nonlocal boundary conditions]. Differentsial'nye uravneniya, 2000, vol. 36, no. 5, pp. 656–661. (In Russ.)</reference>
+                <reference>Abdullaev V.M. [Solution of differential equations with nonseparated multipoint and integral conditions]. Sibirskii zhurnal industrial'noi matematiki, 2012, vol. 15, no. 3(51), pp. 3–15. (In Russ.)</reference>
+                <reference>Baiburin M.M. [On multipoint problems for a linear system of first-order differential equations]. Prikladnaya matematika i voprosy upravleniya, 2018, no. 3, pp. 16–30. (In Russ.)</reference>
+                <reference>Barseghyan V.R., Barseghyan T.V. [On one approach to solving control problems for dynamical systems with nonseparated multipoint intermediate conditions]. Avtomatika i telemekhanika, 2015, no. 4, pp. 3–15. (In Russ.)</reference>
+                <reference>Barseghyan V.R. [Control problem for a linear dynamical system with nonseparated multipoint conditions and an integral-type phase constraint]. Izvestiya Instituta matematiki i informatiki Udmurtskogo gosudarstvennogo universiteta, 2025, vol. 66, pp. 16–30. (In Russ.)</reference>
+                <reference>Korzyuk V.I., Stolyarchuk I.I. [Classical solution of a mixed problem for the wave equation with an integral condition]. Doklady NAN Belarusi, 2016, vol. 60, no. 6, pp. 22–27. (In Russ.)</reference>
+                <reference>Barseghyan V.R., Solodusha S.V. [Boundary control problem for string oscillations by displacement of the left end with the right end fixed and prescribed values of the deflection function at intermediate moments of time]. Vestnik rossiiskikh universitetov. Matematika, 2020, vol. 25, no. 130, pp. 131–146. (In Russ.)</reference>
+                <reference>Barseghyan V., Solodusha S. Control of String Vibrations by Displacement of One End with the Other End Fixed, Given the Deflection Form at an Intermediate Moment of Time. Axioms, 2022, vol. 11, no. 4, article 157.</reference>
+                <reference>Barseghyan V., Solodusha S. On the Optimal Control Problem for Vibrations of the Rod/String Consisting of Two Non-Homogeneous Sections with the Condition at an Intermediate Time. Mathematics, 2022, vol. 10, no. 23, article 4444.</reference>
+                <reference>Barseghyan V.R., Solodusha S.V. On One Boundary Control Problem of String Vibrations with Given Velocity of Points at an Intermediate Moment of Time. Journal of Physics: Conference Series, 2021, vol. 1847, no. 1, 012016.</reference>
+                <reference>Barseghyan V.R., Simonyan T.A., Matevosyan A.G. [On a quadcopter control problem with prescribed intermediate values of different coordinate components]. Vestnik rossiiskikh universitetov. Matematika, 2024, vol. 29, no. 145, pp. 29–42. (In Russ.)</reference>
+                <reference>Barseghyan V.R., Matevosyan A.G. [On a control problem for an airplane-type unmanned aerial vehicle with prescribed intermediate values of different coordinate components]. Differentsial'nye uravneniya i protsessy upravleniya, 2023, no. 2, pp. 86–96. (In Russ.)</reference>
+                <reference>Zorich V.A. Matematicheskii analiz [Mathematical analysis]. 9th ed., part 2. Moscow, Nauka Publ., 2019. 386 p.</reference>
+                <reference>Krasovskii N.N. Teoriya upravleniya dvizheniem [Theory of motion control]. Moscow, Nauka Publ., 1968. 476 p.</reference>
+                <reference>Zubov V.I. Lektsii po teorii upravleniya [Lectures on control theory]. Moscow, Nauka Publ., 1975. 496 p.</reference>
+            </references>
+        </articleInfo>
+        <articleInfo lang="RU" FirstPage="25" LastPage="48">
+            <pdf>26402-jdecp-barseghyan.pdf</pdf>
+            <abstract>Рассмотрена задача управления колебаниями струны с краевыми условиями и с интегральным условием, наложенным на функции прогиба струны в некоторой части промежутка времени функционирования системы. Методом разделения переменных задача сводится к задаче управления обыкновенных дифференциальных уравнений с заданными начальными, конечными и интегральным условиями. Для каждой гармоники сформулированы условия вполне управляемости и получены условия, при выполнении которых существует решение задачи управления с интегральным условием. Показано, что рассмотренная задача с интегральным условием, наложенным на функции прогиба струны в некоторой части промежутка времени, является общим случаем задачи с интегральным условием, наложенным на всем промежутке времени колебательного процесса. Предложен конструктивный подход решения задачи управления колебаниями струны;</abstract>
+            <title>Задача управления колебаниями струны с интегральными условием</title>
+            <keywords>
+                <word>управление колебаниями</word>
+                <word>колебание струны</word>
+                <word>интегральное условие</word>
+                <word>нелокальная задача управления</word>
+                <word>условия существования решения</word>
+                <word>вполне управляемость</word>
+            </keywords>
+            <references>
+                <reference>Алексеева С.М., Юрчук Н.И. Метод квазиобращения для задачи управления начальным условием для уравнения теплопроводности с интегральным краевым условием // Дифференциальные уравнения 1998. T.34. N4. C. 495-502.</reference>
+                <reference>Ионкин Н.И. Об одной краевой задачи теории теплопроводности с неклассическим краевым условием // Дифференциальные уравнения. 1977. Т.13. №2. С. 294-304.</reference>
+                <reference>Самарский А.А. О некоторых проблемах современной теории дифференциальных уравнений // Дифференциальные уравнепия. 1980. Т.16. №11 . С. 1925-1935</reference>
+                <reference>Нахушев A.M. Нагруженные уравнения и их применения.- М.: Наука.2012.-232с.</reference>
+                <reference>Нахушев A.M. Уравнения математической биологии.-М.:Высшая школа. 1995.-301с.</reference>
+                <reference>Муравей, Л.А., Филиновский А.В. Об одной нелокальной краевой задаче для параболического уравнения // Матем. заметки.-1993. Т.54. №4. С. 98-116.</reference>
+                <reference>Пулькина Л.С., Смирнова А.Н. Разрешимость характеристической задачи с интегральными условиями для гиперболического уравнения // Вестник Самарского университета. Естественнонаучная серия. 2025. Т. 31, № 1. C. 22–33.</reference>
+                <reference>Асанова А.Т. Нелокальная задача с интегральными условиями для системы гиперболических уравнений в характеристическом прямоугольнике // Известия высших учебных заведений. Математика, 2017, № 5. С. 11–25.</reference>
+                <reference>Гилев, А.В. Об одной задаче с нелокальными интегральными условиями первого рода для уравнения второго порядка // Прикладная математика &amp; Физика, 2025. 57(2), с. 82-92.</reference>
+                <reference>Гордезиани Д.Г., Авалишвили Г.А. Решения нелокальных задач для одномерных колебаний среды // Матем. моделирование. 2000. Т.12. №1. С. 94-103.</reference>
+                <reference>Кириченко С.В., Пулькина Л.С. Задача с нелокальными начальными данными для одномерного гиперболического уравнения // Известия высших учебных заведений. Математика. 2014, № 9, с. 17–26.</reference>
+                <reference>Bažant Z.P., Jirбsek M. Nonlocal Integral Formulation of Plasticity and Damage: Survey of Progress. J.Eng.Mech. 2002. V.128, №11. P.1119–1149. DOI:</reference>
+                <reference>Lions J.L. Contrôlabilité Exacte Perturbations et Stabilisation des Systèmes Distribués. T. I. Masson. Paris. 1988. P.272.</reference>
+                <reference>Пулькина Л.С. Краевые задачи для гиперболического уравнения с нелокальными условиями I и II рода // Изв. вузов. Математика. 2012. №4. C.74–83.</reference>
+                <reference>Avalishvili G., Avalishvili M., Gordeziani D. On Integral Nonlocal Boundary Problems for Some Partial Differential Equations. Bulletin of the Georgian National Academy of Sciences. 2011. V.5(1). P.31–37.</reference>
+                <reference>Ильин В.А., Моисеев Е.И. О единственности решения смешанной задачи для волнового уравнения с нелокальными граничными условиями // Дифференц. уравнения. 2000. №5. T.36. С. 656–661.</reference>
+                <reference>Абдуллаев В.М. Решение дифференциальных уравнений с неразделенными многоточечными и интегральными условиями // Сиб. журн. индустр. математики. 2012. Т.15. №3(51). С.3–15.</reference>
+                <reference>Байбурин М.М. О многоточечных задачах для линейной дифференциальной системы уравнений первого порядка // Прикладная математика и вопросы управления. 2018. №3. С.16-30.</reference>
+                <reference>Барсегян В.Р. , Барсегян Т.В. Об одном подходе к решению задач управления динамическими системами с неразделенными многоточечными промежуточными условиями // АиТ. 2015. №4. С. 3–15.</reference>
+                <reference>Барсегян В.Р. Задача управления линейной динамической системой с неразделенными многоточечными условиями и фазовым ограничением интегрального типа // Известия Института математики и информатики Удмуртского государственного университета. 2025. Т. 66. С. 16–30.</reference>
+                <reference>Корзюк В.И., Столярчук И.И. Классическое решение смешанной задачи для волнового уравнения с интегральным условием // Докл. НАН Беларуси. 2016. Т.60. №6. С. 22–27.</reference>
+                <reference>Барсегян В.Р., Солодуша С.В. Задача граничного управления колебаниями струны смещением левого конца при закрепленном правом конце с заданными значениями функции прогиба в промежуточные моменты времени // Вестник российских университетов. Математика. 2020. Т.25. №130. С. 131-146</reference>
+                <reference>Barseghyan V., Solodusha S. Control of String Vibrations by Displacement of One End with the Other End Fixed, Given the Deflection Form at an Intermediate Moment of Time. Axioms. 2022. 11(4): 157.</reference>
+                <reference>Barseghyan V., Solodusha S. On the Optimal Control Problem for Vibrations of the Rod/String Consisting of Two Non-Homogeneous Sections with the Condition at an Intermediate Time. Mathematics. 2022. 10(23): 4444.</reference>
+                <reference>Barseghyan V.R. and Solodusha S.V. On One Boundary Control Problem of String Vibrations with Given Velocity of Points at an Intermediate Moment of Time. Journal of Physics: Conference Series. 2021. V. 1847(1). 012016. Dynamic Systems and Computer Science: Theory and Applications (DYSC) 2020 19-22 October 2020, Irkutsk, Russian Federation.</reference>
+                <reference>Барсегян В.Р., Симонян Т.A., Матевосян А.Г. Об одной задаче управления квадрокоптером с заданными промежуточными значениями разных частей координат // Вестник российских университетов. Математика, 29:145 (2024), С. 29–42.</reference>
+                <reference>Барсегян В.Р., Матевосян А.Г. Об одной задаче управления беспилотным летательным аппаратом самолетного типа с заданными промежуточными значениями разных частей координат // Дифференциальные уравнения и процессы управления. 2023, № 2. С. 86-96.</reference>
+                <reference>Зорич В.А. Математический анализ. М.: Наука. Главная редакция физико-математической литературы. 2019. Изд. 9-я, часть 2-я. С. 386.</reference>
+                <reference>Красовский Н.Н. Теория управления движением, М.: Наука, 1968. 476 с.</reference>
+                <reference>Зубов В.И. Лекции по теории управления. М.: Наука, 1975. 496 с.</reference>
+            </references>
+        </articleInfo>
+        <authors>
+            <author ref="n_2026_12_barseghyan" sort-key="1" />
+        </authors>
+    </article>
+    <article>
+        <articleInfo lang="EN" FirstPage="49" LastPage="61">
+            <pdf>26403-jdecp-zhusubaliyev.pdf</pdf>
+            <abstract>This work is devoted to the investigation of a special type of multistability in which several stable nested multi-period closed invariant curves coexist simultaneously, corresponding to two-frequency oscillations. To study the specified type of multistability, a second-order nonautonomous system of differential equations with discontinuous right-hand sides describing the behavior of a multilevel pulse-width modulation control system is considered. This system is reduced to a two-dimensional nonsmooth continuous map with a large number of switching manifolds. The mechanisms of the birth and destruction of multi-period closed invariant curves through homoclinic, border-collision and classical bifurcations are investigated.</abstract>
+            <title>On the coexistence of closed multi-period invariant curves in a non-smooth continuous map</title>
+            <keywords>
+                <word>Non-smooth map</word>
+                <word>multistability</word>
+                <word>nested multi-period closed invariant curve</word>
+                <word>quasiperiodic scenario of transition to chaotic oscillations</word>
+                <word>multi-level control system with pulse-width modulation</word>
+            </keywords>
+            <references>
+                <reference>Kuznetsov N.V., Mokaev T. N., Mokaev R. N., Alexeeva T.A., Kudryashova E. V., Kuznetsova O. A. O khaoticheskikh kolebaniyakh i mul'tiustoychivosti v modelyakh Keldysha [On chaotic oscillations and multistability in Keldysh Models] Differentsial'nye uravneniya i protsessy upravleniya. 2026. no. 2, pp. 153–165. (In Russ.)</reference>
+                <reference>Feudel U., Grebogi C., Hunt B. R., Yorke J. A. Map with more than 100 coexisting low-period periodic attractors. Phys. Rev. E, 1996; (54):71–81.</reference>
+                <reference>Feudel U. Complex dynamics in multistable systems. Internat. J. Bifurcat. Chaos, 2008; (18):1607–1626.</reference>
+                <reference>Feudel U., Pisarchik A., Showalter K. Multistability and tipping: From mathematics and physics to climate and brain - minireview and preface to the focus issue. Chaos, 2018; (28): 033501.</reference>
+                <reference>Zhusubaliyev Zh. T., Mosekilde E., Pavlova E.V. Multistability and torus reconstruction in a DC-DC converter with multilevel control. IEEE Transaction on Industrial Informatics, 2013; (9):1937–1946.</reference>
+                <reference>Zhusubaliyev Zh. T., Mosekilde E., Yanochkina O. O. Torus-bifurcation mechanisms in a DC/DC converter with pulse-width-modulated control. IEEE transaction on power electrioncs, 2011; (26):1270–1279.</reference>
+                <reference>Zhusubaliyev Zh.T., Abdirasulov A.Z., Sopuev U.A., Kolomiets E.A. Mul'tistabil'naya dinamika sistemy upravleniya s odnopolyarnoy shirotno-impul'snoy modulyatsiey. [Multistable dynamics of a control system with unipolar pulse-width modulation]. Journal of Instrument Engineering, 2024;67(3):220–229. (In Russ.)</reference>
+                <reference>Zhusubaliyev Zh. T., Soukhoterin E. A., Mosekilde E. Border-collision bifurcations on a two-dimensional torus. Chaos, Solitons and Fractals, 2002: (13):1889–1915.</reference>
+                <reference>Zhusubaliyev Zh. T., Mosekilde E. Torus birth bifurcations in a DC/DC converter. IEEE Transaction on Circuits and Systems -I, 2006; (53):1839–1850.</reference>
+                <reference>Zhusubaliyev Zh. T., Mosekilde E., Maity S., Mohanan S., Banerjee S. Border collision route to quasiperiodicity: Numerical investigation and experimental confirmation. Chaos, 2006; (16):023122.</reference>
+                <reference>Zhusubaliyev Zh. T., Mosekilde E. Multistability and hidden attractors in a multilevel DC/DC converter. Mathematics and Computers in Simulation, 2015; (109): 32–45.</reference>
+                <reference>Avrutin V., Zhusubaliyev Zh. T. Nested closed invariant curves in piecewise smooth maps. Internat. J. Bifurcat. Chaos, 2019; (7):1930017.</reference>
+                <reference>Zhusubaliyev Zh. T., Sopuev U.A. Neregumlyarnyye kolebaniya negladkikh sistem, indutsirovannyye global'nymi bifurkatsiyami [Irregular oscillations of nonsmooth systems induced by global bifurcations]. Osh, Belgorod, BGTU Publ., 2026. 106 p. (In Russ.)</reference>
+                <reference>Zhusubaliyev Zh. T., Avrutin V., Sushko I., Gardini L. Border collision bifurcation of a resonant closed invariant curve. Chaos, 2022; (32):043101.</reference>
+                <reference>Parker T. S., Chua L. O. Practical numerical algorithms for chaotic systems. N. Y., Springer Verlag, 1989. 348 p.</reference>
+                <reference>Nusse H. E., Yorke J. A. A Procedure for finding numerical trajectories in chaotic saddle. Physica D, 1989; (36): 137–156.</reference>
+                <reference>You Z., Kostelich E. J., Yorke J. A. Calculating stable and unstable manifolds. Internat. J. Bifurcat. Chaos, 1991; (01):605–623.</reference>
+                <reference>England J. P., Krauskopf B., Osinga H. M. Computing one-dimensional stable manifolds and stable sets of planar maps without the inverse. SIAM J. Appl. Dyn. Syst., 2004; (3):161–190.</reference>
+                <reference>Krauskopf B., Osinga H. M., Doedel E. J., Henderson M. E., Guckenheimer J., Vladimirsky A., Dellnitz M., Junge O. A survey of methods for computing (un)stable manifolds of vector fields. Internat. J. Bifurcat. Chaos, 2005; (15): 763–791.</reference>
+                <reference>Fundinger D. Toward the calculation of higher-dimensional stable manifolds and stable sets for noninvertible and piecewise-smooth maps. Journal Nonlinear Sci., 2008; (18):391–413.</reference>
+                <reference>Li. H., Fan Y., Zhang J. A new algorithm for computing one-dimensional stable and unstable manifolds of maps. Internat. J. Bifurcat. Chaos, 2012; (22):1250018.</reference>
+                <reference>Guckenheimer J., Krauskopf B., Osinga H. M., Sandstede B. Invariant manifolds and global bifurcations. Chaos, 2015; (25):097604.</reference>
+                <reference>Yue X-L., Xu Y., Xu W., Sun J-Q. Global invariant manifolds of dynamical systems with the compatible cell mapping method. Intern. J. Bifurcat. Chaos, 2019; (29):1950105.</reference>
+                <reference>Kuznetsov Yu. A., Meijer H. G. E. Numerical bifurcation analysis of maps: From theory to software. Cambridge Univ. Press, 2019. 753 p.</reference>
+                <reference>Zhusubaliyev Zh. T., Rubanov V. G., Goltsov Yu. A. K raschetu invariantnykh mnogoobraziy kusochno-gladkikh otobrazheniy [On the computation of invariant manifolds of piecewise-smooth maps]. Proceedings of the Southwest State University, 2020; 24(3): 166–182. (In Russ.)</reference>
+            </references>
+        </articleInfo>
+        <articleInfo lang="RU" FirstPage="49" LastPage="61">
+            <pdf>26403-jdecp-zhusubaliyev.pdf</pdf>
+            <abstract>Работа посвящена исследованию необычной мультистабильности, когда одновременно существуют несколько вложенных друг в друга многопериодных замкнутых инвариантных кривых, отвечающих двухчастотным колебаниям. Для изучения этого явления рассматривается система неавтономных дифференциальных уравнений с разрывными правыми частями, которая описывает поведение многоуровневой системы управления с широтно-импульсной модуляцией первого рода. Эта модель с непрерывным временем сведена к двумерному негладкому непрерывному отображению с большим числом многообразий переключения. Исследуются механизмы рождения и разрушения многопериодных замкнутых инвариантных кривых через гомоклиническую бифуркацию, бифуркации граничного столкновения и классические бифуркации.</abstract>
+            <title>О сосуществовании замкнутых многопериодных инвариантных кривых в негладком непрерывном отображении</title>
+            <keywords>
+                <word>Негладкое отображение</word>
+                <word>мультистабильность</word>
+                <word>вложенная многопериодная замкнутая инвариантная кривая</word>
+                <word>квазипериодический сценарий перехода к хаотическим колебаниям</word>
+                <word>многоуровневая система управления с широтно-импульсной модуляцией</word>
+            </keywords>
+            <references>
+                <reference>Кузнецов Н.В., Мокаев Т.Н., Мокаев Р.Н., Алексеева Т.А., Кудряшова Е.В., Кузнецова О.А. О хаотических колебаниях и мультиустойчивости в моделях Келдыша// Дифференциальные уравнения и процессы управления. 2. 2026. C. 153-165.</reference>
+                <reference>Feudel U., Grebogi C., Hunt B. R., Yorke J. A. Map with more than 100 coexisting low-period periodic attractors // Phys. Rev. E 54. 1996. P. 71-81.</reference>
+                <reference>Feudel U. Complex dynamics in multistable systems // Internat. J. Bifurcat. Chaos, 2008.Vol. 18. P. 1607-1626.</reference>
+                <reference>Feudel U., Pisarchik A., Showalter K. Multistability and tipping: from mathematics and physics to climate and brain - minireview and preface to the focus issue // Chaos. 2018. Vol. 28. P. 033501.</reference>
+                <reference>Zhusubaliyev Zh. T., Mosekilde E., Pavlova E.V. Multistability and torus reconstruction in a DC-DC converter with multilevel control// IEEE Transaction on Industrial Informatics, 2013, vol. 9, No. 4, pp. 1937-1946.</reference>
+                <reference>Zhusubaliyev Zh. T., Mosekilde E., Yanochkina O. O. Torus-bifurcation mechanisms in a DC/DC converter with pulse-width-modulated control// IEEE transaction on power electronics, 2011, vol. 26, No. 4, pp. 1270 -1279.</reference>
+                <reference>Жусубалиев Ж.Т., Абдирасулов А.З., Сопуев У.А., Коломиец Е.А. Мультистабильная динамика системы управления с однополярной широтно-импульсной модуляцией. Известия высших учебных заведений. Приборостроение. 2024;67(3):220-229.</reference>
+                <reference>Zhusubaliyev Zh. T., Soukhoterin E. A., Mosekilde E. Border-collision bifurcations on a two-dimensional torus// Chaos,Solitons and Fractals. 2002. Vol. 13. P.1889 - 1915.</reference>
+                <reference>Zhusubaliyev Zh. T., Mosekilde E. Torus birth bifurcations in a DC/DC converter//IEEE Transaction on Circuits and Systems -I, 2006. Vol. 53. No. 8. P. 1839-1850.</reference>
+                <reference>Zhusubaliyev Zh. T., Mosekilde E., Maity S., Mohanan S., Banerjee S. Border collision route to quasiperiodicity: Numerical investigation and experimental confirmation // Chaos. 2006. Vol. 16. P. 023122.</reference>
+                <reference>Zhusubaliyev Zh. T., Mosekilde E. Multistability and hidden attractors in a multilevel DC/DC converter//Mathematics and Computers in Simulation. 2015. Vol. 109. P. 32-45.</reference>
+                <reference>Avrutin V., Zhusubaliyev Zh. T. Nested closed invariant curves in piecewise smooth maps// Internat. J. Bifurcat. Chaos. 2019. Vol. 7. P. 1930017.</reference>
+                <reference>Жусубалиев Ж.Т., Сопуев У.А. Нерегулярные колебания негладких систем, индуцированные глобальными бифуркациями: Ош, Белгород: Изд.-во БГТУ, 2026. 106 с.</reference>
+                <reference>Zhusubaliyev Zh. T., Avrutin V., Sushko I., Gardini L. Border collision bifurcation of a resonant closed invariant curve // Chaos. 2022. Vol. 32. P. 043101.</reference>
+                <reference>Parker T. S., Chua L. O. Practical Numerical Algorithms for Chaotic Systems. N. Y.: Springer Verlag, 1989. 348 p.</reference>
+                <reference>Nusse H. E., Yorke J. A. A procedure for finding numerical trajectories inchaotic saddles // Physica D. 1989. Vol. 36. N 1-2. P. 137-156.</reference>
+                <reference>You Z., Kostelich E. J., Yorke J. A. Calculating stable and unstable manifolds// Internat. J. Bifurcat. Chaos. 1991. Vol. 01, N 3. P. 605-623.</reference>
+                <reference>England J. P., Krauskopf B., Osinga H. M. Computing one-dimensional stable manifolds and stable sets of planar maps without the inverse// SIAM J. Appl. Dyn. Syst. 2004. Vol. 3. N 2. P. 161-190.</reference>
+                <reference>Krauskopf B., Osinga H. M., Doedel E. J., Henderson M. E., Guckenheimer J., Vladimirsky A., Dellnitz M., Junge O. A survey of methods for computing (un)stable manifolds of vector elds // Internat. J. Bifurcat. Chaos. 2005. Vol. 15. N. 3. P. 763-791.</reference>
+                <reference>Fundinger D. Toward the calculation of higher-dimensional stable manifolds and stable sets for noninvertible and piecewise-smooth maps // Journal Nonlinear Sci. 2008. Vol. 18. P. 391-413.</reference>
+                <reference>Li. H., Fan Y., Zhang J. A new algorithm for computing one-dimensional stable and unstable manifolds of maps // Internat. J. Bifurcat. Chaos. 2012. Vol. 22.. N 1. P. 1250018.</reference>
+                <reference>Guckenheimer J., Krauskopf B., Osinga H. M., Sandstede B. Invariant manifolds and global bifurcations // Chaos. 2015. Vol. 25. N 9. P. 097604.</reference>
+                <reference>Yue X-L., Xu Y., Xu W., Sun J-Q. Global invariant manifolds of dynamical systems with the compatible cell mapping method // Intern. J. Bifurcat. Chaos. 2019. Vol. 29. N 8. P. 1950105.</reference>
+                <reference>Kuznetsov Yu. A., Meijer H. G. E. Numerical Bifurcation Analysis of Maps:From Theory to Software. Cambridge Univ. Press, 2019. 753 p.</reference>
+                <reference>Жусубалиев Ж. Т., Рубанов В. Г., Гольцов Ю. А. К расчету инвариантных многообразий кусочно-гладких отображений // Изв. Юго-Западного гос. ун-та. 2020. № 24(3). С. 166 -182.</reference>
+            </references>
+        </articleInfo>
+        <authors>
+            <author ref="n_2026_12_zhusubaliyev" sort-key="1" />
+            <author ref="n_2026_12_sopuev" sort-key="2" />
+        </authors>
+    </article>
+    <article>
+        <articleInfo lang="EN" FirstPage="62" LastPage="72">
+            <pdf>26404-jdecp-bratishchev.pdf</pdf>
+            <abstract>The method of analytical construction of aggregated regulators (ACAR) consists in constructing a nonlinear control system with a given invariant variety that is stable in the Kolesnikov sense. Numerical experiments show that the proper submanifold of this manifold is usually Lyapunov stable. In the article, this phenomenon is considered using the example of two tasks: controlling interorbital coplanar flight and controlling the movement of a movable cart with a pendulum.</abstract>
+            <title>On the stability of an invariant manifold in the sense of Kolesnikov and Lyapunov</title>
+            <keywords>
+                <word>synergetic regulator</word>
+                <word>stability</word>
+                <word>invariant set</word>
+                <word>cart with pendulum</word>
+                <word>interorbital coplanar flight</word>
+            </keywords>
+            <references>
+                <reference>Zubov V. I. Ustoychevost’ dvidzeniya. Metodi Lyapunova i ikh prilodzeniya [Stability of movement. Lyapunov's methods and their application]. Moskow: Vysshaya shkola, 1984.</reference>
+                <reference>Spivak M. Calculus on manifolds. New-York, Amsterdam, W.A.Benjamin, Inc., 1965.</reference>
+                <reference>Levi-Civita T., Amal’di U. Kurs teoreticheskoy mekhaniki [Course in theoretical mechanics]. Vol. 2. Part 2. Moscow: Foreign Literature Publ., 1951.</reference>
+                <reference>Olver P. Applications of Lie Groups to Differential Equations. New-York Inc.: Springer_Verlag, 1986.</reference>
+                <reference>Kolesnikov A. A. Sinergeticheskiye metodi upravleniya slodznimi sistemami. Teoriya sistemnogo analiza [Synergetic control methods for complex systems. Theory of system analysis]. Moscow: KomKniga, 2006.</reference>
+                <reference>Bratichshev A. V. On the characteristic polynomial of the equilibrium state of an autonomous system having an attracting invariant manifold. Differencial’nie uravneniya i processy upravleniya. 2017, no. 2, 15-23. (In Russ.)</reference>
+                <reference>Gantmakher F. R. Lecii po analiticheskoy mekhanike [Lectures on analytical mechanics]. 3rd ed. M.: FIZMATLIT, 2005.</reference>
+                <reference>Dabney J., Harman T. Mastering SIMULINK 4. New Jersey 07458 : Prentice Hall, 2001</reference>
+                <reference>Bratishchev A.V. Factorization of the characteritic polynomial of the equilibrium state of an Autonomous system with an invariant set. Differencial’nie uravneniya i processy upravleniya, 2019, no. 3, 1-17 (In Russ.)</reference>
+                <reference>Bratishchev A. V. Control of a mobile platform with a pendulum. Differencial’nie uravneniya i processy upravleniya. 2022, no. 4, 56-70 (In Russ.)</reference>
+                <reference>Shilnikov L. P., Shilnikov A. L., Turaev D. V., Chua L. Methods of qualitative theory in nonlinear dynamics. Part 1. Singapur-New Jersey-London-Hong Kong: World Scientivic Publising Co. pte. Ltd., 1998.</reference>
+                <reference>Duboshin G. N. Nebesnaya mechanika. Osnovnie zadachi i metodi [Celestial mechanics. The main tasks and methods]. Moscow: Nauka, 1975.</reference>
+                <reference>Bratishchev A. V. Dzivolup A. V. Synergetic control of a material point in a gravitational field. Differencial’nie uravneniya i processy upravleniya. 2024, no. 1, 1-11 (In Russ.)</reference>
+            </references>
+        </articleInfo>
+        <articleInfo lang="RU" FirstPage="62" LastPage="72">
+            <pdf>26404-jdecp-bratishchev.pdf</pdf>
+            <abstract>Метод аналитического конструирования агрегированных регуляторов (АКАР) состоит в построении нелинейной системы управления с заданным устойчивым в смысле Колесникова инвариантным многообразием. Численные эксперименты показывают, что обычно устойчивым по Ляпунову оказывается собственное подмногообразие этого многообразия. В статье это явление рассмотрено на примере двух задач: управление межорбитальным компланарным перелётом и управление движением подвижной тележки с маятником.</abstract>
+            <title>Об устойчивости инвариантного многообразия в смысле Колесникова и Ляпунова</title>
+            <keywords>
+                <word>синергетический регулятор</word>
+                <word>устойчивость</word>
+                <word>инвариантное множество</word>
+                <word>тележка с маятником</word>
+                <word>межорбитальный компланарный перелёт</word>
+            </keywords>
+            <references>
+                <reference>Зубов В. И. Устойчивость движения. М.: Высшая школа, 1973.</reference>
+                <reference>Спивак M. Математический анализ на многообразиях. Изд-во Лань: Санкт-Петербург, 2005.</reference>
+                <reference>Леви-Чевита Т., Амальди У. Курс теоретической механики. Т.2. Ч.2. М: ИЛ, 1950.</reference>
+                <reference>Олвер П. Приложения групп Ли к дифференциальным уравнениям. М.: Мир, 1989.</reference>
+                <reference>Колесников А. А. Синергетические методы управления сложными системами. Теория системного анализа. М.: КомКнига, 2006.</reference>
+                <reference>Братищев А. В. О характеристическом многочлене состояния равновесия автономной системы, имеющей притягивающее инвариантное многообразие. Дифференциальные уравнения и процессы управления [Электронный ресурс]: электрон. журн. / СПбГУ. № 2, c.15-23, 2017. - Режим доступа: http://www.math.spbu.ru/diffjournal</reference>
+                <reference>Гантмахер Ф. Р. Лекции по аналитической механике. 3-е изд. М.: ФИЗМАТЛИТ, 2005.</reference>
+                <reference>Дэбни Дж., Харман Т. Simulink 4. Секреты мастерства. М.: БИНОМ. Лаборатория Знаний, 2003.</reference>
+                <reference>Братищев А. В. Факторизация характеристического многочлена состояния равновесия автономной системы, имеющей притягивающее инвариантное многообразие. Дифференциальные уравнения и процессы управления [Электронный ресурс]: электрон. журн. / СПбГУ. № 3, c.1-17, 2019. - Режим доступа: http://www.math.spbu.ru/diffjournal</reference>
+                <reference>Братищев А. В. Управление подвижной платформой с маятником. Дифференциальные уравнения и процессы управления [Электронный ресурс]: электрон. журн. / СПбГУ. № 4, c.56-70, 2022. - Режим доступа: http://www.math.spbu.ru/diffjournal</reference>
+                <reference>Шильников Л. П., Шильников А. Л., Тураев Д. В., Чуа Л. Методы качественной теории в нелинейной динамике. Ч.1. Москва-Ижевск: Институт компьютерных исследований, 1998.</reference>
+                <reference>Дубошин Г. Н. Небесная механика. Основные задачи и методы. М: Наука, 1975.</reference>
+                <reference>Братищев А. В., Живолуп А. В. Синергетическое управление материальной точкой в гравитационном поле. Дифференциальные уравнения и процессы управления [Электронный ресурс]: электрон. журн. / СПбГУ. № 1, c.1-11, 2024. - Режим доступа: http://www.math.spbu.ru/diffjournal</reference>
+            </references>
+        </articleInfo>
+        <authors>
+            <author ref="n_2026_12_bratishchev" sort-key="1" />
+        </authors>
+    </article>
+    <article>
+        <articleInfo lang="EN" FirstPage="73" LastPage="97">
+            <pdf>26405-jdecp-dukhnovsky.pdf</pdf>
+            <abstract>This paper investigates the global-in-time well-posedness of a fourth-order nonlinear evolutionary equation with dispersive and high-order nonlinear terms. To establish the existence and uniqueness of solutions, a viscous regularization method involving a small sixth-derivative parameter is employed. By utilizing the dynamic barrier method under the assumption of small initial data, uniform a priori estimates are derived in Sobolev spaces. Compactness of the approximate solution sequence is justified via the Aubin–Lions lemma, which enables a successful passage to the limit in the sense of distributions. Finally, the uniqueness of the weak solution is proved using the standard energy method and Gronwall's inequality.</abstract>
+            <title>Global well-posedness of the Cauchy problem for the Kuramoto–Sivashinsky equation with nonlinear convection</title>
+            <keywords>
+                <word>Fourth-order evolutionary equation</word>
+                <word>Cauchy problem</word>
+                <word>global well-posedness</word>
+                <word>strong solution</word>
+                <word>Kuramoto–Sivashinsky equation</word>
+            </keywords>
+            <references>
+                <reference>Aspe H., Depassier M.C. Evolution equation of survace waves in a convect ing fluid. Physical Review A, 1990; 22: 4135–4142.</reference>
+                <reference>Kuramoto Y., Tsuzuki T. On the formation of dissipative structures in reaction-diffusion systems. Progress of Theoretical Physics, 1975; 54(3): 687–699.</reference>
+                <reference>Sivashinsky G. I. Nonlinear analysis of hydrodynamic instability in laminar flames—I. Derivation of basic equations. Acta Astronautica, 1977; 4(11 12): 1177–1206.</reference>
+                <reference>Benney D. J. Long waves on liquid films. Journal of Mathematics and Physics, 1966; 45(1-4): 150–155.</reference>
+                <reference>Cohen B.I. and Krommes J.A. and Tang W.M. and Rosenbluth, M.N. Non linear saturation of the dissipative trapped-ion mode by mode coupling. Nuclear Fusion, 1976; 16(6): 971–992.</reference>
+                <reference>Kudryashov N. A. Solitary and Periodic Solutions of the Generalized Kuramoto–Sivashinsky Equation. Regular and Chaotic Dynamics, 2008; Vol.13(3), pp. 234–238.</reference>
+                <reference>Coclite G.M., di Ruvo L. On the Solutions for the Conserved Ku ramoto–Sivashinsky Equation. Milan J. Math, 2025; (93): 75–107.</reference>
+                <reference>Coclite G.M., di Ruvo, L. A note on a Kawahara type equation. European Journal of Mathematics, 2026; 12(12).</reference>
+                <reference>Coclite G.M., di Ruvo, L. Existence results for the Kudryashov–Sinelshchikov–Olver equation. Proceedings of the Royal Society of Edinburgh: Section A Mathematics, 2021; 151(2):425–450.</reference>
+                <reference>Kudryashov N. A. Traveling wave solutions of the Kuramoto-Sivashinsky equation with nonlinear convection. Physics Letters A, 2026; Vol.585, 131644.</reference>
+                <reference>Kudryashov N. A., Lavrova S.F. Dynamical features of the general ized Kuramoto-Sivashinsky equation. Chaos, Solitons and Fractals, 2021; Vol.142, 110502.</reference>
+                <reference>Humbu I., Muatjetjeja B., Motsumi T.G. et al. On the Integrability of an Extended Coupled Kuramoto–Sivashinsky System: Exact Solution and Conserved Vectors. Int. J. Appl. Comput. Math., 2026; 12(12).</reference>
+                <reference>Simon J. Compact sets in the space Lp(0,T;B). Annali di Matematica Pura ed Applicata, 1987; Vol. 146,65–96.</reference>
+                <reference>Kudryashov N. A. Painlev´e test, first integrals and exact solutions of non linear dissipative differential equations. Regular Chaotic Dynam., 2025; 30(5), 819–836.</reference>
+                <reference>Kudryashov N. A. Implicit solitary waves for one of the generalized nonlin ear schrodinger equations. Mathematics, 2021; 9(23).</reference>
+                <reference>Kudryashov N. A. Simplest equation method to look for exact solutions of nonlinear differential equations. Chaos, Solitons and Fractals, 2005; 24(5), 1217–1231.</reference>
+                <reference>Kudryashov N. A. One method for finding exact solutions of nonlin ear differential equations. Commun. Nonlinear Sci. Numer. Simul., 2012; 17(6),2248–2253</reference>
+            </references>
+        </articleInfo>
+        <authors>
+            <author ref="n_2026_12_dukhnovsky" sort-key="1" />
+            <author ref="n_2026_12_kudryashov" sort-key="2" />
+        </authors>
+    </article>
+    <article>
+        <articleInfo lang="EN" FirstPage="98" LastPage="113">
+            <pdf>26406-jdecp-askhabov.pdf</pdf>
+            <abstract>In the cone of the space of continuously differentiable functions on the positive semi-axis, a global theorem on the existence and uniqueness of a nontrivial solution to an integro-differential equation of convolution type with power-type nonlinearity is proved. The study is based on reducing this equation to a corresponding nonlinear integral equation of convolution type, to which the method of weighted metrics (an analogue of Adam Bielecki’s method) is applicable. In this context, bilateral a priori estimates for the solution of the integral equation play an important role. It is shown that the solution can be found using the method of successive approximations of the Picard type, and an estimate of the rate of their convergence is obtained. Examples illustrating the obtained results are provided.</abstract>
+            <title>Integro‑differential equation of the convolution type with a power nonlinearity in cone</title>
+            <keywords>
+                <word>nonlinear integro‑differential equation of convolution type</word>
+                <word>weighted metric</word>
+                <word>a priori estimates</word>
+                <word>Bielecki’s method</word>
+            </keywords>
+            <references>
+                <reference>Gakhov F.D., Cherskii Y.I. Uravneniya tipa svertki [Convolution type equations]. Moscow, Nauka Publ., 1978. 296 p.</reference>
+                <reference>Gokhberg I.Ts., Fel'dman I.A. Uravneniia v svertkakh i proektsionnye metody ikh resheniya [Convolution equations and projection methods for their solution]. Moscow, Nauka Publ., 1971. 352 p.</reference>
+                <reference>Askhabov S.N. Nelineynye uravneniya tipa svertki [Nonlinear convolution type equations]. Moscow, Fizmatlit, 2009. 304 p.</reference>
+                <reference>Integral'nye uravneniya: Seriya «Spravochnaya matematicheskaya biblioteka» [Integral equations: The “Reference Mathematical Library” Series] / P.P. Zabreiko, A.I. Koshelev, M.A. Krasnosel'skii et al. Moscow, Nauka Publ., 1968. 448 p.</reference>
+                <reference>Pryosdorf Z. Nekotorye klassy singulyarnyh uravnenij [Some classes of singular equations]. Moscow, Mir, 1979. 496 p.</reference>
+                <reference>Krasnosel'skii M.A. Polozhitel'nye resheniya operatornyh uravnenij [Positive solutions to operator equations]. Moscow, Fizmatlit, 1962. 396 p.</reference>
+                <reference>Askhabov S.N. [Integro-differential equation of the convolution type with a power nonlinearity and an in-homogeneity in the linear part]. Differencial'nye uravneniya, 2020; 56(6): 786-795. (In Russ.)</reference>
+                <reference>Askhabov S.N. Nonlinear convolution integro-differential equation with variable coefficient. Fractional Calculus and Applied Analysis, 2021; 24(3): 848-864.</reference>
+                <reference>Ghaffoori F.N., Esa R.I., El-Sayed W.G., Rasheed M.A. On the existence of non-increasing integrable solutions for a nonlinear integro-differential equation. Nonlinear Functional Analysis and Applications, 2025; 30(3): 949-959.</reference>
+                <reference>Okrasinski W. Nonlinear Volterra equations and physical applications. Extracta Mathematicae, 1989; 4(2): 51-74.</reference>
+                <reference>Askhabov S.N. Integral equations of convolution type with power nonlinearity. Colloquium Mathematicum, 1991; 62(1): 49-65.</reference>
+                <reference>Brunner H. Volterra integral equations: an introduction to the theory and applications. Cambridge: Cambridge University Press, 2017. 387 p.</reference>
+                <reference>Bielecki A. Une remarque sur la methode de Banach-Cacciopoli-Tikhonov dans la theorie des equations di erentielles ordinaires // Bulletin de l'Académie Polonaise des Sciences. – 1956. – Vol. 4, №5. – P. 261-264.</reference>
+                <reference>Ehdvards R. Funkcional'nyj analiz. Teoriya i prilozheniya [Functional analysis. Theory and applications]. Moscow, Mir, 1969. 1072 p.</reference>
+                <reference>Bessenyei M., Pales Z. Applications of the Bielecki Renorming Technique. Journal of Fixed Point Theory and Applications, 2021; 23(2): 1-23.</reference>
+                <reference>Ofem A.E., Isik H., Ugwunnadi G.C., George R., Narain O.K. Approximating the solution of a nonlinear delay integral equation by an efficient iterative algorithm in hyperbolic spaces. Mathematics, 2023; 8(7): 14919-14950.</reference>
+                <reference>Okrasinski W. On a non-linear convolution equation occuring in the theory of water percolation. Annales Polonici Mathematici, 1979; 36(1): 61-72.</reference>
+                <reference>Okrasinski W. On the existence and uniqueness of nonnegative solutions of a certain nonlinear convolution equation. Annales Polonici Mathematici, 1980; 37(3): 223-229.</reference>
+                <reference>Askhabov S.N. [A system of integro-differential equations of convolution type with a power nonlinearity]. Sibirskii zhurnal industrial'noi matematiki, 2021; 24(3): 5-18. (In Russ.)</reference>
+                <reference>Askhabov S.N. [Initial value problem for a third-order nonlinear integro-differential equation of convolution type]. Differencial'nye uravneniya, 2024; 60(4): 521-532. (In Russ.)</reference>
+            </references>
+        </articleInfo>
+        <articleInfo lang="RU" FirstPage="98" LastPage="113">
+            <pdf>26406-jdecp-askhabov.pdf</pdf>
+            <abstract>В конусе пространства непрерывно дифференцируемых на положительной полуоси функций доказывается глобальная теорема о существовании и единственности нетривиального решения для интегро-дифференциального уравнения типа свертки со степенной нелинейностью. Исследование основано на сведении этого уравнения к соответствующему нелинейному интегральному уравнению типа свертки, к которому применим метод весовых метрик (аналог метода Адама Белецкого). При этом важную роль играют двусторонние априорные оценки решения интегрального уравнения. Показано, что решение может быть найдено методом последовательных приближений пикаровского типа и получена оценка скорости их сходимости. Приведены примеры, иллюстрирующие полученные результаты.</abstract>
+            <title>Интегро-дифференциальное уравнение типа свертки со степенной нелинейностью в конусе</title>
+            <keywords>
+                <word>нелинейное интегро-дифференциальное уравнение типа свертки</word>
+                <word>весовая метрика</word>
+                <word>априорные оценки</word>
+                <word>метод Белецкого</word>
+            </keywords>
+            <references>
+                <reference>Гахов Ф.Д., Черский Ю.И. Уравнения типа свертки. М.: Наука, 1978. 296 c.</reference>
+                <reference>Гохберг И.Ц., Фельдман И.А. Уравнения в свертках и проекционные методы их решения. М.: Наука, 1971. 352 c.</reference>
+                <reference>Асхабов С.Н. Нелинейные уравнения типа свертки. М.: Физматлит, 2009. 304 c.</reference>
+                <reference>Интегральные уравнения: Серия «Справочная математическая библиотека» / П.П. Забрейко, А.И. Кошелев, М.А. Красносельский и др. М.: Наука, 1968. 448 c.</reference>
+                <reference>Прёсдорф З. Некоторые классы сингулярных уравнений. М.: Мир, 1979. 496 c.</reference>
+                <reference>Красносельский М.А. Положительные решения операторных уравнений. М.: Физматлит, 1962. 396 c.</reference>
+                <reference>Асхабов С.Н. Интегро-дифференциальное уравнение типа свертки со степенной нелинейностью и неоднородностью в линейной части // Дифференциальные уравнения. – 2020. – Т. 56, №6. – С. 786–795.</reference>
+                <reference>Askhabov S.N. Nonlinear convolution integro-differential equation with variable coefficient // Fractional Calculus and Applied Analysis. – 2021. – Vol. 24, №3. – P. 848-864.</reference>
+                <reference>Ghaffoori F.N., Esa R.I., El-Sayed W.G., Rasheed M.A. On the existence of non-increasing integrable solutions for a nonlinear integro-differential equation // Nonlinear Functional Analysis and Applications. – 2025. – Vol. 30, №3. – P. 949-959.</reference>
+                <reference>Okrasinski W. Nonlinear Volterra equations and physical applications // Extracta Mathematicae. – 1989. – Vol. 4, №2. – P. 51-74.</reference>
+                <reference>Askhabov S.N. Integral equations of convolution type with power nonlinearity // Colloquium Mathematicum. – 1991. – Vol. 62, №1. – P. 49-65.</reference>
+                <reference>Brunner H. Volterra integral equations: an introduction to the theory and applications. Cambridge: Cambridge University Press, 2017. 387 c.</reference>
+                <reference>Bielecki A. Une remarque sur la methode de Banach-Cacciopoli-Tikhonov dans la theorie des equations di erentielles ordinaires // Bulletin de l'Académie Polonaise des Sciences. – 1956. – Vol. 4, №5. – P. 261-264.</reference>
+                <reference>Эдвардс Р. Функциональный анализ. Теория и приложения. М.: Мир, 1969. 1072 c.</reference>
+                <reference>Bessenyei M., Pales Z. Applications of the Bielecki Renorming Technique // Journal of Fixed Point Theory and Applications. – 2021. – Vol. 23, №2. – P. 1-23.</reference>
+                <reference>Ofem A.E., Isik H., Ugwunnadi G.C., George R., Narain O.K. Approximating the solution of a nonlinear delay integral equation by an efficient iterative algorithm in hyperbolic spaces // Mathematics. – 2023. – Vol. 8, №7. – P. 14919-14950.</reference>
+                <reference>Okrasinski W. On a non-linear convolution equation occuring in the theory of water percolation // Annales Polonici Mathematici. – 1979. – Vol. 36, №1. – P. 61-72.</reference>
+                <reference>Okrasinski W. On the existence and uniqueness of nonnegative solutions of a certain nonlinear convolution equation // Annales Polonici Mathematici. – 1980. – Vol. 37, №3. – P. 223-229.</reference>
+                <reference>Асхабов С.Н. Система интегро-дифференциальных уравнений типа свертки со степенной нелинейностью // Сибирский журнал индустриальной математики. 2021. Т. 24, №3. С. 5-18.</reference>
+                <reference>Асхабов С.Н. Начальная задача для нелинейного интегро-дифференциального уравнения типа свертки третьего порядка // Дифференциальные уравнения. – 2024. – Т. 60, №4. – С. 521-532.</reference>
+            </references>
+        </articleInfo>
+        <authors>
+            <author ref="n_2026_12_askhabov" sort-key="1" />
+            <author ref="n_2026_12_kulikova" sort-key="2" />
+        </authors>
+    </article>
+    <article>
+        <articleInfo lang="EN" FirstPage="114" LastPage="128">
+            <pdf>26407-jdecp-zaitceva.pdf</pdf>
+            <abstract>Actuator velocity saturation represents one of the primary factors contributing to control quality degradation in unmanned aerial vehicles (UAVs), particularly for heterogeneous UAV swarms with varying dynamics. This study examines a cascade roll angle control system for UAVs incorporating a pseudo-linear corrective unit designed to compensate for phase shifts induced by the actuator position and rate saturation. The pseudo-linear corrective unit parameters are adapted in real-time using a feedforward neural network. For the first time, the phase shift between the input and output of the PCU is proposed as an event-triggered criterion for updating the neural network weights. Unlike classical schemes, the event-based trigger activates only weight updates while maintaining continuous control execution, ensuring full compatibility with industrial autopilots such as Pixhawk, ArduPilot, DJI, and Betaflight. Simulation results for four quadcopters with different moments of inertia demonstrate that the phase-based trigger activates selectively: weight updates occur predominantly in systems with pronounced actuator saturation. Compared to continuous learning, the proposed method yields substantial computational resource savings, consistently exceeding 90%, while maintaining high tracking quality. The proposed approach provides a conceptual foundation for physically grounded event-based adaptation of PCU parameters. The method preserves the stability of the original corrective device structure, as only two scalar parameters -- rather than the complete control law -- are adapted. Promising research directions include experimental validation on real UAVs, extension to spatial control, and integration with heterogeneous swarm systems.</abstract>
+            <title>Event-triggered neural adaptation of nonlinear correction unit for UAV control with actuator saturation</title>
+            <keywords>
+                <word>UAV</word>
+                <word>oscillations</word>
+                <word>phase shift</word>
+                <word>flight control</word>
+            </keywords>
+            <references>
+                <reference>Chang S., Kim Y., Park S. Quadrotor trajectory-tracking control with actuator saturation. Electronics, 2023, vol. 12, no. 5.</reference>
+                <reference>Sharma A., Saini N., Lather J. Trajectory control of quadcopter using F-PID controller under disturbances and uncertainties. Cybernetics and Physics, 2025, vol. 14, no. 3, pp. 275–284.</reference>
+                <reference>Kuznetsov N. V., Andrievsky B., Zaitceva I., Kuznetsova O.A., Kudryashova E.V. Nonlinear correction for preventing string instability of UAV formation with digital navigation communication network. Mathematics in Engineering, Science and Aerospace, 2025, vol. 16, no. 3, pp. 941–958.</reference>
+                <reference>Brescianini D., Hehn M., D'Andrea R. Nonlinear quadrocopter attitude control. Tech. rep. ETH Zurich: Dynamic Systems and Control, 2013.</reference>
+                <reference>Putov V. V., Sheludko V. N., Nguyen D. K., Andrievsky B., Zaitceva I. Robust adaptive tricopter control under parametric uncertainty and external disturbances conditions. Mathematics in Engineering, Science and Aerospace, 2023, vol. 14, no. 4, pp. 1043–1064.</reference>
+                <reference>Zaitceva I., Andrievsky B., Kuznetsov N. Synthesis algorithm for control system with saturated actuator. Differencialnie Uravnenia i Protsesy Upravlenia, 2024, no. 1, pp. 12–21.</reference>
+                <reference>Narendra K., Annaswamy A. Stable adaptive systems. Dover Publications, 1990. 512 p.</reference>
+                <reference>Zaitceva I., Kuznetsov N., Andrievsky B. Serial nonlinear correction method in the flight vehicle systems. Proc. of Cyber-Physical Systems and Control II, Ed. by D. G. Arseniev, N. Aouf. Cham: Springer International Publishing, 2023, vol. 460, pp. 315–324.</reference>
+                <reference>Aviation safety and pilot control: Understanding and preventing unfavorable pilot-vehicle interactions. Ed. by D. T. McRuer, J. D. Warner. Washington, DC: National Academy Press, 1997. 220 p. Available at: http://www.nap.edu/catalog/5469.html.</reference>
+                <reference>Hippe P. Windup in control: Its effects and their prevention. London: Springer, 2008.</reference>
+                <reference>Brieger O., Kerr M., Postlethwaite I., Turner M.C., Sofrony J. Pilot-involved-oscillation suppression using low-order antiwindup: Flight-test evaluation. Journal of Guidance, Control, and Dynamics, 2012, vol. 35, no. 2, pp. 471–483.</reference>
+                <reference>Filatov I., Sharov S. Issledovanie parametricheskoi chuvstvitel'nosti nelineinykh dinamicheskikh korrekiruyushchikh ustroistv [Investigation of the parametric sensitivity of non-linear dynamic correcting devices]. Inzhenernaya kibernetika, 1977, vol. 15, no. 2, pp. 166–169. (In Russian)</reference>
+                <reference>Skogestad S., Postlethwaite I. Multivariable feedback control. 2nd ed. Wiley, 2007. 608 p.</reference>
+                <reference>Efremov A., Efremov E., Tiaglik M. Irgaleev I., Shcherbakov A.I., Mbikayi Z. Adaptive flight control system for flight safety improvement in reentry and other high-velocity vehicles. Acta Astronautica, 2023, vol. 204, pp. 900–911.</reference>
+                <reference>Andrievsky B., Popov A. M., Kuznetsov N. V., Kudryashova E. V., Kuznetsova O. A. Feedback linearization approach for adaptive control of UAV spatial motion. Mathematics in Engineering, Science and Aerospace, 2023, vol. 14, no. 4, pp. 999–1020.</reference>
+                <reference>Ioannou P., Baldi S. Robust adaptive control. The Control Systems Handbook: Control System Advanced Methods. 2nd ed. CRC Press, 2010. 22 p.</reference>
+                <reference>Jang J. O. Neural network saturation compensation for DC motor systems. IEEE Transactions on Industrial Electronics, 2007, vol. 54, no. 3, pp. 1763–1767.</reference>
+                <reference>Zhang Y., Zhao S., Kazarinov N., Petrov Y. Neural networks with iterative parameter generation for determining parameters of constitutive models. Cybernetics and Physics, 2024, vol. 13, no. 4, pp. 334–345.</reference>
+                <reference>Zhang Y., Logachov A., Smirnov A., Kazarinov N. Artificial neural network surrogates for impact problem simulations. Cybernetics and Physics, 2025, vol. 14, no. 2, pp. 200–213.</reference>
+                <reference>Andrievsky B., Zaitceva I., Liu J., Xu W. Osobennosti intellektualizatsii adaptivnykh sistem upravleniya slozhnymi dinamicheskimi ob’ektami [Features of intellectualization of adaptive control systems for complex dynamic objects]. Mekhatronika, Avtomatizatsiya, Upravlenie, 2025, vol. 26, no. 11, pp. 559–567. (In Russian)</reference>
+                <reference>Wu B., Wu J., Zhang J., Tang G., Zhao Z. Adaptive neural control of a 2DOF helicopter with input saturation and time-varying output constraint. Actuators, 2022, vol. 11, no. 11.</reference>
+                <reference>Wang C., Li W., Liang M. Event-triggered finite-time adaptive neural network control for quadrotor UAV with input saturation and tracking error constraints. Aerospace Science and Technology, 2024, vol. 155, p. 109658.</reference>
+                <reference>Tabuada P. Event-triggered real-time scheduling of stabilizing control tasks. IEEE Transactions on Automatic Control, 2007, vol. 52, no. 10, pp. 1680–1685.</reference>
+                <reference>Ogata K. Discrete-time control systems. Prentice-Hall International Editions. Prentice-Hall, 1987. 928 p.</reference>
+                <reference>Andrievsky B., Zaitceva I., Barkana I. Passification-based robust phase-shift control for two-rotor vibration machine. Electronics, 2023, vol. 12, no. 4.</reference>
+            </references>
+        </articleInfo>
+        <authors>
+            <author ref="n_2026_12_zaitceva" sort-key="1" />
+            <author ref="n_2026_12_chernov" sort-key="2" />
+            <author ref="n_2026_12_karikov" sort-key="3" />
+        </authors>
+    </article>
+    <article>
+        <articleInfo lang="EN" FirstPage="129" LastPage="178">
+            <pdf>26408-jdecp-majkic.pdf</pdf>
+            <abstract>SQM (Statistical QM) is rigorously no-hidden-variables theory, based on Schrodinger equation where the eigenvalues of Hamiltonian operator are possible outcomes of total energies and wavefunction are corresponding eigenvectors representing probability density (epistemic functions) that the outcome of measurement (in quantum ensemble) will have a particular eigenvalue. So, Schrodinger's wavefunction can not represent a real individual particle and hence shows that SQM is an incomplete theory as noted by Einstein and we represent a particle by ontological complex wavefunction, based on its energy-density and principle of least action. Thus, based on Noether's continuity equation of energy-density flow (hidden variable), we take in consideration the ontological version of Schrodinger equation, where the Hamiltonian operator is substituted by classical ontological operator, derived from particle's hidden variables. Then, we demonstrate how by quantization of this ontological PDE of a massive particle we derive the statistical Schrodinger equation and explain why in this process the hidden variables disappear. Finally, we define the classical ensemble of repeated measurements of real particle with identically prepared measurement systems, and derive the Born rule for it. In this way not only IQM and SQM are two complementary parts of QM, giving the same results as demonstrated previously, but we show that the statistical QM can be derived from the more sophisticated IQM classical theory of individual particles. So, we obtained the strong completion of Quantum Mechanics.</abstract>
+            <title>Strong Mathematical Completion of Quantum Mechanics</title>
+            <keywords>
+                <word>Classical Mechanics</word>
+                <word>Quantum Mechanics</word>
+                <word>Schrodinger equation</word>
+            </keywords>
+            <references>
+                <reference>R. Penrose and W.Rindler: Spinors and space-time. vol.1 (Cambridge: Cambridge University Press), 1984</reference>
+                <reference>E.Schrodinger: An Undulatory Theory of the Mechanics of Atoms and Molecules. Physical Review 28 (6), pp.1049–1070, 1926</reference>
+                <reference>A.Einstein: Albert Einstein, Philosopher-Scientist. ed.P.A.Schlipp (Libraryof Living Philosophers, Evanston, 1949</reference>
+                <reference>L.E.Ballentine: Quantum Mechanics: A modern development. World Scientific Publishing Co., ISBN 981-02-4105-4, 1998</reference>
+                <reference>J.W.Gibbs: Elementary principles in statistical mechanics. Yale University Press, New Haven, 1902</reference>
+                <reference>J.Liouville: Sur la theorie de la variation des constantes arbitraires. J.Math. Pures Appl. 3, pp.342–349, 1838</reference>
+                <reference>B.O.Koopman: Hamiltonian systems and transformations in Hilbert space. Proc. Natl. Acad. Sci. USA 17, 315, 1931</reference>
+                <reference>J.v.Neumann: Zur Operatorenmethode in der Klassischen Mechanik. Ann. Math. 33, 587, 1932 J.Math. Chemistry, Vol.35, No 1, 2004</reference>
+                <reference>E.Gozzi and D.Mauro: On Koopman von Neumann waves II. Int. J. Mod. Phys. A 19, 1475, 2003</reference>
+                <reference>U.Klein: From Koopman-von Neumann theory to quantum theory. Quantum Stud: Math. Found., DOI 10.1007/s40509-017=10113-2, 2017</reference>
+                <reference>G.Perelman: The entropy formula for the Ricci flow and its geometric applications. arXiv:math.DG/0211159, 2002</reference>
+                <reference>G.Perelman: Ricci flow with surgery on three-manifolds. arXiv:math.DG/0303109, 2003</reference>
+                <reference>G.Perelman: Finite extinction time for the solutions to the Ricci flow on certain three-manifolds. arXiv:math.DG/0307245, 2003</reference>
+                <reference>R.Hamilton: Three-manifolds with positive Ricci curvature. Journal of Differential Geometry, vol.17, n.2, pp.255–306, 1982</reference>
+                <reference>M.Jammer: Concepts of mass in classical and modern physics. Harvard University Press, 1961</reference>
+                <reference>L.de Broglie: Interpretation of quantum mechanics by the double solution theory. Annales de la Fondation Louis de Broglie, Volume 12. n.4, 1987</reference>
+                <reference>Z.Majkic: Partial Differential Equations for Wave Packets in the Minkowski 4-dimensional Spaces, Differencialnie uravnenia i protsesy upravlenia, no.1(2011), 2011</reference>
+                <reference>Z.Majkic: Schrodinger Equation and Wave Packets for Elementary Particles in the Minkowski Spaces, Differencialnie uravnenia i protsesy upravlenia, no.3(2011), Saint-Petersburg State University, Russia, 2011</reference>
+                <reference>Z.Majkic: Differential Equations for Elementary Particles: Beyond Duality, LAP LAMBERT Academic Publishing, Saarbr¨ucken, Germany, 2013</reference>
+                <reference>Z.Majkic: Hydrodynamic equilibrium and stability for particle’s energydensity wave-packets: State and revision, Differencialnie uravnenia i protsesy upravlenia, no.3(2018), Saint-Petersburg State University, Russia, 2018</reference>
+                <reference>Z.Majkic: Completion and Unification of Quantum Mechanics with Einstein’s GR Ideas, Part I: Completion of QM, Nova Science Publishers, New York, ISBN:978-1-53611-946-6, July, 2017</reference>
+                <reference>Z.Majkic: Completion and Unification of Quantum Mechanics with Einstein’s GR Ideas, Part II: Unification with GR, Nova Science Publishers, New York, ISBN:978-1-53611-947-3, September, 2017</reference>
+                <reference>Z.Majkic: Completion and Unification of Quantum Mechanics with Einstein’sGR Ideas, Part III: Advances, Revisions and Conclusions, Nova Science Publishers, New York, ISBN:978-1-53617-200-3, November, 2019</reference>
+                <reference>Z.Majkic: Metaphysics of Cosmology: From Epistemology to Ontology, Preprint open-access e-book, DOI: 10.13140/RG.2.2.28385.93288, pp.1-558, November, 2024</reference>
+                <reference>Z.Majkic: Double-slit Experiment: a Test for Individual Particles Completion of Quantum Mechanics, Differencialnie uravnenia i protsesy upravlenia, no.2(2019), Saint-Petersburg State University, Russia, 2019</reference>
+                <reference>A.Einstein: The meaning of relativity. Translation into English by Edwin P.Adams, Princenton University Press, 1922</reference>
+                <reference>Einstein A. : The Collected Papers of Albert Einstein, Volume 15: The Berlin Years: Writings and Correspondence, June 1925-May 1927 (English Translation Supplement), p. 512, Pricentgon University Press. ISBN: 9780691178813, 2018</reference>
+                <reference>Baggott, J. : (2011). The Quantum Story: A History in 40 Moments. New York: Oxford University Press. pp. 116117, ISBN 978-0-19-956684-6, 2011</reference>
+            </references>
+        </articleInfo>
+        <authors>
+            <author ref="n_2026_12_majkic" sort-key="1" />
+        </authors>
+    </article>
+    <article>
+        <articleInfo lang="EN" FirstPage="179" LastPage="197">
+            <pdf>26409-jdecp-abzalimov.pdf</pdf>
+            <abstract>We consider second-order linear systems with perturbations in the damping and stiffness matrices and a fixed inertia matrix. For sufficiently small uncertainty levels ε, the zero solution of the perturbed homogeneous system is uniformly exponentially stable. For the same input and initial conditions, the difference between the perturbed and nominal outputs is O(ε), uniformly over all admissible measurable perturbations. Under additional regularity and positive definiteness assumptions and for matched initial data, the solution of the reduced first-order system approximates the position of the full system with an O(μ) error on a fixed time interval, where μ is the small parameter multiplying the inertia matrix. For an unmatched initial velocity, an initial-layer correction describes the rapid change in velocity near the initial time. The estimates may be used to study the sensitivity of linear models of the vestibular semicircular canals to changes in endolymphatic viscous resistance and cupular stiffness.</abstract>
+            <title>Robust Stability of Second-Order Linear Systems with Structured Uncertainty</title>
+            <keywords>
+                <word>multidimensional oscillator</word>
+                <word>second-order system</word>
+                <word>robust stability</word>
+                <word>structured uncertainty</word>
+                <word>Lyapunov equation</word>
+                <word>singular perturbations</word>
+                <word>initial layer</word>
+            </keywords>
+            <references>
+                <reference>Chahlaoui Y., Lemonnier D., Vandendorpe A., Van Dooren P. Second-order balanced truncation. Linear Algebra and its Applications, 2006, Vol. 415, no. 2–3, pp. 373–384.</reference>
+                <reference>Leonov G.A., Kuznetsov N.V., Kiseleva M.A., Mokaev R.N. Global Problems of Differential Inclusions: the Problems of Kalman and Vyshnegradskii, Chua's Circuit Differencialnie Uravnenia i Protsesy Upravlenia, 2017; (4): 1-52. (In Russ.)</reference>
+                <reference>Kuznetsov N.V. Theory of hidden oscillations and stability of control systems. Izvestiya Rossiiskoi akademii nauk. Teoriya i sistemy upravleniya, 2020, no. 5, рр. 5-27. (In Russ.)</reference>
+                <reference>Hien L.V. Exponential stability of linear uncertain polytopic systems with distributed time-varying delays. Differential Equations and Control Processes, 2010, no. 2, pp. 1-8.</reference>
+                <reference>Beddig R. S., Benner P., Dorschky I., Reis T., Schwerdtner P., Voigt M., Werner S. W. R. Structure-preserving model reduction for dissipative mechanical systems. Calm, Smooth and Smart, 2023, pp. 209–230.</reference>
+                <reference>Henrion D., Šebek M., Kučera V. Robust Pole placement for second-order systems: an LMI approach. Kybernetika, 2005, Vol. 41, no. 1, pp. 1–14.</reference>
+                <reference>Kokotovic P., Khalil H. K., O’Reilly J. Singular Perturbation Methods in Control: Analysis and Design. - Philadelphia: Academic Press, 1999, 388 p.</reference>
+                <reference>Verhulst F. Methods and Applications of Singular Perturbations: Boundary Layers and Multiple Timescale Dynamics. - New York: Springer, 2005, 328 p.</reference>
+                <reference>Aleksandrov A. Yu. Asymptotic stability investigation of the zero solution for a class of nonlinear nonstationary systems by the averaging method. Differential Equations and Control Processes, 2023, no. 2, pp. 28–41. (In Russian). DOI 10.21638/11701/spbu35.2023.202.</reference>
+                <reference>Taraba P., Kitzing K., Siegmund S. Stability of linear second-order time-varying differential equations via contractive polygons. Systems &amp; Control Letters, 2022, vol. 162, article 105186. DOI 10.1016/j.sysconle.2022.105186. doi.org</reference>
+                <reference>Minyailo Ya. Yu., Kruchinina A. P. Linear mathematical model of relation between extraocular muscles and vestibular system. Moscow University Mechanics Bulletin, 2024, vol. 79, no. 1, pp. 12–20. DOI 10.3103/S0027133024700031.</reference>
+                <reference>Rabbitt R. D. Semicircular canal biomechanics in health and disease. Journal of Neurophysiology, 2019, vol. 121, no. 3, pp. 732–755. DOI 10.1152/jn.00708.2018.</reference>
+            </references>
+        </articleInfo>
+        <articleInfo lang="RU" FirstPage="179" LastPage="197">
+            <pdf>26409-jdecp-abzalimov.pdf</pdf>
+            <abstract>Рассматриваются линейные системы второго порядка с возмущениями матриц демпфирования и жёсткости. Матрица инерции считается фиксированной. При достаточно малом уровне неопределённости ε доказана равномерная экспоненциальная устойчивость нулевого решения однородной возмущённой системы. При одинаковых входе и начальных данных получена равномерная по допустимым измеримым возмущениям оценка разности выходов возмущённой и номинальной систем порядка O(ε). При дополнительных условиях регулярности и положительной определённости обоснована редукция к системе первого порядка. При согласованных начальных данных ошибка положения на фиксированном отрезке времени имеет порядок O(μ), где μ — малый множитель при матрице инерции. Для несогласованной начальной скорости найдена поправка начального слоя, описывающая быстрое изменение скорости вблизи начального момента. Возможная область применения полученных оценок — анализ чувствительности линейных моделей полукружных каналов вестибулярного аппарата к изменениям вязкого сопротивления эндолимфы и упругости купулы.</abstract>
+            <title>Робастная устойчивость линейных систем второго порядка со структурированной неопределенностью</title>
+            <keywords>
+                <word>многомерный осциллятор</word>
+                <word>система второго порядка</word>
+                <word>робастная устойчивость</word>
+                <word>структурированная неопределенность</word>
+                <word>уравнение Ляпунова</word>
+                <word>сингулярные возмущения</word>
+                <word>начальный слой</word>
+            </keywords>
+            <references>
+                <reference>Chahlaoui Y., Lemonnier D., Vandendorpe A., Van Dooren P. Second-order balanced truncation. Linear Algebra and its Applications, 2006, Vol. 415, no. 2–3, pp. 373–384.</reference>
+                <reference>Леонов Г.А., Кузнецов Н.В., Киселёва М.А., Мокаев Р.Н. Глобальные задачи дифференциальных включений: проблемы Калмана и Вышнеградского, цепи Чуа. Дифференциальные уравнения и процессы управления, 2017, no.4, с. 1-52.</reference>
+                <reference>Кузнецов Н. В. Теория скрытых колебаний и устойчивость систем управления. Известия РАН. Теория и системы управления, 2020, no. 5, с. 5-27.</reference>
+                <reference>Hien L.V. Exponential stability of linear uncertain polytopic systems with distributed time-varying delays. Differential Equations and Control Processes, 2010, no. 2, pp. 1-8.</reference>
+                <reference>Beddig R. S., Benner P., Dorschky I., Reis T., Schwerdtner P., Voigt M., Werner S. W. R. Structure-preserving model reduction for dissipative mechanical systems. Calm, Smooth and Smart, 2023, pp. 209–230.</reference>
+                <reference>Henrion D., Šebek M., Kučera V. Robust Pole placement for second-order systems: an LMI approach. Kybernetika, 2005, Vol. 41, no. 1, pp. 1–14.</reference>
+                <reference>Kokotovic P., Khalil H. K., O’Reilly J. Singular Perturbation Methods in Control: Analysis and Design. - Philadelphia: Academic Press, 1999, 388 p.</reference>
+                <reference>Verhulst F. Methods and Applications of Singular Perturbations: Boundary Layers and Multiple Timescale Dynamics. - New York: Springer, 2005, 328 p.</reference>
+                <reference>Александров А. Ю. Исследование асимптотической устойчивости нулевого решения для одного класса нелинейных нестационарных систем методом усреднения // Дифференциальные уравнения и процессы управления. 2023. № 2. С. 28–41. DOI 10.21638/11701/spbu35.2023.202.</reference>
+                <reference>Taraba P., Kitzing K., Siegmund S. Stability of linear second-order time-varying differential equations via contractive polygons // Systems &amp; Control Letters. 2022. Vol. 162. Art. 105186. DOI 10.1016/j.sysconle.2022.105186.</reference>
+                <reference>Миняйло Я. Ю., Кручинина А. П. Линейная математическая модель связи глазодвигательного аппарата и вестибулярного аппарата // Вестник Московского университета. Серия 1. Математика. Механика. 2024. № 1. С. 74–81. 10.55959/vmumm4592</reference>
+                <reference>Rabbitt R. D. Semicircular canal biomechanics in health and disease // Journal of Neurophysiology. 2019. Vol. 121, no. 3. P. 732–755. 10.1152/jn.00708.2018</reference>
+            </references>
+        </articleInfo>
+        <authors>
+            <author ref="n_2026_12_abzalimov" sort-key="1" />
+            <author ref="n_2026_12_vildanova" sort-key="2" />
+        </authors>
+    </article>
+    <article>
+        <articleInfo lang="EN" FirstPage="198" LastPage="210">
+            <pdf>26410-jdecp-vasilieva.pdf</pdf>
+            <abstract>The paper examines a diffeomorphism of the plane onto itself with a hyperbolic fixed point at the origin and a nontransversal homoclinic point, provided infinite order tangency of the stable and unstable manifolds. It is established that in a sufficiently small neighbourhood of a stable one-round periodic point there may be two unstable hyperbolic periodic points of doubled period. This neighbourhood is shown to contain an infinite set of points whose trajectories do not leave the extended neighbourhood of the homoclinic trajectory.</abstract>
+            <title>On the question of the structure of the neighborhood of a homoclinic point of a diffeomorphism of the plane. II.</title>
+            <keywords>
+                <word>hyperbolic fixed point</word>
+                <word>non-transverse homoclinic point</word>
+                <word>order of contact</word>
+                <word>stable and unstable manifold</word>
+                <word>doubled period</word>
+            </keywords>
+            <references>
+                <reference>Newhouse Sh. Diffeomorphisms with infinitely many sinks. Topology. 1973. v. 12. 9-18. (In English)</reference>
+                <reference>Ivanov B. F. [Stability of trajectories that do not leave a neighborhood of a homoclinic curve.] Differential Equations. 1979, v. 15, no. 8, 1411-1419. (In Russ)</reference>
+                <reference>Gonchenko S. V., Shilnikov L. P. [On dynamical systems with structurally unstable homoclinic curves.] Doklady Akademii Nauk SSSR. 1986, v. 286, no. 5, 1049–1053. (In Russ)</reference>
+                <reference>Stenkin O. V., Shilnikov L. P. [On bifurcations of periodic motions near a non-rough homoclinic curve.] Differential Equations. 1997, v. 33, no. 3, 377–384. (In Russ)</reference>
+                <reference>Pliss V. A. [A system of differential equations having an infinite number of periodic solutions.] Differential Equations. 1974, v. 10, no 9, 2179-2183. (In Russ)</reference>
+                <reference>Vasil'eva E. V. [Diffeomorphisms of the plane with stable periodic points.] Differential Equations. 2012, v. 48, no. 3, 307–315. (In Russ)</reference>
+                <reference>Vasilieva E. V., Martynova N. R. [On the question of the structure of the neighborhood of a homoclinic point of a diffeomorphism of the plane. I.] Differential Equations and Control Processes, 2026, no. 3, 140–151. (In Russ.)</reference>
+            </references>
+        </articleInfo>
+        <articleInfo lang="RU" FirstPage="198" LastPage="210">
+            <pdf>26410-jdecp-vasilieva.pdf</pdf>
+            <abstract>В статье рассматривается диффеоморфизм плоскости в себя с неподвижной гиперболической точкой в начале координат и нетрансверсальной гомоклинической к ней точкой. Предполагается, что касание устойчивого и неустойчивого многообразия является касанием бесконечного порядка. Показано, что в достаточно малой окрестности устойчивой однообходной периодической точки могут лежать ещё две неустойчивые гиперболические периодические точки удвоенного периода. Эта окрестность содержит бесконечное множество точек, траектории которых не покидают расширенной окрестности гомоклинической траектории.</abstract>
+            <title>К вопросу о структуре окрестности гомоклинической точки диффеоморфизма плоскости. II.</title>
+            <keywords>
+                <word>гиперболическая неподвижная точка</word>
+                <word>нетрансверсальная гомоклиническая точка</word>
+                <word>порядок касания</word>
+                <word>устойчивое и неустойчивое многообразия</word>
+                <word>удвоенный период</word>
+            </keywords>
+            <references>
+                <reference>Newhouse Sh. Diffeomorphisms with infinitely many sinks. Topology. 1973. Т.12. P. 9-18.</reference>
+                <reference>Иванов Б.Ф. Устойчивость траекторий, не покидающих окрестность гомоклинической кривой. Дифференциальные уравнения. 1979. Т.15. № 8. С. 1411-1419.</reference>
+                <reference>Гонченко С.В., Шильников Л.П. О динамических системах с негрубыми гомоклиническими кривыми. Доклады АН СССР. 1986. Т. 286. № 5. С. 1049-1053.</reference>
+                <reference>Стенькин О.В., Шильников Л.П. О бифуркациях периодических движений вблизи негрубой гомоклинической кривой. Дифференциальные уравнения. 1997. Т.33. № 3. С. 377-384.</reference>
+                <reference>Плисс В.А. Система дифференциальных уравнений, имеющая бесконечное число периодических решений. Дифференциальные уравнения. 1974. Т. 10. №9. С. 2179-2183.</reference>
+                <reference>Васильева Е.В. Диффеоморфизмы плоскости с устойчивыми периодическими точками. Дифференциальные уравнения. 2012. Т. 48. №3. С.307-315.</reference>
+                <reference>Васильева Е.В., Мартынова Н.Р. К вопросу о структуре окрестности гомоклинической точки диффеоморфизма плоскости. I. Дифференциальные уравнения и процессы управления. 2026. №3. С.140-151.</reference>
+            </references>
+        </articleInfo>
+        <authors>
+            <author ref="n_2026_12_vasilieva" sort-key="1" />
+            <author ref="n_2026_12_martynova" sort-key="2" />
+        </authors>
+    </article>
+</number>

@@ -1,0 +1,902 @@
+﻿    
+    
+6
+ 
+-
+?
+DIFFERENTIAL EQUA TIONS
+AND
+CONTR OL PR OCESSES
+N. 4, 2026
+Ele ctr onic Journal,
+r e g. N ΦC77-39410 at 15.04.2010
+ISSN 1817-2172
+http://diffjournal.spbu.ru/
+e-mail: jo diff@mail.ru
+Nonline ar oscil lations
+Event-triggered neural adaptation of nonlinear correction unit for UA V
+control with actuator saturation
+I.S. Zaitcev a
+1,2,* , A.O. Chernov
+1,** , E.B. Karikov
+1,*** 1
+Institute of Problems in Mechanical Engineering of RAS, St. Petersburg, Russia
+2
+St. Petersburg State University , St. Petersburg, Russia
+* julia.zaytsev@gmail.com
+** zyus@ipme.ru
+** k aeb@ipme.ru
+Abstract. Actuator velocity saturation represents one of the primary factors
+contributing to control quality degradation in unmanned aerial vehicles (UA V s),
+particularly for heterogeneous UA V swarms with v arying dynamics. This study
+examines a cascade roll angle control system for UA V s incorporating a pseudo-
+linear corrective unit (PCU) designed to compensate for phase shifts induced by
+the actuator position and rate saturation. The PCU parameters are adapted in
+real-time using a feedforward neural network. F or the first time, the phase shift
+between the input and output of the PCU is proposed as an event-triggered cri-
+terion for updating the neural network weights. Unlike classical schemes, the
+event-based trigger activ ates only weight updates while maintaining continuous
+control execution, ensuring full compatibility with industrial autopilots such as
+Pixhawk, ArduPilot, DJI, and Betaflight. Simulation results for four quadcopters
+with different moments of inertia demonstrate that the phase-based trigger ac-
+tiv ates selectively: weight updates occur predominantly in systems with pro-
+nounced actuator saturation. Compared to continuous learning, the proposed
+method yields substantial computational resource savings, consistently exceeding
+90%, while maintaining high tracking quality . The proposed approach provides
+a conceptual foundation for physically grounded event-based adaptation of PCUDiffer ential Equations and Contr ol Pr o c esses, N. 4, 2026
+parameters. The method preserves the stability of the original corrective device
+structure, as only two scalar parameters – rather than the complete control law
+– are adapted. Promising research directions include experimental v alidation on
+real UA V s, extension to spatial control, and integration with heterogeneous swarm
+systems.
+Key words: UA V, oscillations, phase shift, flight control.
+1 Introduction
+Modern aerial vehicles face increasingly complex control challenges, including pre-
+cise payload delivery , operation within heterogeneous formations, and execution of
+sophisticated maneuvers requiring high precision and rapid response times [1–3].
+The expanding range of operational modes forces control systems to operate un-
+der v arying parameters, often leading to limit operating conditions such as power
+constraints or structural loading.
+Ensuring stability and control quality amidst v arious nonlinearities and para-
+metric uncertainties remains a critical issue [4–6]. Actuator limitations represent
+a significant source of nonlinearities in UA V control systems. Servomechanisms
+and electronic speed controllers (ESCs) possess physical power constraints that
+limit maximum deflection angles, control signal rates, and engine thrust. Actuator
+saturation becomes particularly pronounced during takeoff and landing, precise
+maneuvering, and wind disturbance compensation.
+The problem is exacerbated by the difficulty of predicting and recognizing in
+real time the negative phase shift introduced by the actuator position and rate
+saturation. As a result, the system may enter undesirable oscillatory modes and
+significantly lose stability margin [7–9].
+Classical approaches to saturation compensation include static anti-windup
+correction, which prevents PID controller error accumulation by modifying the
+integral component [10, 11]. Dynamic anti-windup compensators require accu-
+rate plant models and present significant computational complexity . Sequential
+nonlinear correction introduces additional nonlinear elements to compensate for
+existing nonlinearities without affecting control when nonlinearities remain inac-
+tive [6, 8, 12]. While effective for fixed parameter ranges, these methods require
+retuning when parameters change, making them impractical for autonomous sys-
+tems.
+Beyond nonlinearities, aircraft model parameters may change due to payload
+Electronic Journal: h ttp://diffjournal.spbu.ru/ 115Differ ential Equations and Contr ol Pr o c esses, N. 4, 2026
+mass or fuel consumption, introducing additional uncertainties. Robustness of the
+closed-loop system can be ensured through   
+∞
+-norm limiting methods, though
+results tend to be conserv ative and computationally expensive for onboard imple-
+mentation [13]. Adaptive control methods with error feedback offer relev ance for
+changing UA V dynamics [7, 14, 15], but require careful stability verification, limi-
+tations on adaptable parameters, and modification of adaptation laws to prevent
+parameter drift [16].
+Neural networks (NN) have gained widespread adoption as uncertainty ap-
+proximators, including unknown nonlinearities [17–20]. NN compensation of un-
+known dynamic effects requires no exact plant model knowledge, making this
+approach attractive for UA V control. Research demonstrates that NNs can effec-
+tively compensate for actuator nonlinearities in real time [21, 22] and provide
+system adaptability without interfering with the main control algorithm [20].
+F urthermore, NNs enable event-triggered learning implementation, significantly
+conserving onboard controller computational resources [23].
+Despite methodological v ariety , the problem of real-time adaptation of non-
+linearity compensator parameters remains, particularly when UA V parameters
+change during flight. This paper proposes a hybrid approach combining pseudo-
+linear corrective unit (PCU) structure with NN-based real-time parameter adap-
+tation.
+The article structure is as follows: Section 2 describes the mathematical model
+of the UA V control system; Section 3 details the NN-based PCU adaptation;
+Section 4 presents simulation results for four heterogeneous quadcopters; and
+Section 5 formulates the main conclusions.
+2 UA V Control System Model
+A quadcopter control system is considered, adhering to the standard two-loop
+architecture adopted in contemporary autopilots [4]. The outer loop implements
+a Proportional-Deriv ative (PD) angular controller. Its continuous-time prototype
+is discretized for onboard implementation as follows:
+  
+ref
+[  ] =  
+  
+·  
+  
+[  ] +  
+  
+·   
+  
+[  ]−  
+  
+[  − 1]
+Δ  
+, (1)
+where   [  ] is the current roll angle,   
+ref
+is the reference roll angle, and   
+  
+[  ] =
+  
+ref
+−  [  ] represents the angular error.   
+ref
+[  ] denotes the controller output (ref-
+erence angular velocity),  
+  
+and  
+  
+are the proportional and deriv ative controller
+Electronic Journal: h ttp://diffjournal.spbu.ru/ 116Differ ential Equations and Contr ol Pr o c esses, N. 4, 2026
+gains, respectively , and Δ   is the discretization step.
+2.1 UA V Model
+The roll motion dynamics of the quadcopter are described by the following second-
+order continuous-time equation:
+  
+  
+· ¨
+  (  ) +  · ˙
+  (  ) =  ·  (  ), (2)
+where   
+  
+[kg·m
+2
+] is the moment of inertia about the X-axis,    [N·m·s] is the
+damping coefficient,    is the actuator transfer coefficient, and   (  ) [N·m] is the
+control torque.
+The continuous-time dynamics (2) can be represented in state-space form with
+matrices    =
+[︃
+0 −  /  
+  
+0 1
+]︃
+and    =
+[︃
+  /  
+  
+0
+]︃
+. Using a Zero-Order Hold (ZOH)
+with sampling time Δ  , the exact discrete-time model   [   + 1] =     [  ] +    [  ]
+is obtained, where the state vector is   [  ] = [  [  ],  [  ]]
+⊤
+and the matrices    and
+   are:
+   =
+[︃
+   0
+  
+  
+(1−  )
+  
+1
+]︃
+,    =
+  
+  
+[︃
+1−  
+Δ  −   
+  
+(1−  )
+  
+]︃
+, (3)
+where    = exp(−  Δ  /  
+  
+) [24]. This exact analytical discretization avoids the
+numerical errors associated with simple Euler approximations. Here,   
+  
+[kg·m
+2
+]
+is the moment of inertia about the X-axis,    [N·m·s] is the damping coefficient,
+   is the actuator transfer coefficient, and   [  ] [N·m] is the control torque.
+The control torque is constrained in both magnitude and rate to model the
+physical limitations of the motors and Electronic Speed Controllers (ESCs):
+  [  ] = max(min(  [  ],  
+max
+),−  
+max
+), (4)
+Δ  [  ] = max(min(Δ  [  ],
+˙
+  
+max
+· Δ  ),− ˙
+  
+max
+· Δ  ), (5)
+Δ  [  ] =  [  ]−  [  − 1],
+where   
+max
+is the maximum torque, and
+˙
+  
+max
+is the maximum torque rate.
+The outer control loop generates the reference angular velocity   
+ref
+, which
+serves as the setpoint for the inner loop. The inner loop then computes and applies
+the actual control torque   to the plant, accounting for actuator saturation limits.
+Electronic Journal: h ttp://diffjournal.spbu.ru/ 117Differ ential Equations and Contr ol Pr o c esses, N. 4, 2026
+2.2 Model of Pseudo-Linear Corrective Unit
+Pseudo-linear corrective units (PCUs) are constructed as combinations of nonlin-
+ear filters generating phase lead or lag and blocks performing v arious mathemat-
+ical operations. In PCUs, rigid coupling between amplitude and phase character-
+istics is absent, allowing independent adjustment. The PCU proposed in [3, 12]
+enables phase lead generation without amplitude modification:
+  (  ) =|  (  )|· sgn(  (  )), (6)
+where   (  ) is the input,   (  ) is the output,   (  ) is the state of the dynamic filter,
+and sgn(·) denotes the standard signum function.
+F or digital implementation, the discontinuous sgn function is replaced with a
+continuous approximation in the form of a hyperbolic tangent:
+sgn(  )≈ tanh (    ), (7)
+where    > 0 is the smoothing parameter (boundary layer thickness). While
+discrete-time signals are naturally discontinuous, this continuous approximation of
+the signum function eliminates the singularity at    = 0, mitigates high-frequency
+chattering, and facilitates the stability analysis of the discrete-time system, as
+discussed in stability frameworks for discontinuous systems [25].
+Considering the approximation (7), the PCU output is described by:
+  [  ] =|  [  ]|· tanh (  ·  [  ]), (8)
+  [  ] =−  [  ]·  [  − 1] +  
+0
+[  ]·  [  ] +  
+1
+[  ]·  [  − 1], (9)
+where   [  ] is the input, and   [  ] is the filter state, computed using coefficients
+  [  ],   
+0
+[  ],   
+1
+[  ].
+The continuous-time prototype of the dynamic filter is given by the transfer
+function   (  ) =
+  
+1
+  +1
+  
+2
+  +1
+. While exact discretization could be applied, the bilinear
+(T ustin) transformation is chosen here for the filter because it perfectly preserves
+the phase characteristics mapping (which is the primary goal of the PCU) and
+guarantees stability preserv ation in the discrete domain, which is standard for
+digital phase-shaping filters. Applying the bilinear transformation    =
+2
+Δ  
+1−  
+−1
+1+  
+−1
+Electronic Journal: h ttp://diffjournal.spbu.ru/ 118Differ ential Equations and Contr ol Pr o c esses, N. 4, 2026
+yields the discrete-time coefficients:
+  [  ] =
+2  
+2
+[  ]− Δ  
+2  
+2
+[  ] + Δ  
+,
+  
+0
+[  ] =
+2  
+1
+[  ] + Δ  
+2  
+2
+[  ] + Δ  
+,
+  
+1
+[  ] =− 2  
+1
+[  ]− Δ  
+2  
+2
+[  ] + Δ  
+,
+(10)
+where   
+1
+<  
+2
+are the filter time constants.
+3 Neural Network Adaptation of PCU Parameters
+3.1 Neural Network Architecture
+F or adaptive tuning of PCU parameters  
+1
+and  
+2
+in real time, a feedforward NN
+is used with a 4-4-2 architecture (four input neurons, four hidden neurons with
+tanh activ ation, and two output neurons). The NN comprises four input neurons
+receiving input features; a hidden layer containing four neurons with hyperbolic
+tangent activ ation function tanh; and an output layer consisting of two neurons.
+The total number of weights equals 4×4+4×2 = 24 parameters. This structure
+ensures minimal computational load for onboard UA V computer implementation
+while remaining sufficient for the given task.
+The input vector of the NN is formed based on the error in the external control
+loop (angle loop):
+x
+NN
+[  ] =
+⎡
+⎢
+⎢
+⎢
+⎢
+⎣
+  
+1
+[  ]
+  
+2
+[  ]
+  
+3
+[  ]
+  
+4
+[  ]
+⎤
+⎥
+⎥
+⎥
+⎥
+⎦
+=
+⎡
+⎢
+⎢
+⎢
+⎢
+⎣
+  
+  
+[  ]/  
+scale
+˙   
+  
+[  ]
+0
+  
+ref
+/  
+scale
+⎤
+⎥
+⎥
+⎥
+⎥
+⎦
+∈R
+4
+, (11)
+where   
+  
+[  ] =  
+ref
+−  [  ] is the angle error, ˙   
+  
+[  ] = (  
+  
+[  ]−  
+  
+[  − 1])/Δ   is the
+error deriv ative, and   
+scale
+= 0.5 is the scaling coefficient for input normalization.
+Remark 1 The thir d input c omp onent   
+3
+[  ] = 0 serves as a plac eholder for
+p otential futur e ar chite ctur e extensions (e.g., inte gr al err or term or additional
+sensor me asur ements). In the curr ent implementation, this input do es not affe ct
+network output as it is multiplie d by zer o, effe ctively making the network a 3-input
+ar chite ctur e despite having 4 input neur ons.
+Electronic Journal: h ttp://diffjournal.spbu.ru/ 119Differ ential Equations and Contr ol Pr o c esses, N. 4, 2026
+The NN output is computed in two stages. First, the hidden layer is calcu-
+lated:
+z[  ] =V·x
+NN
+[  ]∈R
+4
+, (12)
+  [  ] = tanh (z[  ])∈R
+4
+, (13)
+where V ∈ R
+4×4
+is a fixed weight matrix of the input layer (initialized with
+random v alues from the range [−1, +1] and not updated during training).
+Next, the output layer is computed:
+Δ  
+1
+[  ] =W
+⊤
+   1
+[  ]·  [  ], (14)
+Δ  
+2
+[  ] =W
+⊤
+   2
+[  ]·  [  ], (15)
+where W
+   1
+[  ],W
+   2
+[  ]∈ R
+4
+are the trainable weights of the output layer for
+parameters   
+1
+and   
+2
+.
+The PCU parameters are computed as follows:
+  
+1
+[  ] =  
+1,0
++ Δ  
+1
+[  ], (16)
+  
+2
+[  ] =  
+2,0
++ Δ  
+2
+[  ], (17)
+where   
+1,0
+and   
+2,0
+are the initial parameter v alues.
+3.2 Phase-Shift-Based Adaptation Law
+Unlike classical adaptation laws, where weight updates are performed based on
+control error [7], this study proposes using the phase shift between the input and
+output of the PCU as a criterion for updating NN weights.
+The phase shift is computed using the scalar product of normalized input   
+in
+and output   
+out
+signals of the PCU:
+Δ  [  ] = arccos
+(︂ ⟨u
+in
+,u
+out
+⟩
+‖u
+in
+‖·‖u
+out
+‖
+)︂ , (18)
+whereu
+in
+= [  
+in
+[  −   +1],...,  
+in
+[  ]]
+⊤
+andu
+out
+= [  
+out
+[  −   +1],...,  
+out
+[  ]]
+⊤
+are vectors of samples over a window of length    = 50 (≈ 0.05 s),   
+in
+[  ] =
+  
+angle
+[  ] is the output of the PD angular controller (input to the PCU), and
+  
+out
+[  ] =  
+p cu
+[  ] is the output of the PCU.
+The NN weights are updated only when the phase shift exceeds a predefined
+threshold:
+If Δ  [  ]>  
+threshold
+, then (19)
+Electronic Journal: h ttp://diffjournal.spbu.ru/ 120Differ ential Equations and Contr ol Pr o c esses, N. 4, 2026
+ΔW
+   1
+[  ] =  [  ]·  
+  
+[  ]−     
+·|  
+  
+[  ]|·W
+   1
+[  ],
+W
+   1
+[   + 1] =W
+   1
+[  ] +      1
+· ΔW
+   1
+[  ]· Δ  ,
+(20)
+ΔW
+   2
+[  ] =  [  ]·  
+  
+[  ]−     
+·|  
+  
+[  ]|·W
+   2
+[  ],
+W
+   2
+[   + 1] =W
+   2
+[  ] +      2
+· ΔW
+   2
+[  ]· Δ  ,
+(21)
+where      1
+and      2
+are the learning rates,     
+= 0.002 is the robustness parameter,
+and    threshold
+is the phase-shift threshold.
+The gradient term  [  ]·  
+  
+[  ] aims at minimizing control error. Regularization
+−     
+·|  
+  
+[  ]|·W[  ] prevents unbounded weight growth [16]. In phase-based event
+learning, weight updates are performed only when active saturation is present,
+ensuring computational savings of 95–99% compared to continuous learning.
+It is worth mentioning that in the quasi-stationary case, only the filter’s be-
+havior can be predicted based on its current parameter v alues, which justifies the
+need for real-time adaptation when plant dynamics shift.
+The stability of the closed-loop system is preserved because the NN adjusts
+only the parameters of the passive PCU filter, keeping the base controller structure
+fixed and avoiding the modification of the control law itself. A rigorous formal
+proof of stability for this specific event-triggered adaptation scheme is a sub ject
+of our future work.
+4 Simulation Results
+T o ev aluate the effectiveness of the proposed NN-based parameter adaptation
+method for the PCU, simulations of four quadcopters with v arying moments of
+inertia  
+    
+were conducted. This approach enables investigation of algorithm per-
+formance for a heterogeneous UA V group, where each vehicle possesses individual
+dynamic characteristics.
+Simulations of system (1), (3) with NN-based tuning of PCU parameters (7)
+were carried out in MA TLAB software with time step Δ   = 0.001 s and total
+simulation time of 20 s. NN parameters were initialized as follows: initial weights
+V∈  (−1, +1) andW∈  (−0.1, +0.1),      1
+=      2
+= 0.0005,     
+= 0.002, event
+threshold   
+threshold
+= 0.15, and   
+scale
+= 0.5.
+UA V control system parameters were set as follows: the moments of inertia
+were chosen as   
+    
+∈{0.02, 0.03, 0.05, 0.07} kg·m
+2
+, damping coefficient    = 0.1
+N·m·s, maximum torque   
+max
+= 0.06 N·m, maximum torque rate
+˙
+  
+max
+= 10
+N·m/s, proportional gain   
+  
+= 8, deriv ative gain   
+  
+= 2, inner loop gain   
+  ,  
+=
+Electronic Journal: h ttp://diffjournal.spbu.ru/ 121Differ ential Equations and Contr ol Pr o c esses, N. 4, 2026
+0.5, and target angle   
+ref
+= 25 deg.
+Results of the control system simulation with NN-based PCU parameter adap-
+tation for four UA V s with v arying moments of inertia are presented in Figs. 1–5.
+Figure 1a demonstrates that all four UA V s stably track the specified angle of
+25 degrees. Heavier UA V s (with larger   
+  
+) require longer transient times due to
+limited actuator power and higher inertia. Angular velocity dynamics shown in
+Fig. 1b reveal that lighter quadcopters achieve higher peak velocities during the
+transient process.
+Actuator saturation is clearly visible in Fig. 2, where the control moment
+reaches its limits of±0.06 N·m, particularly for heavier UA V s during the initial
+phase.
+Figures 3 illustrate temporal v ariation of parameters   
+1
+and   
+2
+. These pa-
+rameters change dynamically during the transient process even when NN weights
+are not updated, which is attributed to the fact that network output depends not
+only on weights but also on the input vector (current error and its deriv ative).
+In steady-state regime, parameters converge to distinct final v alues for each UA V
+type.
+Figure 4 shows the phase shift between PCU input and output. The phase
+shift significantly exceeds the threshold    threshold
+= 0.15 rad (approximately 8.6
+degrees) for the heaviest UA V (  
+  
+= 0.07), reaching approximately 90 degrees
+during saturation. F or lighter UA V s, the phase shift remains minimal, confirm-
+ing that adaptation is primarily needed for systems with pronounced actuator
+saturation.
+Figure 5a shows event-based updating of NN weights over time, where a binary
+indicator equal to 1 corresponds to an update and 0 to a skip. Updates occur
+predominantly during the first seconds of the transient process when saturation
+is reached, confirming the selectivity of the phase trigger. This ensures automatic
+determination of adaptation necessity without using an explicit plant model.
+Quantitative assessment of event-based learning effectiveness is provided in
+Fig. 5b: the number of weight updates v aries significantly depending on  
+  
+, rang-
+ing from approximately 100 updates (0.5% of steps) for light UA V s to approx-
+imately 1500 updates (7% of steps) for the heaviest UA V. This corresponds to
+computational resource savings of 92.5–99.5% compared to continuous learning
+while maintaining control quality .
+Electronic Journal: h ttp://diffjournal.spbu.ru/ 122Differ ential Equations and Contr ol Pr o c esses, N. 4, 2026
+0 2 4 6 8 10 12 14 16 18 20
+0
+5
+10
+15
+20
+25
+30
+a) roll angle
+0 2 4 6 8 10 12 14 16 18 20
+-5
+0
+5
+10
+15
+20
+25
+b) angular v elo cit y
+Figure 1   Dynamics of UA V angle and angular v elo cit y for di eren t momen ts of inertia.
+0 2 4 6 8 10 12 14 16 18 20
+-0.02
+0
+0.02
+0.04
+0.06
+0.08
+Figure 2   Con trol momen t with actuator saturation (  
+max
+= 0.06 N·m).
+5 Conclusion
+This study introduces a hybrid approach to compensate for actuator rate satura-
+tion in UA V systems, integrating a PCU structure with real-time neuroadaptive
+parameter tuning. The proposed method differs fundamentally from classical
+event-triggered control schemes by activ ating NN weight updates—rather than
+skipping control steps—when triggered. This ensures full compatibility with ESC
+standards requiring fixed update frequencies (400–1000 Hz), which is critical for
+integration with industrial autopilots such as Pixhawk, ArduPilot, and DJI.
+0 2 4 6 8 10 12 14 16 18 20
+0.01
+0.015
+0.02
+0.025
+0.03
+0.035
+0.04
+a)
+0 2 4 6 8 10 12 14 16 18 20
+0.02
+0.03
+0.04
+0.05
+0.06
+0.07
+0.08
+b)
+Figure 3   T emp oral v ariation of PCU parameters   
+1
+and   
+2
+.
+Electronic Journal: h ttp://diffjournal.spbu.ru/ 123Differ ential Equations and Contr ol Pr o c esses, N. 4, 2026
+0 2 4 6 8 10 12 14 16 18 20
+0
+20
+40
+60
+80
+100
+Figure 4   Phase shift b et w een PCU input and output (threshold    threshold
+= 0.15 rad sho wn
+b y dashed line).
+0 0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9 1
+0
+0.5
+1
+a) ev en t-driv en w eigh t up dates
+1 2 3 4
+0
+0.5
+1
+1.5
+2
+10
+4
+b) total n um b er of up dates
+Figure 5   NN adaptation metrics sho wing selectiv e ev en t-triggered learning.
+Computational efficiency is achieved by performing NN matrix operations (in-
+volving 24 weights) in only 1–7% of simulation steps, yielding substantial resource
+savings (consistently exceeding 90%) compared to continuous learning. The con-
+troller maintains 1000 Hz operation at each discretization step, achieving conver-
+gence to the reference angle in steady-state conditions. This separation of con-
+troller and weight adaptation frequencies ensures that the fundamental structure
+of the control law remains fixed. Since the NN only adjusts the scalar parameters
+of the PCU rather than modifying the control law itself, the inherent stability
+properties of the system are preserved. A rigorous formal stability analysis of the
+event-triggered scheme with saturation will be addressed in our future work.
+F or the first time, the phase shift between PCU input and output is employed
+as a criterion for NN weight updates. This enables physically grounded adapta-
+tion: weights are updated only during actuator saturation, as confirmed through
+simulations of four heterogeneous quadrotors with moments of inertia ranging
+from 0.02 to 0.07 kg·m
+2
+. The phase-based trigger activ ated selectively—primarily
+for systems with pronounced actuator saturation—demonstrating the method’s
+ability to automatically determine adaptation requirements.
+It should be noted that neuroadaptive tuning in this work primarily serves
+Electronic Journal: h ttp://diffjournal.spbu.ru/ 124Differ ential Equations and Contr ol Pr o c esses, N. 4, 2026
+as a conceptual demonstration of phase-shift-based event learning. F or the spe-
+cific task of tuning two PCU parameters, direct optimization might represent a
+simpler and more computationally efficient solution. However, the NN approach
+was selected for its flexibility: the architecture can be easily extended for mul-
+tiparameter adaptation, requires no explicit plant model, and remains effective
+for systems with unknown or slowly v arying dynamics. F urthermore, the com-
+bination of phase-based triggering with neuroadaptive tuning represents a novel
+contribution to UA V control literature.
+In conducted experiments, quadrotors featured fixed moments of inertia, elim-
+inating the need for continuous in-flight adaptation. Nevertheless, the proposed
+approach shows potential for more complex scenarios, including fuel/battery con-
+sumption during extended flights, payload release in cargo delivery , configuration
+changes in transformable platforms, and heterogeneous UA V swarm control where
+a unified controller must operate across devices with v arying dynamics. F or such
+challenges, phase-triggered neuroadaptive tuning could enable continuous param-
+eter adjustment without operator intervention.
+Practical significance is confirmed through computational load assessment:
+on an STM32F7 processor (216 MHz), event-triggered learning incurred less than
+0.1% CPU utilization, leaving resources for navigation, obstacle avoidance, and
+swarm coordination. Importantly , the NN adapts nonlinear correction device
+parameters rather than the control law itself, preserving the proven stability of the
+original PCU structure while requiring constraint of only two scalar parameters
+instead of a full adaptive regulator weight matrix.
+F uture research directions include comparative analysis of neuroadaptive and
+direct phase-shift-based parameter optimization to identify optimal methods for
+different UA V classes. Additional investigations should examine method effective-
+ness during continuous mass and moment-of-inertia changes in flight, experimental
+v alidation on real quadrotors under wind disturbances using ArduPilot/Pixhawk
+autopilots, extension to six-degree-of-freedom spatial control, and integration with
+coordination systems for heterogeneous UA V formations.
+Thus, the proposed approach establishes a conceptual foundation for phase-
+shift-based event-driven PCU parameter adaptation. While NN may prove exces-
+sive for tuning just two parameters, the method demonstrates the fundamental
+feasibility of physically grounded event learning, which could be optimized in fu-
+ture work. The results confirm approach viability and open pathways for further
+research in adaptive UA V control under actuator constraints.
+Electronic Journal: h ttp://diffjournal.spbu.ru/ 125Differ ential Equations and Contr ol Pr o c esses, N. 4, 2026
+Acknowledgments
+This work was supported by the Russian Science F oundation, pro ject No. 25-29-
+01761.
+References
+[1] Chang S., Kim Y., Park S. Quadrotor tra jectory-tracking control with actu-
+ator saturation. Ele ctr onics, 2023, vol. 12, no. 5.
+[2] Sharma A., Saini N., Lather J. T ra jectory control of quadcopter using F-PID
+controller under disturbances and uncertainties. Cyb ernetics and Physics,
+2025, vol. 14, no. 3, pp. 275–284.
+[3] Kuznetsov N. V., Andrievsky B., Zaitcev a I., Kudryashov a E. V., Kuznetsov a
+O. A. Nonlinear correction for preventing string instability of UA V formation
+with digital navigation communication network. Mathematics in Engine ering,
+Scienc e and A er osp ac e, 2025, vol. 16, no. 3, pp. 941–958.
+[4] Brescianini D., Hehn M., D’Andrea R. Nonline ar quadr o c opter attitude c on-
+tr ol. T ech. rep. Zurich: ETH Zurich, Dynamic Systems and Control, 2013.
+[5] Putov V. V., Sheludko V. N., Nguyen D. K., Andrievsky B., Zaitcev a I.
+Robust adaptive tricopter control under parametric uncertainty and ex-
+ternal disturbances conditions. Mathematics in Engine ering, Scienc e and
+A er osp ac e, 2023, vol. 14, no. 4, pp. 1043–1064.
+[6] Zaitcev a I., Andrievsky B., Kuznetsov N. Synthesis algorithm for control
+system with saturated actuator. Differ encialnie Ur avnenia i Pr otsesy Up-
+r avlenia, 2024, no. 1, pp. 12–21.
+[7] Narendra K., Annaswamy A. Stable adaptive systems. Dover Publications,
+1990. 512 p.
+[8] Zaitcev a I., Kuznetsov N., Andrievsky B. Serial nonlinear correction method
+in the flight vehicle systems. Pr o c. of Cyb er-Physic al Systems and Contr ol II,
+Ed. by D. G. Arseniev, N. Aouf. Cham: Springer International Publishing,
+2023, vol. 460, pp. 315–324.
+[9] Aviation safety and pilot c ontr ol: Understanding and pr eventing unfa-
+vor able pilot-vehicle inter actions. Ed. by D. T. McRuer, J. D. W arner.
+Electronic Journal: h ttp://diffjournal.spbu.ru/ 126Differ ential Equations and Contr ol Pr o c esses, N. 4, 2026
+W ashington, DC: National Academy Press, 1997. 220 p. A v ailable at:
+http://www.nap.edu/catalog/5469.html.
+[10] Hippe P . Windup in c ontr ol: Its effe cts and their pr evention. London:
+Springer, 2008. 314 p.
+[11] Brieger O., Kerr M., Postlethwaite I., T urner M. C., Sofrony J. Pilot-involved-
+oscillation suppression using low-order antiwindup: Flight-test ev aluation.
+Journal of Guidanc e, Contr ol, and Dynamics, 2012, vol. 35, no. 2, pp. 471–
+483.
+[12] Filatov I., Sharov S. Investigation of parametric sensitivity of non-linear dy-
+namic correcting devices. Engine ering Cyb ernetics, 1977, vol. 15, no. 2, pp.
+166–169.
+[13] Skogestad S., Postlethwaite I. Multivariable fe e db ack c ontr ol. 2nd ed. Wiley ,
+2007. 608 p.
+[14] Efremov A. V., Efremov E. A., Tiaglik M. S., Irgaleev I., Shcherbakov A.I.,
+Mbik ayi Z. Adaptive flight control system for flight safety improvement in
+reentry and other high-velocity vehicles. A cta Astr onautic a, 2023, vol. 204,
+pp. 900–911.
+[15] Andrievsky B., Popov A. M., Kuznetsov N. V., Kudryashov a E. V.,
+Kuznetsov a O. A. F eedback linearization approach for adaptive control of
+UA V spatial motion. Mathematics in Engine ering, Scienc e and A er osp ac e,
+2023, vol. 14, no. 4, pp. 999–1020.
+[16] Ioannou P ., Baldi S. R obust adaptive c ontr ol. The Contr ol Systems Handb o ok:
+Contr ol System A dvanc e d Metho ds. 2nd ed. CRC Press, 2010. 22 p.
+[17] Jang J. O. Neural network saturation compensation for DC motor systems.
+IEEE T r ansactions on Industrial Ele ctr onics, 2007, vol. 54, no. 3, pp. 1763–
+1767.
+[18] Zhang Y., Zhao S., Kazarinov N., Petrov Y. Neural networks with iterative
+parameter generation for determining parameters of constitutive models. Cy-
+b ernetics and Physics, 2024, vol. 13, no. 4, pp. 334–345.
+[19] Zhang Y., Logachov A., Smirnov A., Kazarinov N. Artificial neural network
+surrogates for impact problem simulations. Cyb ernetics and Physics, 2025,
+vol. 14, no. 2, pp. 200–213.
+Electronic Journal: h ttp://diffjournal.spbu.ru/ 127Differ ential Equations and Contr ol Pr o c esses, N. 4, 2026
+[20] Andrievsky B., Zaitcev a I., Liu J., Xu W. [F eatures of intellectualization of
+adaptive control systems for complex dynamic ob jects]. Mekhatr onika, Av-
+tomatizatsiya, Upr avlenie, 2025, vol. 26, no. 11, pp. 559–567. (In Russian)
+[21] W u B., W u J., Zhang J., T ang G., Zhao Z. Adaptive neural control of a
+2DOF helicopter with input saturation and time-v arying output constraint.
+A ctuators, 2022, vol. 11, no. 11.
+[22] W ang C., Li W., Liang M. Event-triggered finite-time adaptive neural net-
+work control for quadrotor UA V with input saturation and tracking error
+constraints. A er osp ac e Scienc e and T e chnolo gy, 2024, vol. 155, p. 109658.
+[23] T abuada P . Event-triggered real-time scheduling of stabilizing control tasks.
+IEEE T r ansactions on Automatic Contr ol, 2007, vol. 52, no. 10, pp. 1680–
+1685.
+[24] Ogata K. Discr ete-time c ontr ol systems. Prentice-Hall International Editions.
+Prentice-Hall, 1987. 928 p.
+[25] Andrievsky B., Zaitcev a I., Bark ana I. Passification-based robust phase-shift
+control for two-rotor vibration machine. Ele ctr onics, 2023, vol. 12, no. 4.
+Electronic Journal: h ttp://diffjournal.spbu.ru/ 128
